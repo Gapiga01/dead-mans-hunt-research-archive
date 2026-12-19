@@ -95,7 +95,7 @@ export function journalEvidence(db) {
         <p>The clip appears to show “killing owning owns” where the reference reads “kills.” The client also shows unusual textures. Use the guide and known lore transcription for the extraction. The reason for the recording discrepancy remains unknown.</p>
         <h3>From R4 arrivals to R5 presence</h3>
         <p>R4 counts three Calling arrivals within ten seconds. R5 requires three Calling units already in the lake when the Griffin Feather arrives. Fresh Callings work in the recorded Alpha procedure. Each solved field has its own conditions, including R2’s location and R3’s distance at arrival.</p>
-        <p>In the Alpha R5 clip, neither drop is visible in the filmed pool by about 3.10 s. The earlier clip review found no replacement in view through about 5.15 s. The completed R5 tooltip is readable at 5.90 s. The view lacks a full pickup or inventory check, so a physical return on Main remains open.</p>
+        <p>In the Alpha R5 clip, neither drop is visible in the filmed pool by about 3.10 s. The earlier clip review found no replacement in view through about 5.15 s. The completed R5 tooltip is readable at 5.90 s. The view lacks a full pickup or inventory check, and the short Main clip also lacks a complete inventory check. No extra reward is established.</p>
         <h3>Guide wording and discovery history</h3>
         <p>The early forum guide uses “what” where the R3 tooltip transcription uses “which.” Its R2 punctuation also differs. Choose the exact text source before testing a rule. AR-03 preserves Jonas / JustCody’s explanation involving past offerings, feathers and item initials. That explanation followed the successful attempt.</p>
         <p class="recognition-links">${source(db, 'S052', 'Open Journal GUI evidence in Sheets')} ${source(db, 'S053', 'Open Active Research in Sheets')} ${source(db, 'S004', 'Early forum guide')}</p>
@@ -123,13 +123,16 @@ export function releaseNotes(db) {
   return `<section id="changelog">
     <h2>Changelog</h2>
     <details class="recognition-note">
-      <summary>v${h(db.config.version)} · ${h(db.config.release_name)} · 24 Nov 2026</summary>
+      <summary>v${h(db.config.version)} · ${h(db.config.release_name)} · 19 Dec 2026</summary>
+      <div class="recognition-body"><p>Follow the October R5 discovery and compare the multiplayer reports, the Journal recordings and the corrections hunters made along the way. Eight new routes and six new readings connect these findings to R6.</p><p>${link('field','Read December field notes')} · ${link('tests','See test reports')}</p></div>
+    </details>
+    <details class="recognition-note"><summary>v0.7.0 · The Recognition Problem · 24 Nov 2026</summary>
       <div class="recognition-body">
         <ul>
           <li>Added the recognition comparison and spreadsheet readings I028 and I029.</li>
           <li>Documented R1 pre-clear and solved formatting, the R5 Alpha aftermath, and the direct word-edge check.</li>
           <li>Added attributed tests with their actual outcome limits and redirected current research toward original clues and footage.</li>
-          <li>Preserved ${db.routes.length} routes, ${db.interpretations.length} readings and ${db.breakdowns.length} detailed records in the current archive.</li>
+          <li>Preserved 118 routes, 29 readings and 147 detailed records at release.</li>
         </ul>
         <p>R6 still has no verified completion. Its body, survivor, and assembly action remain unidentified.</p>
         <p>${link('explore','Explore the recognition problem',null,'why-r6')} · ${link('investigations','Investigation Log')}</p>
@@ -140,6 +143,14 @@ export function releaseNotes(db) {
 
 export function openLinkedEvidence() {
   const id = location.hash.slice(1);
+  if (/^(?:M[0-9]+|AR-[0-9]+|Q[0-9]+|O[0-9]+|trial|trials|origins|history|helpers|journal|extras|corrections|context|controls|turns|ledger|ideas)$/.test(id)) {
+    const target = document.getElementById(id);
+    if (target) {
+      if (target.tagName === 'DETAILS') target.open = true;
+      target.scrollIntoView({block:'start'});
+    }
+    return;
+  }
   if (!['recognition-branches', 'journal-recordings', 'word-edge-check', 'R1', 'R2', 'R3', 'R4', 'R5'].includes(id)) return;
   const details = document.getElementById(id);
   if (details?.tagName === 'DETAILS') {
