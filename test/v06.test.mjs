@@ -12,12 +12,12 @@ import {loadSite,pagesFor,documentFor,sitemapFor} from '../scripts/site.mjs';
 const raw=await readDatabase(),preview=publicData(raw,{includeDraftInvestigations:true});
 
 test('investigation drafts are visible locally and excluded from the public payload and search',()=>{
- assert.equal(preview.investigations.length,15);
+ assert.equal(preview.investigations.length,20);
  const draft=structuredClone(raw);draft.investigations.forEach(e=>e.publication_state='draft');
  const approvedOnly=publicData(draft);assert.equal(approvedOnly.investigations.length,0);
  assert(!buildSearchIndex(approvedOnly).some(r=>r.type==='Investigation update'));
  const index=buildSearchIndex(preview);assert.equal(searchRecords(index,'L006','Investigation update')[0].anchor,'L006');
- const approved=structuredClone(raw);approved.investigations.forEach(e=>e.publication_state='approved');assert.equal(publicData(approved).investigations.length,15);
+ const approved=structuredClone(raw);approved.investigations.forEach(e=>e.publication_state='approved');assert.equal(publicData(approved).investigations.length,20);
 });
 
 test('invalid IDs, dates, source references, private fields and broken correction chains fail review',()=>{
@@ -26,7 +26,7 @@ test('invalid IDs, dates, source references, private fields and broken correctio
 });
 
 test('topic, status and search intersect while chronological older entries remain accessible',()=>{
- assert.equal(orderedInvestigations(preview)[0].id,'L015');assert.equal(orderedInvestigations(preview).at(-1).id,'L001');
+ assert.equal(orderedInvestigations(preview)[0].id,'L020');assert.equal(orderedInvestigations(preview).at(-1).id,'L001');
  assert.deepEqual(matchingInvestigations(preview,{topic:'Arachne reconstruction'}).map(e=>e.id),['L006','L005']);
  assert.deepEqual(matchingInvestigations(preview,{topic:'Arachne reconstruction',status:'Parked',q:'Fragments'}).map(e=>e.id),['L006']);
  assert.equal(matchingInvestigations(preview,{topic:'Arachne reconstruction',status:'Active'}).length,0);
@@ -49,7 +49,7 @@ test('theory history links resolve both earlier and revised assessments without 
 
 test('log has one physical indexable URL, sitemap entry, metadata and stable entry anchors under a Pages prefix',async()=>{
  const site=await loadSite({SITE_URL:'https://example.test/hunt/'},{production:true});const pages=pagesFor(preview,site),p=pages.find(p=>p.route==='investigations');
- assert.equal(p.pathname,'/hunt/investigation-log/');assert.equal(p.lastmod,'2026-11-24');assert(sitemapFor(pages).includes('https://example.test/hunt/investigation-log/'));
+ assert.equal(p.pathname,'/hunt/investigation-log/');assert.equal(p.lastmod,'2026-12-19');assert(sitemapFor(pages).includes('https://example.test/hunt/investigation-log/'));
  const html=documentFor(p,preview,site,await fs.readFile(path.join(ROOT,'web/index.html'),'utf8'));
  assert(html.includes('id="L001"'));assert(html.includes('og:title'));assert(html.includes('rel="canonical" href="https://example.test/hunt/investigation-log/"'));
  assert(!html.includes('href="#/'));assert.equal(parseLocation('/hunt/investigation-log/').path,'investigations');setBasePath('/');
@@ -72,7 +72,7 @@ test('the six phrase choices link to existing records and keep all 29 full inter
 test('essential phrase meanings and comparison are server-rendered without script-dependent controls',async()=>{
  const site=await loadSite({}),p=pagesFor(preview,site).find(p=>p.route==='interpretations');const html=documentFor(p,preview,site,await fs.readFile(path.join(ROOT,'web/index.html'),'utf8'));
  for(const phrase of phraseReadings){assert(html.includes('id="phrase-'+phrase.id+'"'));assert(html.includes('for="phrase-'+phrase.id+'"'));assert(html.includes('id="panel-'+phrase.id+'"'));}
- assert.equal((html.match(/class="interpretation-card"/g)||[]).length,29);assert(html.includes('A · Complement'));assert(html.includes('B · Substitution'));
+ assert.equal((html.match(/class="interpretation-card"/g)||[]).length,35);assert(html.includes('A · Complement'));assert(html.includes('B · Substitution'));
  const css=await fs.readFile(path.join(ROOT,'web/styles.css'),'utf8');for(const p of phraseReadings)assert(css.includes('#phrase-'+p.id+':checked~.phrase-panels #panel-'+p.id));
  const escaped=structuredClone(preview);escaped.config.riddle='<img src=x onerror=alert(1)>';assert(!phraseExplorer(escaped).includes('<img'));setBasePath('/');
 });
@@ -80,7 +80,7 @@ test('essential phrase meanings and comparison are server-rendered without scrip
 test('L003 keeps its prior assessment and the About/source clarification does not enable submissions',()=>{
  const entry=preview.investigations.find(e=>e.id==='L003');assert.equal(entry.status,'Needs verification');assert(entry.revisions[0].assessment.startsWith('I’m keeping one narrow question open'));
  const log=investigationEntry(preview,entry);assert(log.includes('Earlier assessment'));assert(log.includes('roughly ten months'));assert(log.includes('not confirmed R6 clues'));assert(log.includes('first live release date'));
- const about=renderPage(preview,'evaluate');assert(about.includes('Project Status &amp; Updates'));assert(about.includes('goal, not a guaranteed schedule'));assert(about.includes('Google Form is not connected yet'));
+ const about=renderPage(preview,'evaluate');assert(about.includes('Project Status &amp; Updates'));assert(about.includes('Research is reviewed in batches'));assert(about.includes('Google Form is not connected yet'));
  assert.equal(preview.sources.find(s=>s.id==='S001').title,'Original Research Spreadsheet (Detailed Source Data)');assert(renderPage(preview,'contribute').includes('disabled'));
  const bad=structuredClone(raw);bad.investigations.find(e=>e.id==='L003').revisions[0].private_notes='do not export';assert.throws(()=>validate(bad),/revision record/);
 });
@@ -92,7 +92,7 @@ test('explorer entry links, navigation and labels retain one canonical reading d
  assert.equal((readings.match(/id="clue-explorer"/g)||[]).length,1);
  assert(readings.includes('id="reading-directory"'));assert(readings.includes('id="reading-filters"'));
  assert(readings.includes('role="status" aria-live="polite"'));
- const {fillReadingViews}=await import('../web/readings.js');assert(fillReadingViews(readings,preview,'interpretations',{}).includes('id="reading-count" role="status" aria-live="polite">29 readings'));
+ const {fillReadingViews}=await import('../web/readings.js');assert(fillReadingViews(readings,preview,'interpretations',{}).includes('id="reading-count" role="status" aria-live="polite">35 readings'));
  assert(renderPage(preview,'interpretation',{},'R6I001').includes('Back to the phrase explorer'));
  const about=renderPage(preview,'evaluate');assert(about.includes('Confirmed precedent'));assert(about.includes('Firsthand report'));assert(about.includes('not a verified R6 solution'));
  const group=renderPage(preview,'theory',{},'T016');assert(group.includes('Thematic route group · T016'));assert(group.includes('not one of the 15 developed theory pages'));
@@ -104,7 +104,7 @@ test('new unapproved follow-ups stay out of public pages and search beside appro
  const draft=structuredClone(raw.investigations[0]);Object.assign(draft,{id:'L999',date:'2026-11-25',title:'UNPUBLISHED-CHECK-ONLY',publication_state:'draft',featured:false,updates:null});
  const db=structuredClone(raw);db.investigations.push(draft);
  const publicView=publicData(db),reviewView=publicData(db,{includeDraftInvestigations:true});
- assert.equal(publicView.investigations.length,15);assert.equal(reviewView.investigations.length,16);
+ assert.equal(publicView.investigations.length,20);assert.equal(reviewView.investigations.length,21);
  assert(!JSON.stringify(buildSearchIndex(publicView)).includes('UNPUBLISHED-CHECK-ONLY'));
  assert(!renderPage(publicView,'investigations').includes('UNPUBLISHED-CHECK-ONLY'));
  assert(publicView.investigations.some(e=>e.id==='L005'));assert(publicView.investigations.some(e=>e.id==='L006'&&e.updates==='L005'));
@@ -113,6 +113,6 @@ test('new unapproved follow-ups stay out of public pages and search beside appro
 test('publication wording keeps report limitations without exposing maintenance phrasing',async()=>{
  const publicText=JSON.stringify(publicData(raw));assert(!/raw exports|historical handoff|archived audit|raw clips/i.test(publicText));
  const r=raw.routes.find(r=>r.id==='R074');assert(r.description.includes('original recording was unavailable'));assert(r.description.includes('Separate experiments used summoned skeletons'));
- assert(raw.breakdowns.find(b=>b.id==='R099').test_coverage.includes('not independently rechecked'));
+ assert(raw.breakdowns.find(b=>b.id==='R099').test_coverage.includes('6.83 s'));
  const readme=await fs.readFile(path.join(ROOT,'README.md'),'utf8');assert(!/raw exports|private notes|historical source snapshots/i.test(readme));
 });

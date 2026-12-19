@@ -9,10 +9,10 @@ import {loadSite,pagesFor,documentFor} from '../scripts/site.mjs';
 import {setBasePath,routeUrl,hashUrl} from '../web/urls.js';
 const raw=await readDatabase(),db=publicData(raw),index=buildSearchIndex(db);
 
-test('the 147 detailed entries map to exactly 29 interpretations and all 118 routes',()=>{
- assert.equal(db.breakdowns.length,147);assert.equal(db.breakdowns.filter(b=>b.kind==='interpretation').length,29);
- assert.equal(db.breakdowns.filter(b=>b.id.startsWith('R')).length,104);assert.equal(db.breakdowns.filter(b=>b.id.startsWith('N')).length,14);
- assert.equal(new Set(db.breakdowns.map(b=>b.subject_id)).size,147);
+test('the 161 detailed entries map to exactly 35 interpretations and all 126 routes',()=>{
+ assert.equal(db.breakdowns.length,161);assert.equal(db.breakdowns.filter(b=>b.kind==='interpretation').length,35);
+ assert.equal(db.breakdowns.filter(b=>b.id.startsWith('R')).length,104);assert.equal(db.breakdowns.filter(b=>b.id.startsWith('N')).length,22);
+ assert.equal(new Set(db.breakdowns.map(b=>b.subject_id)).size,161);
  for(const b of db.breakdowns){const html=renderPage(db,b.kind==='interpretation'?'interpretation':'route',{},b.subject_id);for(const key of ['proposal','support','weakness','test_coverage','assessment'])assert(html.includes(b[key].replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;').replaceAll("'",'&#39;')),b.id+'.'+key);}
  const broken=structuredClone(raw);broken.breakdowns[0].subject_id='R999';assert.throws(()=>validate(broken),/missing interpretations/);
 });
@@ -52,7 +52,7 @@ test('guide uses original Journal transcription and keeps behavior separate from
 
 test('new static detail URLs and all legacy canonical URLs survive under a Pages prefix',async()=>{
  const site=await loadSite({SITE_URL:'https://example.test/hunt/',GOOGLE_SITE_VERIFICATION:'public_verification_fixture'},{production:true});const pages=pagesFor(db,site);
- assert.equal(pages.filter(p=>p.route==='route').length,118);assert.equal(pages.filter(p=>p.route==='route'&&p.index).length,118);
+ assert.equal(pages.filter(p=>p.route==='route').length,126);assert.equal(pages.filter(p=>p.route==='route'&&p.index).length,126);
  for(const id of ['T001','T015','R6I001','R6I026','I001','E015'])assert(pages.some(p=>p.id===id));
  assert.equal(routeUrl('route','N012'),'/hunt/routes/N012/');assert.equal(hashUrl('#/theory/T002'),'/hunt/theories/T002/');
  const html=documentFor(pages.find(p=>p.route==='guide'),db,site,await fs.readFile(path.join(ROOT,'web/index.html'),'utf8'));assert(html.includes('public_verification_fixture'));assert(html.includes('form-action \'self\''));assert(!html.includes('__ABOUT_METHOD__'));

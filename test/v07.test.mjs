@@ -43,8 +43,8 @@ test('the new source readings and reported procedures retain their scope and sta
 
 test('the released outcome log keeps the four latest entries, nested history and named route groups',()=>{
  const preview=publicData(raw,{includeDraftInvestigations:true});const html=renderPage(preview,'investigations');
- assert.equal(preview.investigations.length,15);assert.equal(db.investigations.length,15);
- for(const id of ['L001','L006','L007','L008','L009','L010','L011','L012','L013','L014','L015'])assert(html.includes('id="'+id+'"'));
+ assert.equal(preview.investigations.length,20);assert.equal(db.investigations.length,20);
+ for(const id of ['L001','L006','L007','L008','L009','L010','L011','L012','L013','L014','L015','L016','L017','L018','L019','L020'])assert(html.includes('id="'+id+'"'));
  assert(html.includes('View older investigations'));assert(html.includes('Recently parked investigations'));assert(html.includes('Current research focus'));assert(html.includes('R094'));
  const recent=html.split('<h2>Latest research outcomes</h2>')[1].split('<details class="older-investigations">')[0];assert.equal((recent.match(/class="investigation-entry/g)||[]).length,4);
  assert(!html.includes('· undefined'));
@@ -68,7 +68,7 @@ test('the guide shows R5 presence without assuming how the Feather was recognize
 
 test('the full parking list retains all parked routes and readings with reopen criteria',async()=>{
  const {parkedRecords}=await import('../web/patterns.js');const html=renderPage(db,'parking');
- assert.equal((html.match(/class="parked-record"/g)||[]).length,63);
+ assert.equal((html.match(/class="parked-record"/g)||[]).length,68);
  for(const id of ['R6I009','R6I002','R6I005','R6I007'])assert(html.includes('/interpretations/'+id+'/'));
  assert(parkedRecords(db,{q:'GIVE'}).includes('N004'));assert.equal(parkedRecords(db,{status:'Retired'}),'');
  assert(html.includes('What would reopen it'));assert(html.includes('Parked is not a negative test result'));
@@ -87,8 +87,8 @@ test('search startup preserves early typing without erasing query-string searche
  assert.deepEqual(bootSearchFilters({q:'Journal'},{q:'',type:'Route theory'},{q:'',type:''}),{q:'Journal',type:'Route theory'});
 });
 
-test('all 118 routes have a unique detailed entry with the same name; all 29 readings remain',()=>{
- assert.equal(db.config.version,'0.7.0');assert.equal(db.routes.length,118);assert.equal(db.breakdowns.length,147);assert.equal(db.interpretations.length,29);
+test('all 126 routes have a unique detailed entry with the same name; all 35 readings remain',()=>{
+ assert.equal(db.config.version,'0.8.0');assert.equal(db.routes.length,126);assert.equal(db.breakdowns.length,161);assert.equal(db.interpretations.length,35);
  for(const r of db.routes){const matches=db.breakdowns.filter(b=>b.subject_id===r.id);assert.equal(matches.length,1,r.id);assert.equal(matches[0].title,r.title);}
  for(const i of db.interpretations)assert.equal(db.breakdowns.find(b=>b.subject_id===i.id).title,i.title);
  for(const id of ['N013','N014'])assert(db.theory_routes.some(j=>j.route_id===id&&j.theory_id==='T010'));
