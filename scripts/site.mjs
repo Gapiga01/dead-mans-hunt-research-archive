@@ -21,6 +21,7 @@ export async function loadSite(env=process.env,{production=false}={}){
  return {...config,name:SITE_NAME,url:u.href,basePath:u.pathname,local,verification,google_form_url:form};
 }
 const descriptions={
+ field:'Follow the early solves, compare multiplayer reports and see what the Journal, page turns and Scorpius actually tell hunters.',
  home:"Explore Hypixel SkyBlock Dead Man's Hunt research, solved R1–R5 mechanics, R6 interpretations, attributed reports and historical routes.",
  guide:'Read the solved Dead Man’s Hunt R1–R5 steps, compare original Journal fields and recordings, and reproduce the first- and last-letter check.',
  explore:'Explore the unsolved Dead Man’s Hunt Riddle 6 and the evidence for how a player might discover and perform its next action.',
@@ -37,7 +38,7 @@ const descriptions={
  sources:'Follow original Dead Man’s Hunt player reports, game documentation, developer notes and literary sources, with contributor credit and verification limits.',
  contribute:'Submission availability for the Dead Man’s Hunt Research Archive. Submissions are closed until a Google Form is connected and tested.'
 };
-const names={home:SITE_NAME,guide:'Start Here — R1–R5',explore:'Explore R6',search:'Search the archive',investigations:'Investigation Log',interpretations:'Ways to read R6',theories:'Dead Man’s Hunt theories',questions:'Open research questions',tests:'Tests and observations',archive:'Research Archive',parking:'Parked and retired ideas',categories:'Research categories',evaluate:'About, credits & corrections',sources:'Sources and contributor credits',contribute:'Contributions & corrections'};
+const names={field:'Community discoveries — December 2026',home:SITE_NAME,guide:'Start Here — R1–R5',explore:'Explore R6',search:'Search the archive',investigations:'Investigation Log',interpretations:'Ways to read R6',theories:'Dead Man’s Hunt theories',questions:'Open research questions',tests:'Tests and observations',archive:'Research Archive',parking:'Parked and retired ideas',categories:'Research categories',evaluate:'About, credits & corrections',sources:'Sources and contributor credits',contribute:'Contributions & corrections'};
 export function pagesFor(db,site){
  setBasePath(site.basePath);
  const pages=Object.keys(names).map(route=>({route,id:null,filters:{},index:!['contribute','search'].includes(route)&&(route!=='investigations'||db.investigations.length>0)}));

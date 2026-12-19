@@ -1,6 +1,6 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
-import {ROOT,readDatabase,publicData,csv} from './data.mjs';
+import {ROOT,readDatabase,publicData} from './data.mjs';
 import {loadSite,pagesFor,documentFor,sitemapFor,robotsFor} from './site.mjs';
 import {webAssets} from './public-files.mjs';
 import {buildSearchIndex} from '../web/search.js';
@@ -23,5 +23,5 @@ await fs.mkdir(path.join(dist,'data'),{recursive:true});await fs.writeFile(path.
 await fs.writeFile(path.join(dist,'data/search-index.json'),JSON.stringify(buildSearchIndex(data)));
 await fs.writeFile(path.join(dist,'.nojekyll'),'');
 await fs.writeFile(path.join(dist,'build-manifest.json'),JSON.stringify({site_url:site.url,mode:site.local?'local-review':'public-ready',pages:pages.map(({pathname,index,url})=>({pathname,index,url})),name:site.name},null,2));
-await fs.mkdir(path.join(ROOT,'database/csv'),{recursive:true});for(const [name,rows] of Object.entries(db))if(Array.isArray(rows))await fs.writeFile(path.join(ROOT,'database/csv',name+'.csv'),csv(rows));
+// Public and preview builds deliberately omit CSV exports.
 console.log(`Built ${pages.length} HTML pages (${pages.filter(p=>p.index).length} sitemap entries), ${data.theories.length} developed theories, ${data.interpretations.length} readings, ${data.breakdowns.length} detailed entries and ${data.routes.length} route records. Mode: ${site.local?'local review (noindex)':'public-ready'}. No publication performed.`);

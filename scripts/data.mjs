@@ -1,7 +1,7 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
 export const ROOT=path.resolve(import.meta.dirname,'..');
-export const tables=['config','categories','theories','routes','observations','experiments','sources','theory_routes','theory_experiments','interpretations','questions','interpretation_groups','interpretation_angles','legacy_interpretations','breakdowns','riddles','investigations','patterns'];
+export const tables=['fieldnotes','config','categories','theories','routes','observations','experiments','sources','theory_routes','theory_experiments','interpretations','questions','interpretation_groups','interpretation_angles','legacy_interpretations','breakdowns','riddles','investigations','patterns'];
 export async function readDatabase(root=ROOT){return Object.fromEntries(await Promise.all(tables.map(async name=>[name,JSON.parse(await fs.readFile(path.join(root,'database',name+'.json'),'utf8'))])));}
 export function safeUrl(value){try{const u=new URL(value);return ['https:','http:'].includes(u.protocol);}catch{return false;}}
 export function validate(db){
