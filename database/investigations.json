@@ -56,7 +56,7 @@
     "title": "One chain, three pairs, or both?",
     "hypothesis": "Earlier steps might form pairs while still passing information or conditions into later riddles.",
     "status": "Watchlist",
-    "featured": true,
+    "featured": false,
     "publication_state": "approved",
     "investigated": "I compared the chain and pair readings against the documented R4/R5 relationship and the offering-name lengths.",
     "why": "R5 explicitly refers to past offerings, while the first four answer-name lengths form two equal adjacent pairs.",
@@ -101,7 +101,7 @@
     "title": "Could earlier patches have prepared mechanics for the Dead Man’s Hunt?",
     "hypothesis": "Some mechanics may have been introduced or refined between the December 2025 election and the October 2026 launch, mixed into ordinary updates.",
     "status": "Needs verification",
-    "featured": true,
+    "featured": false,
     "publication_state": "approved",
     "investigated": "I checked original developer announcements for changes to Frozen Corpse loot, Wisp progression, Shaggy and the Arachne Crystal, salvage and Reforge Stones.",
     "why": "The working chronology places Dra2oon’s election in December 2025 and the Hunt launch on 6 October 2026: roughly ten months. That allows a preparation window, but does not establish when R6 was designed.",
@@ -169,7 +169,7 @@
     "title": "What does “the body is not enough” actually require?",
     "hypothesis": "The clue may describe an incomplete object, an incomplete process or information the body cannot supply.",
     "status": "Active",
-    "featured": true,
+    "featured": false,
     "publication_state": "approved",
     "investigated": "I separated three readings of insufficiency and checked whether the wording requires us to make a body disappear during the experiment.",
     "why": "A remains-based item can fit the last sentence while leaving the first sentence unexplained.",
@@ -729,5 +729,208 @@
       "S004"
     ],
     "updates": null
+  },
+  {
+    "id": "L016",
+    "updates": null,
+    "topic": "Trial and Q&A",
+    "title": "The Scorpius hint was conditional",
+    "date": "2026-12-19",
+    "publication_state": "approved",
+    "status": "Reference only",
+    "hypothesis": "The Lake question might direct hunters to earlier feedback.",
+    "investigated": "Compared the trial, the December Q&A and the earlier TimeDeo exchange.",
+    "why": "This affects what an R6 hunter can infer before choosing a test.",
+    "evidence": [
+      {
+        "label": "Reported",
+        "text": "The Guilty verdict on 8 December meant the promised Innocent hint was missed. On 10 December Mrkeith confirmed the Hunt was solvable at that time. The answer does not date solvability to launch."
+      }
+    ],
+    "against": [
+      "TimeDeo knew the answer and was unsurprised by the stall. He also said he did not design the Hunt. Filmgoer’s comments about more light on Divan concern lore. A reaction to a question does not promise a rewrite."
+    ],
+    "assessment": "I would use the question to review feedback. It never names an object or operation.",
+    "next_evidence": "Require a specific in-game selector before reviving a lighting or lore test.",
+    "source_ids": [
+      "S063",
+      "S064",
+      "S065",
+      "S066",
+      "S071"
+    ],
+    "route_ids": [
+      "N016",
+      "N012"
+    ],
+    "theory_ids": [
+      "T002",
+      "T003"
+    ],
+    "interpretation_ids": [
+      "R6I032"
+    ],
+    "featured": false
+  },
+  {
+    "id": "L017",
+    "updates": "L008",
+    "topic": "Puzzle audio",
+    "title": "The first page turn is already in R2",
+    "date": "2026-12-19",
+    "publication_state": "approved",
+    "status": "Reference only",
+    "hypothesis": "A sound may mark the transition from receiving the book to updating it.",
+    "investigated": "Compared the clips to game samples at their original speed.",
+    "why": "This affects what an R6 hunter can infer before choosing a test.",
+    "evidence": [
+      {
+        "label": "Observed",
+        "text": "The R1 burp-like sound peaks near the drop warning at 6.30 s. Consumption text follows around 6.80 s with a close match to the Drowned conversion sample at 6.83 s. The surfacing line follows at about 7.85 s and pickup near 12 s. R2 has both a burp-like sound and a page turn. R3–R5 each have one strong page-turn match."
+      }
+    ],
+    "against": [
+      "A second recording from the Jungle also matches the conversion family. A sample match cannot establish transformation, a speaker or a change in hunger."
+    ],
+    "assessment": "I can place the page turns. The source of the burp remains open.",
+    "next_evidence": "Look for the same drop warning outside the Hunt.",
+    "source_ids": [
+      "S074",
+      "S076"
+    ],
+    "route_ids": [
+      "R099"
+    ],
+    "theory_ids": [
+      "T011"
+    ],
+    "interpretation_ids": [
+      "R6I032"
+    ],
+    "featured": false
+  },
+  {
+    "id": "L018",
+    "updates": "L002",
+    "topic": "Riddle structure",
+    "title": "Who supplies the setup and who advances?",
+    "date": "2026-12-19",
+    "publication_state": "approved",
+    "status": "Active",
+    "hypothesis": "The player who finishes an interaction may rely on a condition someone else prepared.",
+    "investigated": "Compared a cross-co-op R5 success with passive-player failure at R4.",
+    "why": "This affects what an R6 hunter can infer before choosing a test.",
+    "evidence": [
+      {
+        "label": "Reported",
+        "text": "Lanturn reported an R5 clear across separate co-ops with Amotorem providing three Callings and Lanturn throwing the Feather. A separate R5 success included three Goblin Eggs."
+      }
+    ],
+    "against": [
+      "A passive R4 observer did not progress. That does not establish that every throw must come from one player."
+    ],
+    "assessment": "I would keep the two accounts separate. Both identify the Feather thrower as the player who advanced, but only the December report specifies separate co-ops.",
+    "next_evidence": "For R4, distinguish a helper supplying two throws from a bystander contributing none. The accounts of the split conflict.",
+    "source_ids": [
+      "S058",
+      "S061",
+      "S078",
+      "S079",
+      "S081",
+      "S083"
+    ],
+    "route_ids": [
+      "R004",
+      "R050"
+    ],
+    "theory_ids": [
+      "T002",
+      "T003"
+    ],
+    "interpretation_ids": [
+      "R6I032"
+    ],
+    "featured": true
+  },
+  {
+    "id": "L019",
+    "updates": "L012",
+    "topic": "Journal evidence",
+    "title": "Four updates, three twice-changed slots",
+    "date": "2026-12-19",
+    "publication_state": "approved",
+    "status": "Active",
+    "hypothesis": "Start comparison when the Chestplate disappears and the Journal becomes available.",
+    "investigated": "Compared the first row at five points in the recordings.",
+    "why": "This affects what an R6 hunter can infer before choosing a test.",
+    "evidence": [
+      {
+        "label": "Observed",
+        "text": "From the first Journal to R6, only R3, R4 and R5 move from gray to green to an item. R2 begins green. R6 ends green. Each update solves one clue and opens the next."
+      }
+    ],
+    "against": [
+      "Any linear quest interface could produce this pattern."
+    ],
+    "assessment": "I see a possible grouping for the last three solved instructions. A linear quest menu could also explain it.",
+    "next_evidence": "Look for a cue that selects these slots independently of their colour changes.",
+    "source_ids": [
+      "S074",
+      "S059",
+      "S060"
+    ],
+    "route_ids": [
+      "R001",
+      "R010"
+    ],
+    "theory_ids": [
+      "T002",
+      "T003"
+    ],
+    "interpretation_ids": [
+      "R6I032"
+    ],
+    "featured": true
+  },
+  {
+    "id": "L020",
+    "updates": "L015",
+    "topic": "Solution discovery",
+    "title": "Can we assemble the rules instead of the items?",
+    "date": "2026-12-19",
+    "publication_state": "approved",
+    "status": "Active",
+    "hypothesis": "Consider a single final action and the facts the Lake can check at that instant.",
+    "investigated": "R3 asks where the thrower is when the item hits. R4 asks which qualifying arrivals happened recently. R5 asks what was already there before the triggering arrival.",
+    "why": "This affects what an R6 hunter can infer before choosing a test.",
+    "evidence": [
+      {
+        "label": "Reported",
+        "text": "A community report describes three Callings within ten seconds, left in the water, followed by a Griffin Feather. The thrower reported moving 50 blocks away before contact. The account gives no stage or Journal outcome."
+      }
+    ],
+    "against": [
+      "The earlier clues each select a condition. R6 supplies no independent reason to reuse 50 blocks or ten seconds, or to choose a new trigger. A visible change would need a Journal check."
+    ],
+    "assessment": "I doubt every earlier rule carries forward literally. One stack works on R5 even though R4 required separate throws.",
+    "next_evidence": "A current state and a past event can look identical. An empty Lake could have started empty, or a particular item could have just left. A disappearance by pickup, despawn or accepted consumption would be three different histories.",
+    "source_ids": [
+      "S058",
+      "S059",
+      "S061"
+    ],
+    "route_ids": [
+      "R004",
+      "R005",
+      "R094"
+    ],
+    "theory_ids": [
+      "T002",
+      "T003"
+    ],
+    "interpretation_ids": [
+      "R6I032"
+    ],
+    "featured": true
   }
 ]

@@ -195,8 +195,8 @@
     "topic": "Journal evidence",
     "state": "Open",
     "why": "A returned object and a retained Journal instruction would support different follow-up questions.",
-    "known": "The Alpha clip shows the visible drops disappear and the solved condition remain readable. It lacks a full pickup or inventory check.",
-    "answer_needed": "An uncut first clear on Main with the lake surface, inventory, messages and newly opened R6 tooltip.",
+    "known": "Main footage also shows an ordinary update and a short underwater view. Neither recording gives a complete pickup and inventory comparison.",
+    "answer_needed": "An uninterrupted first-clear recording with inventory and sack counts before and after the update.",
     "how": "Look for an existing original recording. Compare before the Feather arrives through disappearance, any pickup, and the R6 Journal opening.",
     "would_change": "A documented return would select a physical object to investigate. Its absence in a complete capture would narrow that procedure.",
     "interpretation_ids": [
@@ -213,7 +213,8 @@
       "S036",
       "S038"
     ],
-    "priority": "Start here"
+    "priority": "Start here",
+    "last_reviewed": "2026-12-19"
   },
   {
     "id": "Q009",
@@ -221,7 +222,7 @@
     "topic": "Discovery history",
     "state": "Needs source check",
     "why": "A known successful action and the evidence that first suggested it answer different questions.",
-    "known": "R1 offers a genuine extraction control. For R5, the available explanation by Jonas / JustCody followed the successful attempt.",
+    "known": "Jonas later described following D, E, F and guessing G despite A. That heuristic does not establish a deliberate sequence. Griffin Feather lore remains a possible independent reading.",
     "answer_needed": "Dated pre-success messages or recordings identifying the clue or observation that selected the item and conditions.",
     "how": "Trace each stage separately. Label successful procedure, contemporary reasoning and retrospective explanation in chronological order.",
     "would_change": "A documented recognition path would tell us which cues are reasonable to investigate for R6.",
@@ -238,6 +239,76 @@
       "S004",
       "S052",
       "S053"
+    ],
+    "priority": "Start here",
+    "last_reviewed": "2026-12-19"
+  },
+  {
+    "id": "Q010",
+    "title": "Which R4 and R5 conditions survive the change of role?",
+    "topic": "Condition transfer",
+    "state": "Open",
+    "why": "This changes which earlier tests count as evidence for R6.",
+    "known": "R3 asks where the thrower is when the item hits. R4 asks which qualifying arrivals happened recently. R5 asks what was already there before the triggering arrival.",
+    "answer_needed": "Identify a condition before choosing an item.",
+    "how": "Compare timed Calling arrivals with three units delivered in one stack. Then look for the specific R6 words selecting either.",
+    "would_change": "A proposed rule that requires three separate throws for R5 already fails.",
+    "interpretation_ids": [
+      "R6I032"
+    ],
+    "theory_ids": [
+      "T002",
+      "T003"
+    ],
+    "source_ids": [
+      "S058",
+      "S061"
+    ],
+    "priority": "Start here"
+  },
+  {
+    "id": "Q011",
+    "title": "Did unrelated items interrupt R4?",
+    "topic": "Multiplayer",
+    "state": "Open",
+    "why": "This changes which earlier tests count as evidence for R6.",
+    "known": "Lanturn reported an R5 clear across separate co-ops with Amotorem providing three Callings and Lanturn throwing the Feather. A separate R5 success included three Goblin Eggs.",
+    "answer_needed": "R4 footage showing who threw each item and when extras arrived.",
+    "how": "Compare extras sitting in water before the first call with an unrelated arrival between calls. Keep the thrower and timing fixed.",
+    "would_change": "This separates a possible interrupted sequence from a general restriction on extra drops.",
+    "interpretation_ids": [
+      "R6I032"
+    ],
+    "theory_ids": [
+      "T002",
+      "T003"
+    ],
+    "source_ids": [
+      "S058",
+      "S059"
+    ],
+    "priority": "Start here"
+  },
+  {
+    "id": "Q012",
+    "title": "Which change actually advances the Journal?",
+    "topic": "Feedback",
+    "state": "Open",
+    "why": "This changes which earlier tests count as evidence for R6.",
+    "known": "From the first Journal to R6, only R3, R4 and R5 move from gray to green to an item. R2 begins green. R6 ends green. Each update solves one clue and opens the next.",
+    "answer_needed": "A comparison isolating a change in the Journal from ordinary sounds or disappearing items.",
+    "how": "Compare the original and reopened tooltip around the proposed event. Record what was on screen before pickup.",
+    "would_change": "An unlocked R7 identifies real progress. A sound alone does not.",
+    "interpretation_ids": [
+      "R6I032"
+    ],
+    "theory_ids": [
+      "T002",
+      "T003"
+    ],
+    "source_ids": [
+      "S074",
+      "S076"
     ],
     "priority": "Start here"
   }

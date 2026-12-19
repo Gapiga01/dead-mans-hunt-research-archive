@@ -94,5 +94,13 @@
   {
     "theory_id": "T005",
     "experiment_id": "E019"
+  },
+  {
+    "theory_id": "T002",
+    "experiment_id": "E020"
+  },
+  {
+    "theory_id": "T002",
+    "experiment_id": "E021"
   }
 ]

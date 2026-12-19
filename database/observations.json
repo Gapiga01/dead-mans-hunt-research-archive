@@ -74,12 +74,12 @@
   {
     "id": "O008",
     "label": "Reported",
-    "text": "Gapiga reports burps at R1/R2, and page turns without burps at R3–R5.",
+    "text": "The initial comparison flagged burp-like sounds in R1 and R2. The newer comparison also detects a page turn in R2. See O023.",
     "source_ids": [
       "S009"
     ],
-    "limitation": "Sound origin, distance, settings and unrelated effects can confound the comparison.",
-    "last_reviewed": "2026-11-13"
+    "limitation": "A second recording from the Jungle also matches the conversion family. A sample match cannot establish transformation, a speaker or a change in hunger.",
+    "last_reviewed": "2026-12-19"
   },
   {
     "id": "O009",
@@ -194,5 +194,80 @@
     ],
     "text": "In the R5 Alpha clip, neither drop representation is visible in the filmed pool by 3.10 s. At 5.90 s the solved tooltip still records the Griffin Feather and three Callings already present.",
     "limitation": "Sampled frames do not establish exact entity count, merge history, a pickup or a Main-server return. The clip has no complete inventory checkpoint."
+  },
+  {
+    "id": "O020",
+    "label": "Reported",
+    "text": "On 17 December Lanturn reported progressing on R5 outside a shared co-op. Amotorem supplied the three Callings and Lanturn threw the Griffin Feather.",
+    "limitation": "Firsthand account. We have no continuous recording of this clear. An earlier Alpha example is linked separately.",
+    "source_ids": [
+      "S083",
+      "S061",
+      "S078"
+    ]
+  },
+  {
+    "id": "O021",
+    "label": "Reported",
+    "text": "Amotorem reported R3 success with Feather Talisman and three extra Arachne Fragments. Feather Artifact failed in the reported comparison. R5 worked with three extra Goblin Eggs.",
+    "limitation": "These reports cover those extras. They do not establish that every unrelated drop is ignored.",
+    "source_ids": []
+  },
+  {
+    "id": "O022",
+    "label": "Reported",
+    "text": "R4 failed in one trial with additional items. In a separate attempt Lanturn stayed passive as a helper threw all three Callings and did not advance.",
+    "limitation": "The two reports do not isolate what happened between throws. A failed 2+1 split and a secondhand claim of success also disagree. Neither identifies a universal R4 ownership rule.",
+    "source_ids": [
+      "S058",
+      "S079"
+    ]
+  },
+  {
+    "id": "O023",
+    "label": "Observed",
+    "text": "One strong page-turn match in each successful clip from R2 through R5. The R1 recording has no comparable match.",
+    "limitation": "The same sound files serve multiple game events. The recordings do not identify an awake or hungry speaker.",
+    "source_ids": [
+      "S074",
+      "S076"
+    ]
+  },
+  {
+    "id": "O024",
+    "label": "Observed",
+    "text": "R2 was already readable on receipt. R3, R4 and R5 are the only slots that moved from locked to readable to solved between receipt and the first R6 screen.",
+    "limitation": "A linear quest book would naturally do this. The grouping alone predicts no submission.",
+    "source_ids": [
+      "S074"
+    ]
+  },
+  {
+    "id": "O025",
+    "label": "Reported",
+    "text": "Jyn_C reported an R3 update while the Journal was stored in the Bank Vault. JJSR reported the same solved entries on a replacement book.",
+    "limitation": "Neither account tests R6 without access to any copy. Do not discard a Journal to test it.",
+    "source_ids": [
+      "S058",
+      "S047"
+    ]
+  },
+  {
+    "id": "O026",
+    "label": "Observed",
+    "text": "An underwater Calling returns to the hotbar before the rethrow and the R4 update at about 8:30.",
+    "limitation": "At least the final throw can work submerged. The video does not prove that one unit supplied all three throws.",
+    "source_ids": [
+      "S059"
+    ]
+  },
+  {
+    "id": "O027",
+    "label": "Reported",
+    "text": "Jyn_C reported failure with four Callings and a Feather. Rubyrak reported two untouched R4 survivors plus one new Calling failed, followed by success with three fresh drops.",
+    "limitation": "Four named units and three named units plus unrelated extras test different questions. Neither account isolates the internal counting rule.",
+    "source_ids": [
+      "S058"
+    ]
   }
 ]

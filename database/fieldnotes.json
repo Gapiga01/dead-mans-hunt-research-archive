@@ -1,0 +1,308 @@
+{
+  "notes": [
+    {
+      "id": "AR-01",
+      "title": "R1: Ravenous Lake + surviving Journal",
+      "date": "2026-11-23",
+      "text": "The Chestplate vanished. A Journal that had been hidden inside it surfaced whole. Hunger is described once, without a meter."
+    },
+    {
+      "id": "AR-02",
+      "title": "Journal item identity vs player progression",
+      "date": "2026-11-19",
+      "text": "A replacement Journal reportedly kept the same entries. R3 also progressed with the book stored away. Losing every copy is a separate question."
+    },
+    {
+      "id": "AR-03",
+      "title": "R4 → R5 arrivals, existing entities and consumption",
+      "date": "2026-11-20",
+      "text": "R4 counted throws. R5 accepted a fresh stack of three. A later report even separates the player who set up the Lake from the one who advanced."
+    },
+    {
+      "id": "AR-04",
+      "title": "Journal text extraction and author design",
+      "date": "2026-11-23",
+      "text": "Taking the first and last letters of each solved item gives DE EE FN AG GR. Derfla false rearranged these into FANG DEGREE. The order and an in-game action are missing."
+    },
+    {
+      "id": "AR-05",
+      "title": "Skeletor native merge: original test record",
+      "date": "2026-11-20",
+      "text": "One account describes the native skull merge in the Catacombs with no progress. Summoned skeletons expiring elsewhere are a different procedure."
+    },
+    {
+      "id": "AR-06",
+      "title": "Lake Offering system vs ravenous wording",
+      "date": "2026-11-21",
+      "text": "A planned gemstone system would influence Mineshafts. A development plan cannot establish an active Hunt mechanic."
+    },
+    {
+      "id": "AR-07",
+      "title": "Better Together ending: five-region regrouping",
+      "date": "2026-11-19",
+      "text": "Five representatives regrouped after the event ended without reported progress. Staying together across the ending would test something different."
+    },
+    {
+      "id": "AR-08",
+      "title": "Yogi Berry hunger / Critter Safari expiry",
+      "date": "2026-11-19",
+      "text": "The Birdfeeder affects hunger. The berry vanishes on leaving Critter Safari. No effect has been connected to the Journal."
+    },
+    {
+      "id": "AR-09",
+      "title": "Fossil-pet group condition experiments",
+      "date": "2026-11-19",
+      "text": "Hunters gathered with fossil pets. The available account lacks a decisive Journal check. An equipped pet and a reconstructed fossil test different operations."
+    },
+    {
+      "id": "AR-10",
+      "title": "Toil Log → Rotting Branch rename (Hunt release)",
+      "date": "2026-11-20",
+      "text": "Toil Log kept its item ID through the Rotting Branch rename during a wider reforge update. No clue selects an axe."
+    },
+    {
+      "id": "AR-11",
+      "title": "R6 meaning A: body necessary but insufficient",
+      "date": "2026-11-20",
+      "text": "The Locket and Caged Wisp can each become something else. Neither recipe explains which companion material the Hunt would select."
+    },
+    {
+      "id": "AR-12",
+      "title": "R6 meaning B: body gone; assemble what survives",
+      "date": "2026-11-21",
+      "text": "R1 demonstrates revelation. A book recovered in one piece still leaves the verb “assemble” unexplained."
+    },
+    {
+      "id": "AR-13",
+      "title": "R5→R6: vanished offerings, surviving Journal information",
+      "date": "2026-11-21",
+      "text": "The R5 icon gives the Feather. Its text also retains the quantity and timing of the Callings. A list of icons loses that information."
+    },
+    {
+      "id": "AR-14",
+      "title": "Finding the next action versus performing it",
+      "date": "2026-11-24",
+      "text": "Decoding THROWINLAKE and performing the throw were distinct. R6 could likewise reveal a further action before it advances."
+    },
+    {
+      "id": "AR-15",
+      "title": "The World tarot card: fulfillment vs the ravenous lake",
+      "date": "2026-11-27",
+      "text": "The World card can suggest fulfillment. Its corner figures repeat elsewhere in tarot, leaving the choice of card open."
+    },
+    {
+      "id": "AR-16",
+      "title": "Scorpius title: TWINE acrostic",
+      "date": "2026-11-27",
+      "text": "The World Is Not Enough gives TWINE. The title also references Bond and gives no procedure for tying anything."
+    },
+    {
+      "id": "AR-17",
+      "title": "Alexander and Bellerophon: wanting more",
+      "date": "2026-11-27",
+      "text": "Karma Akabane compared Alexander’s grave with his ambition in life. The Bellerophon parallel also lacks an in-game target."
+    },
+    {
+      "id": "AR-19",
+      "title": "Scorpius novel: two clues survive the Thames body",
+      "date": "2026-11-27",
+      "text": "In the novel Scorpius, a diary and a card provide separate leads. The Hunt has yet to reveal an equivalent second trace."
+    },
+    {
+      "id": "AR-20",
+      "title": "2023 Great Spook: target and condition from one clue",
+      "date": "2026-11-27",
+      "text": "A Great Spook clue identified Sirius by initials and a coin amount by word lengths. It shows how two instructions can share one clue without supplying the R6 rule."
+    },
+    {
+      "id": "AR-21",
+      "title": "Fallen Star meetings 5–6: clues and NPC absence",
+      "date": "2026-11-27",
+      "text": "Fallen Star meetings discuss routines and disappearance. The dialogue gives no demonstrated trigger when a player leaves."
+    },
+    {
+      "id": "AR-22",
+      "title": "Shaggy and Dalir: remote contact and old lake tests",
+      "date": "2026-11-27",
+      "text": "Two reports cover Shaggy’s remote exchange, including one followed by a Crystal offering. Their Journal outcomes remain unknown."
+    },
+    {
+      "id": "AR-23",
+      "title": "Tarot and the sky: fixed signs, Death and Orion",
+      "date": "2026-11-27",
+      "text": "Scorpio, Death, Temperance and Orion permit several readings. None predicts the earlier solutions in a consistent order."
+    },
+    {
+      "id": "AR-24",
+      "title": "Divination comparison: assemble surviving directions",
+      "date": "2026-11-27",
+      "text": "Two bearings can identify a location after a Compass is consumed. The Hunt still needs to supply a target and a way to take bearings."
+    },
+    {
+      "id": "AR-25",
+      "title": "Aranya: hunger, Chyme and the Abiphone callback",
+      "date": "2026-11-27",
+      "text": "Aranya can announce hunger and give Chyme to another player. The Lake has no comparable documented readiness message."
+    },
+    {
+      "id": "AR-26",
+      "title": "Lake hunger: body versus contents or power",
+      "date": "2026-12-12",
+      "text": "The first sentence asks what is enough to find the next step. Reading it as enough food adds a second assumption."
+    },
+    {
+      "id": "AR-27",
+      "title": "Core attribute: carrier, extraction and syphoning",
+      "date": "2026-12-12",
+      "text": "An attribute can persist after using a shard. Extracting, fusing and unlocking the attribute have different results."
+    },
+    {
+      "id": "AR-28",
+      "title": "Manticore: hunger + composite core",
+      "date": "2026-12-12",
+      "text": "Manticore lore connects hunger and a composite core. A mixed offering report cannot isolate the Manticore Claw recipe."
+    },
+    {
+      "id": "AR-29",
+      "title": "Assembly as condition; event versus absence",
+      "date": "2026-12-12",
+      "text": "An already empty Lake and a Lake that just lost its last object look alike. A test has to say which history it created."
+    },
+    {
+      "id": "AR-30",
+      "title": "Admin interaction: solvability versus selection cues",
+      "date": "2026-12-12",
+      "text": "The December Q&A establishes solvability at that point. A checkmark gives no reliable information about the intended method."
+    },
+    {
+      "id": "AR-31",
+      "title": "Source-specific survivors versus generic currency",
+      "date": "2026-12-12",
+      "text": "A named part can preserve its source. Converting it to generic currency may discard the only clue that distinguished it."
+    },
+    {
+      "id": "AR-32",
+      "title": "Scorpius: exact dialogue, lawyer promise and verdict",
+      "date": "2026-12-12",
+      "text": "Scorpius asked about the Lake. A promised hint depended on an Innocent verdict. Guilty won."
+    },
+    {
+      "id": "AR-33",
+      "title": "Light: actual level, visual shadow and information",
+      "date": "2026-12-12",
+      "text": "Reported levels 0 through 5 do not isolate the effect of removing Glacite at a fixed position. A stat response would measure light only."
+    },
+    {
+      "id": "AR-34",
+      "title": "Divan lore, Shattered Locket and future Lake update",
+      "date": "2026-12-12",
+      "text": "The locket photograph is obscured. No verified observation identifies the sitter, the Chestplate owner or the Journal writer."
+    },
+    {
+      "id": "AR-36",
+      "title": "Crown of Avarice and staged hunger feedback",
+      "date": "2026-12-12",
+      "text": "The Crown explicitly reports hunger milestones. The Lake shares one adjective, with no established counter or coin threshold."
+    }
+  ],
+  "ideas": [
+    {
+      "id": "M01",
+      "title": "The Lake reveals an answer",
+      "idea": "A body or offering disappears. The Lake’s reaction or the Journal preserves facts that hunters can put together to find the next action.",
+      "cue": "R1 reveals a hidden Journal after the Chestplate is consumed. The solved R5 entry preserves item, quantity and order. Scorpius asks what the Lake tells us.",
+      "limit": "The R1 book appears whole. No R6 clue has picked out specific facts to combine or shown how they identify the next action."
+    },
+    {
+      "id": "M02",
+      "title": "Arrival → presence → possible absence",
+      "idea": "R4 counts repeated arrivals. R5 checks prior presence. R6 may care that something was present and then went away, with the next action using what survived.",
+      "cue": "R4 and R5 reuse the same item and number in different roles. R6 adds “when it is gone.” A possible third use of a Calling comes from this comparison.",
+      "limit": "R5 still needs the Feather to arrive, and R1 already includes disappearance. Neither the object that goes away nor a third Calling use is established."
+    },
+    {
+      "id": "M03",
+      "title": "Assemble physical remains",
+      "idea": "A corpse, container or crafted object leaves materials behind. Its survivors could be gathered, crafted, forged or fused into an offering.",
+      "cue": "The Hunt starts with Frozen Corpse loot. Existing SkyBlock mechanics assemble fragments or loot, with corpses, fossils and plates as examples.",
+      "limit": "The clue hasn’t identified which object or recipe to use. Ordinary crafting success is evidence for the recipe alone."
+    },
+    {
+      "id": "M04",
+      "title": "A power or effect survives",
+      "idea": "When a creature or other source goes away, a soul, attribute or temporary effect remains. Assembly could mean bringing those effects together.",
+      "cue": "Attribute Shards and effects that persist after a kill offer examples of what can survive the original source.",
+      "limit": "This fits many SkyBlock mechanics. The Hunt has yet to select a creature, effect or way to use the combined result."
+    },
+    {
+      "id": "M05",
+      "title": "The Lake’s appetite changes",
+      "idea": "R1 establishes an appetite. Later offerings could change what the Lake will accept, or leave it ready for an interaction other than feeding.",
+      "cue": "R1 says the Lake remains ravenous. R2 mentions waking it, and R4 and R5 change how the Lake accepts offerings.",
+      "limit": "No clear after R5 reports the Lake becoming full or changing a visible hunger counter. The clue’s stated goal is finding what comes next."
+    },
+    {
+      "id": "M06",
+      "title": "Light, shadow or visibility",
+      "idea": "Changing light, losing a shadow or making something visible could reveal the next action or set up a Lake interaction.",
+      "cue": "The short changes how the Lake looks near the end. The trial and Q&A use “shed light” wording. Hunters also tested lamps and Crystal Armor.",
+      "limit": "The wording can mean giving information. Existing light tests and footage leave open whether any measured change matters to the Hunt."
+    },
+    {
+      "id": "M07",
+      "title": "Mythology and transformation",
+      "idea": "A myth could name the body and the thing that survives it, then point to a matching SkyBlock item or action.",
+      "cue": "Ovid’s stories of Echo and Orpheus are prominent examples. The earlier Hunt steps also use Arachne and Griffin items.",
+      "limit": "Several stories fit. There’s no agreed mapping from one story to a particular R6 item, location or action."
+    },
+    {
+      "id": "M08",
+      "title": "The Dead Man and SkyBlock lore",
+      "idea": "A lost person’s identity could connect the Chestplate, Journal, other possessions or surviving records. The Lake might itself be a remnant, contain a surviving spirit, or preserve information about him.",
+      "cue": "R1 reveals a hidden Journal; the old Hungry for More rename, corpse backpack loot, Shattered Locket/Pendant of Divan and Scorpius’s question give possible links. Divan is a recurring candidate; filmgoer reportedly linked the Lake to his story in the Q&A. Roman threefold calls and Ovid are speculative parallels.",
+      "limit": "Parked: the owner, writer and Lake identity are unconfirmed. Planned offerings also explain the Lake’s behaviour; no consistent narrative predicts R6. The four-corpse perk-disable experiment did not remove a corpse. Reopen only with new lore or an actionable assembly rule."
+    },
+    {
+      "id": "M09",
+      "title": "Anagrams or letter extraction",
+      "idea": "The “body” is the middle of a piece of text. Removing it and arranging the letters left over could identify an item or condition.",
+      "cue": "R1 uses a word-initial clue. The two outside letters of each prior offering name can rearrange exactly to FANG DEGREE.",
+      "limit": "Other selections make different plausible phrases. A fixed extraction and an in-game action are still missing. Confidence is low."
+    },
+    {
+      "id": "M10",
+      "title": "Answer lengths, musical notes and layout",
+      "idea": "Two equal-length pairs followed by 14 would predict another 14-letter answer. If the first row covers all natural notes, R6 and R7 would start with B and C in either order.",
+      "cue": "Item initials are D E F A G. Lengths are 18, 18, 15, 15, 14 without spaces or apostrophes. The Journal has two rows of seven. Better Together has 14 letters and starts with B.",
+      "limit": "These are separate guesses. B and C conflict with the vowel-start prediction. Only two length pairs are complete, and no note order or performance has been established."
+    },
+    {
+      "id": "M11",
+      "title": "Vowel / consonant alternation",
+      "idea": "If the previous item-name initials alternate by letter type, the R6 answer should start with a vowel.",
+      "cue": "D, E, F, A, G alternate consonant, vowel, consonant, vowel, consonant. rHyS raised a vowel prediction early in the Hunt, also noting the use of “a” and “an.”",
+      "limit": "Use the item names for the comparison. R1’s solved wording uses “the.” Five names give a weak pattern, and a vowel would narrow an answer without giving the action."
+    },
+    {
+      "id": "M12",
+      "title": "R5 may recombine R3 and R4",
+      "idea": "R3 supplies the feather family and R4 supplies three Callings. R5 could combine those ideas in reverse order, Callings first and Feather last.",
+      "cue": "“Past offerings” could point to both. “Still linger” describes the Callings already in the water and could also fit the Griffin Feather’s long-lasting scent and fluffiness.",
+      "limit": "The two feathers are different items and the feather link is an interpretation. R5 clearly reuses the Callings, but R6 gives no equally explicit pointer to earlier offerings."
+    },
+    {
+      "id": "M13",
+      "title": "Earlier conditions as the remaining pieces",
+      "idea": "The items are gone, but the Journal preserves how each worked. A metapuzzle could ask us to reuse or transform those conditions instead of recovering the original drops.",
+      "cue": "R4’s three throws become R5’s three units already present. An older pairing reads R1/R2 as location, R3/R4 as distance and timing, and R5/R6 as presence and possible absence.",
+      "limit": "There’s one clear carryover between solved stages and no rule that chooses which earlier conditions to combine. The thematic pairs are a possible reading, not a decoded procedure."
+    },
+    {
+      "id": "M14",
+      "title": "Disappearance identifies the pieces",
+      "idea": "Removing a body could reveal which objects or facts belong together. They might have been beside the body, even if they were never part of it.",
+      "cue": "R1 reveals an object from inside the Chestplate. In one R4 clear, the final marked Calling disappeared while the two earlier Callings beside it stayed recoverable.",
+      "limit": "R4 makes the survivors observable, but it gives no R6 rule for selecting pieces. This reading needs a specific before-and-after change that reveals their relationship."
+    }
+  ]
+}

@@ -377,5 +377,42 @@
     "author": null,
     "date": "2026-11-19",
     "limitations": "This covers the reported regrouping. Remaining together through the ending is a different setup. No independently recorded Journal checkpoint."
+  },
+  {
+    "id": "E020",
+    "title": "Cross-co-op R5 setup",
+    "stage": "R5",
+    "procedure": "One hunter dropped the Callings. A second hunter supplied the Griffin Feather.",
+    "conditions": "Three units present first. Players reported separate co-ops.",
+    "result": "The Feather thrower reported advancing.",
+    "limitations": "No complete Journal recording. The linked report is an earlier comparison. See O020 for December.",
+    "route_ids": [
+      "R004",
+      "R050"
+    ],
+    "source_ids": [
+      "S061"
+    ],
+    "evidence_label": "Reported",
+    "testing_label": "Partially tested",
+    "author": "Lanturn and Amotorem",
+    "date": "2026-12-17"
+  },
+  {
+    "id": "E021",
+    "title": "R4 with additional drops",
+    "stage": "R4",
+    "procedure": "Tried the Calling sequence with extra items present.",
+    "conditions": "Extra item identity and arrival timing unclear.",
+    "result": "No advancement reported.",
+    "limitations": "Do not infer that every extra breaks the check. The passive-player run was separate.",
+    "route_ids": [
+      "R004"
+    ],
+    "source_ids": [],
+    "evidence_label": "Reported",
+    "testing_label": "Inconclusive",
+    "author": "Amotorem",
+    "date": "2026-12-17"
   }
 ]

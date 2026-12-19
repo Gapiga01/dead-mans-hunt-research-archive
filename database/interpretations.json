@@ -969,5 +969,199 @@
     "status": "Watchlist",
     "assessment": "Do not assume we have to kill/destroy/vanish anything in the present. An already-gone dead man and surviving records are a coherent literary reading, not yet evidence of the game solution. Seek a specific surviving set and why it reveals the next step.",
     "last_reviewed": "2026-11-24"
+  },
+  {
+    "id": "R6I030",
+    "source_id": "I030",
+    "source_group": "Hunger / purpose",
+    "title": "Physical body no longer sufficient for the Lake",
+    "meaning": "The body's insufficiency may concern satisfying the Lake's hunger, rather than obtaining information or assembling a larger body. What survives could be a different kind of nourishment, such as power, identity or contents.",
+    "pros": "R1 explicitly says the Lake remains ravenous after consuming the Chestplate. The hidden Journal survives. Scorpius later questions whether the Lake tells hunters enough.",
+    "cons": "Hunger is stated in R1, not R6. No demonstrated hunger meter, changing appetite, or ability to consume abstract power. The NPC dialogue may be a teaser rather than a clue.",
+    "check": "Find a Hunt-linked mechanism distinguishing the consumed carrier from the required property. Require a specific survivor, assembly and trigger before any new offering.",
+    "route_ids": [
+      "R001",
+      "R006",
+      "R080",
+      "N015"
+    ],
+    "evidence_type": "Speculative reading; R1 wording confirmed",
+    "status": "Watchlist",
+    "assessment": "Useful because it supplies a possible purpose for 'not enough'; it does not establish that the Lake is literally fed power or that its appetite has changed.",
+    "group_id": "body",
+    "theory_ids": [
+      "T001",
+      "T002"
+    ],
+    "experiment_ids": [],
+    "question_ids": [
+      "Q005"
+    ],
+    "source_row": 31,
+    "source_url": "https://docs.google.com/spreadsheets/d/1vBImKo6nHdOYUrOOYPr6iL0utDjZ6KK3E2K1bWv4Lck/edit#gid=20261113&range=A31:K31",
+    "last_reviewed": "2026-12-19"
+  },
+  {
+    "id": "R6I031",
+    "source_id": "I031",
+    "source_group": "Hunting / surviving power",
+    "title": "Shard as physical carrier of a core attribute",
+    "meaning": "A creature may be the body and its extracted attribute the remnant. Alternatively the physical Shard may itself be the body/carrier; syphoning removes it while its unlocked power persists. Assembly could involve a combination or accumulation of attributes instead of ordinary fusion.",
+    "pros": "David Hunterborough describes a Shard as a creature's biological footprint and core attribute, and explains using Shards to harness power. Syphoning increases an attribute's power.",
+    "cons": "The dialogue describes ordinary Hunting. It does not say the core is R6's body, identify a required attribute or give an assembly rule. A persistent unlock may not be a transferable offering.",
+    "check": "Derive a fixed attribute selection from a Hunt clue before comparing fusion, syphoning and simultaneous unlocked effects. Do not spend or consume shards simply to try a new variant.",
+    "route_ids": [
+      "R070",
+      "N006",
+      "R064",
+      "R065",
+      "R066",
+      "N015"
+    ],
+    "evidence_type": "Verified native dialogue; Hunt connection speculative",
+    "status": "Watchlist",
+    "assessment": "Keep creature, Shard and unlocked attribute distinct. Fusion and syphoning are different operations; neither is selected by R6 alone.",
+    "group_id": "gone",
+    "theory_ids": [
+      "T003"
+    ],
+    "experiment_ids": [],
+    "question_ids": [
+      "Q004"
+    ],
+    "source_row": 32,
+    "source_url": "https://docs.google.com/spreadsheets/d/1vBImKo6nHdOYUrOOYPr6iL0utDjZ6KK3E2K1bWv4Lck/edit#gid=20261113&range=A32:K32",
+    "last_reviewed": "2026-12-19"
+  },
+  {
+    "id": "R6I032",
+    "source_id": "I032",
+    "source_group": "Grammar / condition",
+    "title": "Assembly establishes a prerequisite, not necessarily an item",
+    "meaning": "The surviving components could establish a recognizable state that permits a separately identified offering to trigger R6. The disappearance might be an event or an absence already true when that offering arrives.",
+    "pros": "R4 counts qualifying arrivals; R5 checks three Calling units already present before a Griffin Feather arrives. Prior clues sometimes describe a condition more directly than the final item.",
+    "cons": "R6 may instead require an assembled object or information. Earlier stages do not establish a general progression rule. Stacking earlier conditions has already been attempted.",
+    "check": "Identify a body, a survivor set, an independently chosen trigger and a controlled state comparison. Only propose a new test if it discriminates between readings.",
+    "route_ids": [
+      "R004",
+      "R005",
+      "R009",
+      "R038",
+      "R050",
+      "R094"
+    ],
+    "evidence_type": "Hypothesis from confirmed earlier-stage mechanics",
+    "status": "Watchlist",
+    "assessment": "Do not automatically equate assembly with crafting, or require the original body to be destroyed during an attempt.",
+    "group_id": "assembly",
+    "theory_ids": [
+      "T002",
+      "T003"
+    ],
+    "experiment_ids": [],
+    "question_ids": [
+      "Q010"
+    ],
+    "source_row": 33,
+    "source_url": "https://docs.google.com/spreadsheets/d/1vBImKo6nHdOYUrOOYPr6iL0utDjZ6KK3E2K1bWv4Lck/edit#gid=20261113&range=A33:K33",
+    "last_reviewed": "2026-12-19"
+  },
+  {
+    "id": "R6I033",
+    "source_id": "I033",
+    "source_group": "Identity / layered remains",
+    "title": "Assembly preserves the disappeared source's identity",
+    "meaning": "The body may already be a remnant (e.g. Frozen Corpse). Its possessions or attributes may survive a second removal. An assembled result may retain a recognizable relationship to its source rather than becoming generic currency.",
+    "pros": "R1 recovers the Journal hidden in the Chestplate. Frozen Corpses are described as what remains of earlier adventurers; Attribute Shards represent a creature's defining power.",
+    "cons": "Ordinary corpse loot, salvage, fossils and shard fusion already have considerable coverage. No clue selects a named corpse, identity-bearing property, or particular output.",
+    "check": "Prefer a source-selected assembly preserving an identity or relation. Separate specific provenance from fungible materials, and do not assume hidden tracking of generic essence.",
+    "route_ids": [
+      "R001",
+      "R011",
+      "R014",
+      "R019",
+      "R070",
+      "R080",
+      "R103"
+    ],
+    "evidence_type": "Native mechanics and lore; selection hypothesis only",
+    "status": "Watchlist",
+    "assessment": "A filtering principle, not a confirmed requirement. Disappearance may reveal, create, transform or leave independent components.",
+    "group_id": "grammar",
+    "theory_ids": [
+      "T007"
+    ],
+    "experiment_ids": [],
+    "question_ids": [
+      "Q005"
+    ],
+    "source_row": 34,
+    "source_url": "https://docs.google.com/spreadsheets/d/1vBImKo6nHdOYUrOOYPr6iL0utDjZ6KK3E2K1bWv4Lck/edit#gid=20261113&range=A34:K34",
+    "last_reviewed": "2026-12-19"
+  },
+  {
+    "id": "R6I034",
+    "source_id": "I034",
+    "source_group": "Light / knowledge",
+    "title": "Shed light on what remains",
+    "meaning": "The light language in the trial and Q&A may mean giving information, rather than actual block light. Alternatively R6 could have a measurable environmental condition. Keep these two readings separate.",
+    "pros": "R6 says 'find out'; Scorpius asks whether the Lake tells enough; his lawyer promised to shed light on the next step. Filmgoer later reportedly said the GGL would shed more light on Divan's story. Crystal Armor theories predate the trial.",
+    "cons": "Shed light is an ordinary idiom. The promised Innocent hint was not received. The future GGL expansion and its lore need not describe R6. No evidence picks literal light or proves Divan is the body.",
+    "check": "Check for a specific piece of Lake feedback or a repeatable, measurable light transition. Night Vision off alone is not a change to game light. Do not treat repeated wording as a decoded instruction.",
+    "route_ids": [
+      "N012",
+      "N016",
+      "R001",
+      "R012"
+    ],
+    "evidence_type": "Reported dialogue and established ordinary light mechanics; link speculative",
+    "status": "Watchlist",
+    "assessment": "Interesting overlap, but the informational and literal readings have different evidence. Neither is confirmed.",
+    "group_id": "environment",
+    "theory_ids": [
+      "T011"
+    ],
+    "experiment_ids": [
+      "E008"
+    ],
+    "question_ids": [
+      "Q012"
+    ],
+    "source_row": 35,
+    "source_url": "https://docs.google.com/spreadsheets/d/1vBImKo6nHdOYUrOOYPr6iL0utDjZ6KK3E2K1bWv4Lck/edit#gid=20261113&range=A35:K35",
+    "last_reviewed": "2026-12-19"
+  },
+  {
+    "id": "R6I035",
+    "source_id": "I035",
+    "source_group": "Identity / Lake lore",
+    "title": "The Lake is, contains or remembers what remains of the Dead Man",
+    "meaning": "The original body could already be gone. The Lake could preserve the person’s identity, hunger, spirit or knowledge; earlier offerings could form pieces of a story. R6 might ask to assemble surviving evidence rather than a body.",
+    "pros": "R1's preexisting hunger and surviving Journal; old Hungry for More rename; Frozen Corpse backpack loot and Shattered Locket/Pendant of Divan comparison; Scorpius asks what the Lake tells us. Roman threefold funeral calls and Ovid’s Icarus/Lichas/Perdix give possible literary parallels.",
+    "cons": "No confirmed owner, author or Lake consciousness. Planned offerings explain ordinary behaviour; retrofitted mythology does not predict all stages, quantities or assembly. Identifying a person still does not select an R6 action.",
+    "check": "Only reopen with new identifying lore or a fixed clue-to-identity-to-action rule. Four corpses persisted after disabling the perk, so no repeat of the disappearance proposal.",
+    "route_ids": [
+      "N022",
+      "R011",
+      "R020",
+      "R051",
+      "R053",
+      "N014"
+    ],
+    "evidence_type": "Historical mechanics/lore and reported test; narrative hypothesis",
+    "status": "Parked",
+    "assessment": "Not disproved. Keep distinct from active property-preservation and transfer research; do not infer a hidden hunger meter or resurrection requirement.",
+    "group_id": "literary",
+    "theory_ids": [
+      "T007",
+      "T010"
+    ],
+    "experiment_ids": [],
+    "question_ids": [
+      "Q005"
+    ],
+    "source_row": 36,
+    "source_url": "https://docs.google.com/spreadsheets/d/1vBImKo6nHdOYUrOOYPr6iL0utDjZ6KK3E2K1bWv4Lck/edit#gid=20261113&range=A36:K36",
+    "last_reviewed": "2026-12-19"
   }
 ]

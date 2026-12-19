@@ -1,11 +1,11 @@
 {
-  "version": "0.7.0",
-  "reviewed_at": "2026-11-24",
-  "archive_snapshot": "2026-11-24",
+  "version": "0.8.0",
+  "reviewed_at": "2026-12-19",
+  "archive_snapshot": "2026-12-19",
   "riddle": "To find out which comes next, the body is not enough. Assemble that which remains when it is gone.",
   "progress_note": "The linked sources document R1–R5. They do not establish an R6 completion.",
   "archive_url": "https://docs.google.com/spreadsheets/d/1vBImKo6nHdOYUrOOYPr6iL0utDjZ6KK3E2K1bWv4Lck/edit",
-  "source_scope": "The November 24 release preserves the route inventory and adds I028 and I029 in both the website and public spreadsheet. Earlier review dates, contributor credits, and limits on test outcomes are retained.",
+  "source_scope": "Reviewed 19 December 2026. The 126 routes and 35 readings include the later public research rows. Two missing detailed entries were reconstructed from their public summaries. December reports have separate evidence grades. The dated log preserves old hypotheses, including ones we have since set aside.",
   "statuses": [
     "Active",
     "Watchlist",
@@ -34,12 +34,14 @@
   "interpretations_url": "https://docs.google.com/spreadsheets/d/1vBImKo6nHdOYUrOOYPr6iL0utDjZ6KK3E2K1bWv4Lck/edit#gid=20261113",
   "site_name": "Dead Man's Hunt Research Archive",
   "current_focus_route_ids": [
-    "R094"
+    "R004",
+    "R050",
+    "R099"
   ],
-  "release_name": "The Recognition Problem",
+  "release_name": "What the Lake checks",
   "current_focus_question_ids": [
-    "Q007",
-    "Q008",
-    "Q009"
+    "Q010",
+    "Q011",
+    "Q012"
   ]
 }

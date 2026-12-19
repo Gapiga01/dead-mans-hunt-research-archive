@@ -5,8 +5,8 @@
     "url": "https://docs.google.com/spreadsheets/d/1vBImKo6nHdOYUrOOYPr6iL0utDjZ6KK3E2K1bWv4Lck/edit",
     "kind": "Archive",
     "author": "Gapiga / archive compilation",
-    "date": "2026-11-18",
-    "limitation": "Underlying records for 118 routes, 27 interpretations and 145 detailed entries, synchronized on 18 November. The spreadsheet is maintained more frequently than the website and may contain later revisions. Editorial summaries do not independently verify every test.",
+    "date": "2026-12-19",
+    "limitation": "The public companion includes 126 routes and 35 readings. Each source row has its own scope. The website also includes later recording reviews and test reports.",
     "visibility": "public"
   },
   {
@@ -291,12 +291,12 @@
   },
   {
     "id": "S031",
-    "title": "Detailed research breakdowns — 18 November update",
+    "title": "Public theory breakdowns",
     "url": "https://docs.google.com/spreadsheets/d/1vBImKo6nHdOYUrOOYPr6iL0utDjZ6KK3E2K1bWv4Lck/edit#gid=20261115",
     "kind": "Editorial research compilation",
     "author": "Gapiga / archive compilation",
-    "date": "2026-11-18",
-    "limitation": "145 detailed entries: all 118 routes plus 27 interpretations. Names and source-row links are synchronized. Missing controls and outcomes remain qualified; no R6 completion is established.",
+    "date": "2026-12-19",
+    "limitation": "The sheet has 159 detailed entries. The website adds two editorial reviews based on the N022 and I035 summary rows.",
     "visibility": "public"
   },
   {
@@ -558,5 +558,205 @@
     "date": "2026-11-19",
     "visibility": "public",
     "limitation": "The public research row describes the negative for this regrouping procedure. A continuous recording and full Journal checkpoints were unavailable."
+  },
+  {
+    "id": "S058",
+    "title": "Lake mechanics and procedure notes",
+    "url": "https://docs.google.com/spreadsheets/d/1vBImKo6nHdOYUrOOYPr6iL0utDjZ6KK3E2K1bWv4Lck/edit#gid=2026112801",
+    "author": "Community research",
+    "limitation": "The public comparison preserves the earlier trials. December follow-ups appear separately on this site.",
+    "date": null,
+    "kind": "Evidence and context",
+    "visibility": "public"
+  },
+  {
+    "id": "S059",
+    "title": "R4 pickup and underwater rethrow",
+    "url": "https://www.youtube.com/watch?v=in0sMLgnVeo&t=508s",
+    "author": "Nitroze",
+    "limitation": "The last sequence is visible. Tracking the same item through all three arrivals would require a continuous inventory record.",
+    "date": null,
+    "kind": "Evidence and context",
+    "visibility": "public"
+  },
+  {
+    "id": "S060",
+    "title": "R5 on Main, including the first R6 screen",
+    "url": "https://www.youtube.com/watch?v=in0sMLgnVeo&t=575s",
+    "author": "Nitroze",
+    "limitation": "Edited footage with a short view of the water. It does not settle every pickup.",
+    "date": null,
+    "kind": "Evidence and context",
+    "visibility": "public"
+  },
+  {
+    "id": "S061",
+    "title": "R5 on Alpha · who supplied the Callings",
+    "url": "https://discord.com/channels/996884296860172469/1557053759740448909/1575375457329877103",
+    "author": "ForagingMommy",
+    "limitation": "The follow-up confirms credit for the Feather thrower. This report does not specify whether the two players shared a co-op.",
+    "date": "2026-11-26",
+    "kind": "Evidence and context",
+    "visibility": "public"
+  },
+  {
+    "id": "S062",
+    "title": "R5 discovery account",
+    "url": "https://discord.com/channels/996884296860172469/1557053759740448909/1566840237886542019",
+    "author": "Jonas",
+    "limitation": "The explanation follows the solve. It cannot establish the intended clue.",
+    "date": "2026-11-02",
+    "kind": "Evidence and context",
+    "visibility": "public"
+  },
+  {
+    "id": "S063",
+    "title": "Scorpius asks about the Lake",
+    "url": "https://discord.com/channels/996884296860172469/1557053759740448909/1577106864561332305",
+    "author": "Official Hunters community",
+    "limitation": "Campaign dialogue. The question alone gives no assembly rule.",
+    "date": "2026-12-01",
+    "kind": "Evidence and context",
+    "visibility": "public"
+  },
+  {
+    "id": "S064",
+    "title": "The conditional trial reward",
+    "url": "https://discord.com/channels/996884296860172469/1557056439665696788/1577483158482452610",
+    "author": "Official Hunters community",
+    "limitation": "The lawyer promised a hint for an Innocent outcome. The verdict was Guilty.",
+    "date": "2026-12-02",
+    "kind": "Evidence and context",
+    "visibility": "public"
+  },
+  {
+    "id": "S065",
+    "title": "December developer Q&A",
+    "url": "https://discord.com/channels/489529070913060867/1579507212001345556/1580647188164378848",
+    "author": "Mrkeith",
+    "limitation": "Solvable at the time of the reply. No claim about launch, cost, number of players or a solution.",
+    "date": "2026-12-10",
+    "kind": "Evidence and context",
+    "visibility": "public"
+  },
+  {
+    "id": "S066",
+    "title": "TimeDeo on where hunters stalled",
+    "url": "https://discord.com/channels/996884296860172469/1557053759740448909/1565564182777045002",
+    "author": "RedstoneBlocks · images of TimeDeo’s remarks",
+    "limitation": "He knew the answer but did not design the Hunt. His lack of surprise does not identify a mechanic.",
+    "date": null,
+    "kind": "Evidence and context",
+    "visibility": "public"
+  },
+  {
+    "id": "S067",
+    "title": "Crystal Armor and campfire positions",
+    "url": "https://discord.com/channels/996884296860172469/1557376084121616476/1567258744595812352",
+    "author": "Amotorem",
+    "limitation": "Reports six levels on Alpha. No stationary before-and-after light or Journal comparison.",
+    "date": "2026-11-03",
+    "kind": "Evidence and context",
+    "visibility": "public"
+  },
+  {
+    "id": "S070",
+    "title": "R1 pickup message",
+    "url": "https://discord.com/channels/996884296860172469/1560338241696301076/1577806240782876755",
+    "author": "Gapiga",
+    "limitation": "The time of the message does not isolate when the next stage unlocks.",
+    "date": null,
+    "kind": "Evidence and context",
+    "visibility": "public"
+  },
+  {
+    "id": "S071",
+    "title": "Trial verdict and follow-up review",
+    "url": "https://docs.google.com/spreadsheets/d/1vBImKo6nHdOYUrOOYPr6iL0utDjZ6KK3E2K1bWv4Lck/edit#gid=2026112001&range=A36:K36",
+    "author": "Community research",
+    "limitation": "Review of the actual campaign outcome and the missing hint.",
+    "date": null,
+    "kind": "Evidence and context",
+    "visibility": "public"
+  },
+  {
+    "id": "S074",
+    "title": "Public Journal comparison",
+    "url": "https://docs.google.com/spreadsheets/d/1vBImKo6nHdOYUrOOYPr6iL0utDjZ6KK3E2K1bWv4Lck/edit#gid=2026112102",
+    "author": "Gapiga",
+    "limitation": "Context for the Journal observations. The underlying personal recordings are not hosted here.",
+    "date": null,
+    "kind": "Evidence and context",
+    "visibility": "public"
+  },
+  {
+    "id": "S076",
+    "title": "Minecraft sound definitions",
+    "url": "https://mcasset.cloud/26.2/assets/minecraft/sounds.json",
+    "author": "Minecraft assets via mcasset.cloud",
+    "limitation": "The same sample can be used by multiple events. A match cannot identify a speaker.",
+    "date": null,
+    "kind": "Evidence and context",
+    "visibility": "public"
+  },
+  {
+    "id": "S078",
+    "title": "R5 on Alpha · who received credit",
+    "author": "ForagingMommy",
+    "date": "2026-11-26",
+    "url": "https://discord.com/channels/996884296860172469/1557053759740448909/1575375484341063691",
+    "limitation": "Follow-up to S061, part of the same clear. The outcome of other riddles is a separate question.",
+    "kind": "Player report",
+    "visibility": "public"
+  },
+  {
+    "id": "S079",
+    "title": "R4 · a conflicting account of two players splitting the throws",
+    "author": "Karma Akabane",
+    "date": "2026-11-26",
+    "url": "https://discord.com/channels/996884296860172469/1557053759740448909/1575375811165556858",
+    "limitation": "Retells an earlier test. The original sequence, times and Journal are missing. This account cannot settle who can supply the first two throws.",
+    "kind": "Secondhand account",
+    "visibility": "public"
+  },
+  {
+    "id": "S080",
+    "title": "A reading of the plural in “past offerings”",
+    "author": "Bela",
+    "date": "2026-11-02",
+    "url": "https://discord.com/channels/996884296860172469/1557053759740448909/1566842646905884733",
+    "limitation": "A retrospective reading of R3 and R4 together. The word “Feather” leaves several possible items.",
+    "kind": "Player interpretation",
+    "visibility": "public"
+  },
+  {
+    "id": "S081",
+    "title": "Why split the setup from the trigger?",
+    "author": "Carrot",
+    "date": "2026-11-24",
+    "url": "https://discord.com/channels/996884296860172469/1557053759740448909/1574902718752096307",
+    "limitation": "An explicit question about someone else supplying the Callings, two days before the Alpha report. A question alone records no result.",
+    "kind": "Research question",
+    "visibility": "public"
+  },
+  {
+    "id": "S082",
+    "title": "One Calling used more than once",
+    "author": "Karma Akabane",
+    "date": "2026-11-22",
+    "url": "https://discord.com/channels/996884296860172469/1557053759740448909/1574194060392927337",
+    "limitation": "Discussion of the reuse interpretation. For the action visible on video see S059.",
+    "kind": "Community explanation",
+    "visibility": "public"
+  },
+  {
+    "id": "S083",
+    "title": "The Alpha setting for the two-player report",
+    "author": "ForagingMommy",
+    "date": "2026-11-26",
+    "url": "https://discord.com/channels/996884296860172469/1557053759740448909/1575375424903450715",
+    "limitation": "Context for S061 and S078. All three messages describe one observation.",
+    "kind": "Player report",
+    "visibility": "public"
   }
 ]

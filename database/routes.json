@@ -11,16 +11,16 @@
     "original_gap": "The Journal emerges whole. R1 does not establish an R6 assembly recipe.",
     "original_source_text": "https://hypixelskyblock.minecraft.wiki/w/Dead_Man%27s_Hunt\nhttps://hypixel.net/threads/the-dead-mans-hunt.6160407/",
     "original_group_hint": "R1–R5: the confirmed sequence / Journal progress and reliable feedback",
-    "description": "The lake consumes the Chestplate and reveals the Journal already hidden inside. R1 is recorded succeeding. Later Chestplate/Journal offerings were reported without another advance.",
+    "description": "The pickup line identifies the Journal as previously hidden inside the Chestplate. Surfacing and receipt are separate observations.",
     "evidence_label": "Confirmed",
     "testing_label": "Confirmed result",
-    "gap": "The Journal emerges whole. R1 does not establish an R6 assembly recipe.",
+    "gap": "The exact point that unlocks R2 has not been isolated.",
     "background_urls": [
       "https://hypixelskyblock.minecraft.wiki/w/Dead_Man%27s_Hunt",
       "https://hypixel.net/threads/the-dead-mans-hunt.6160407/"
     ],
     "group_hint": "R1–R5: the confirmed sequence / Journal progress and reliable feedback",
-    "last_reviewed": "2026-11-18",
+    "last_reviewed": "2026-12-19",
     "previous_versions": [
       {
         "version": "0.6.0",
@@ -112,15 +112,15 @@
     "original_gap": "R5 also contains an arrival, and R1 already contains disappearance. No progression rule into R6 is proven.",
     "original_source_text": "https://hypixel.net/threads/the-dead-mans-hunt.6160407/",
     "original_group_hint": "Arrival, presence and disappearance / R1–R5: the confirmed sequence",
-    "description": "R4 checks three separate arrivals within roughly ten seconds. R5 succeeds with three Calling units already present, then a Griffin Feather. Their recordings are separate. An R6 absence stage is a further hypothesis.",
+    "description": "R3 asks where the thrower is when the item hits. R4 asks which qualifying arrivals happened recently. R5 asks what was already there before the triggering arrival.",
     "evidence_label": "Observed",
     "testing_label": "Confirmed result",
-    "gap": "R5 also contains an arrival, and R1 already contains disappearance. No progression rule into R6 is proven.",
+    "gap": "Lanturn reported an R5 clear across separate co-ops with Amotorem providing three Callings and Lanturn throwing the Feather. A separate R5 success included three Goblin Eggs. Four Callings reportedly failed. That comparison lacks a continuous four-versus-three recording. It is still possible that only the count of Callings matters. Extra Goblin Eggs are a separate variable.",
     "background_urls": [
       "https://hypixel.net/threads/the-dead-mans-hunt.6160407/"
     ],
     "group_hint": "Arrival, presence and disappearance / R1–R5: the confirmed sequence",
-    "last_reviewed": "2026-11-18",
+    "last_reviewed": "2026-12-19",
     "previous_versions": [
       {
         "version": "0.6.0",
@@ -142,18 +142,18 @@
     "original_description": "Replay R1–R5 with their original conditions. October 7 combination proposals predate the public R6 clue; later mixed repeat tests are not a documented complete reenactment.",
     "original_evidence_label": "Speculative",
     "original_testing_label": "Partially tested",
-    "original_gap": "No clue asks for a restart. A stage-perfect replay and its Journal result were not established.",
+    "original_gap": "A community report describes three Callings within ten seconds, left in the water, followed by a Griffin Feather. The thrower reported moving 50 blocks away before contact. The account gives no stage or Journal outcome.",
     "original_source_text": "https://hypixel.net/threads/the-dead-mans-hunt.6160407/",
     "original_group_hint": "",
-    "description": "Replay R1–R5 with their original conditions. October 7 combination proposals predate the public R6 clue; later mixed repeat tests are not a documented complete reenactment.",
+    "description": "Replaying the earlier items and transferring their rules are two distinct proposals.",
     "evidence_label": "Speculative",
     "testing_label": "Partially tested",
-    "gap": "No clue asks for a restart. A stage-perfect replay and its Journal result were not established.",
+    "gap": "A community report describes three Callings within ten seconds, left in the water, followed by a Griffin Feather. The thrower reported moving 50 blocks away before contact. The account gives no stage or Journal outcome.",
     "background_urls": [
       "https://hypixel.net/threads/the-dead-mans-hunt.6160407/"
     ],
     "group_hint": "",
-    "last_reviewed": "2026-11-18",
+    "last_reviewed": "2026-12-19",
     "previous_versions": [
       {
         "version": "0.6.0",
@@ -310,15 +310,15 @@
     "original_gap": "No continuous before/after recording verifies every state. Carrying, holding and unlocking a clue are different.",
     "original_source_text": "https://hypixelskyblock.minecraft.wiki/w/Dead_Man%27s_Hunt",
     "original_group_hint": "An item plus a condition / Previous tests: what a negative means",
-    "description": "Separate the physical Journal from unlocked progress. On November 13 JJSR reported buying a second Journal from Rusty: different UUID, same solved riddles. This is a firsthand report, not footage of losing and replacing the original.",
+    "description": "JJSR’s firsthand report describes a replacement Journal with a different UUID and the same solved entries. Jyn_C later reported an R3 update with the Journal in the Bank Vault.",
     "evidence_label": "Reported",
     "testing_label": "Partially tested",
-    "gap": "The report supports progress surviving a Journal UUID change. It does not establish private server implementation, full loss/recovery, an extraction rule or any R6 trigger.",
+    "gap": "This firsthand report supports progression without carrying the original. It does not establish a general R6 rule.",
     "background_urls": [
       "https://discord.com/channels/996884296860172469/1557053759740448909/1570632872392527915"
     ],
     "group_hint": "An item plus a condition / Previous tests: what a negative means",
-    "last_reviewed": "2026-11-18",
+    "last_reviewed": "2026-12-19",
     "website_note": "Updated 18 November: JJSR's 13 November second-Journal report supports the same solved entries being visible through an item with a different UUID. It is not filmed permanent-loss/replacement evidence or proof of server implementation.",
     "previous_versions": [
       {
@@ -377,16 +377,16 @@
     "original_gap": "A player dying with corpse perks is not a Frozen Corpse loot event. No source names Divan as the Journal's owner.",
     "original_source_text": "https://hypixelskyblock.minecraft.wiki/w/Dulin#Dialogue",
     "original_group_hint": "The Dead Man and the Divan connection",
-    "description": "Dulin calls himself a descendant of Divan and the rightful king; this supplies a real historical/lore connection to the Glacite region, not an identification of the Dead Man. A Divan expedition member or associated dwarf remains a possible Journal owner. Divan-gear and corpse-perk procedures have been reported, but none identifies the writer.",
+    "description": "Dulin’s ancestry and Divan’s story offer a possible setting. Filmgoer’s reference to more light on Divan concerned story content.",
     "evidence_label": "Reported",
     "testing_label": "Partially tested",
-    "gap": "A player dying with corpse perks is not a Frozen Corpse loot event. No source names Divan as the Journal's owner.",
+    "gap": "No corpse type, photograph or Journal entry establishes Divan as its author.",
     "background_urls": [
       "https://hypixelskyblock.minecraft.wiki/w/Dulin#Dialogue",
       "https://hypixelskyblock.minecraft.wiki/w/Dead_Man%27s_Hunt"
     ],
     "group_hint": "The Dead Man and the Divan connection",
-    "last_reviewed": "2026-11-18",
+    "last_reviewed": "2026-12-19",
     "previous_versions": [
       {
         "version": "0.6.0",
@@ -514,17 +514,17 @@
     "original_gap": "No shared named event establishes that the two lore mysteries are connected, or that either explains R6.",
     "original_source_text": "https://hypixelskyblock.minecraft.wiki/w/Glacite_Tunnels\nhttps://hypixelskyblock.minecraft.wiki/w/Dulin#Dialogue",
     "original_group_hint": "Glacite origins and the lost settlement",
-    "description": "Glacite's unusual origin and a lost underground settlement could describe a disappearance. Glacite, ice and Amalgamation offerings already have broad coverage.",
+    "description": "The lost settlement and Glacite’s origin have been compared as possible disappearances.",
     "evidence_label": "Speculative",
     "testing_label": "Partially tested",
-    "gap": "No shared named event establishes that the two lore mysteries are connected, or that either explains R6.",
+    "gap": "The April 7 Lake “Sneak Peek” is a fan proposal. Its Citadel, Arkenstone and Dulin chapters cannot establish official lore.",
     "background_urls": [
       "https://hypixelskyblock.minecraft.wiki/w/Glacite_Tunnels",
       "https://hypixelskyblock.minecraft.wiki/w/Dulin#Dialogue",
       "https://hypixel.net/threads/sneak-peek-the-great-glacite-lake.6084108/"
     ],
     "group_hint": "Glacite origins and the lost settlement",
-    "last_reviewed": "2026-11-18",
+    "last_reviewed": "2026-12-19",
     "previous_versions": [
       {
         "version": "0.6.0",
@@ -536,7 +536,7 @@
         "gap": "No shared named event establishes that the two lore mysteries are connected, or that either explains R6."
       }
     ],
-    "website_note": "19 Nov source note. Hypixel’s April 7 sneak peek presents one tunnel gate as planned progression through Dulin’s Chapters toward the Lost Glacite Citadel. The post does not select an active R6 gate interaction or identify a second locked door."
+    "website_note": "Source correction · Whami wrote the April 7 fan proposal. Treat the Citadel and its related story as ideas from that post."
   },
   {
     "id": "R017",
@@ -618,16 +618,16 @@
     "original_gap": "Offering a finished Pendant does not cover every creation state. No clue chooses this costly recipe.",
     "original_source_text": "",
     "original_group_hint": "",
-    "description": "A Pendant of Divan is forged from a Shattered Locket and other costly materials; the Locket itself drops from Vanguard Corpses. This links a corpse remnant with an actual long-form assembly process. A November 2 report offered a maxed Pendant without progress; that is a finished-item offering, not a complete test of every forging stage.",
+    "description": "The Shattered Locket has an obscured photograph. Forging a Pendant of Divan and salvaging the Locket are different operations.",
     "evidence_label": "Reported",
     "testing_label": "Tested negative under specified conditions",
-    "gap": "Offering a finished Pendant does not cover every creation state. No clue chooses this costly recipe.",
+    "gap": "The documented salvage outcome is 1,000 Fossil Essence. There is no verified photograph reveal or Hunt response. Do not sacrifice a Locket on this basis.",
     "background_urls": [
       "https://hypixelskyblock.minecraft.wiki/w/Shattered_Locket",
       "https://hypixelskyblock.minecraft.wiki/w/Pendant_of_Divan"
     ],
     "group_hint": "",
-    "last_reviewed": "2026-11-18"
+    "last_reviewed": "2026-12-19"
   },
   {
     "id": "R020",
@@ -641,17 +641,17 @@
     "original_gap": "The Chest's name does not establish a Journal connection. The reported setup lacks a complete public recording.",
     "original_source_text": "",
     "original_group_hint": "",
-    "description": "Dead Man's Chest is a HOTM perk, not a verified physical Chest item. An Oct 26 reading subtracts 'Dead Man’s Chest' from 'Dead Man’s Chestplate' to leave 'plate'. On Oct 27 epoa reported a maxed perk while offering the Chestplate and five kinds of plate.",
+    "description": "Dead Man’s Chest is a HOTM perk affecting Frozen Corpse spawns. Its former Hungry for More name predates the Hunt.",
     "evidence_label": "Reported",
     "testing_label": "Partially tested",
-    "gap": "The Oct 27 message specifies the setup but no explicit outcome or R6-before/after proof. The word operation does not choose one plate. Older lake HOTM-reset/reconstruction reports already exercise native tree assembly.",
+    "gap": "lduck reported that four corpses remained lootable after disabling the perk. No Journal result was given. This undermines the proposed disappearance.",
     "background_urls": [
       "https://discord.com/channels/996884296860172469/1560338241696301076/1564458292237832264",
       "https://hypixel.net/threads/february-18-skyblock-0-24-2-release-candidate.6062413/",
       "https://discord.com/channels/996884296860172469/1560338241696301076/1564466206868635759"
     ],
     "group_hint": "",
-    "last_reviewed": "2026-11-18",
+    "last_reviewed": "2026-12-19",
     "website_note": "Correction, 18 November: the earlier record confused the Dead Man's Chest HOTM perk with a physical item and overstated the test outcome. The current entry distinguishes the perk, offered plates and reported order variants. The old wording below is preserved only as a corrected historical record.",
     "previous_versions": [
       {
@@ -777,15 +777,15 @@
     "original_gap": "The lake has not been shown to vanish. Mining anomalies have ordinary pitch/underfoot and visual explanations.",
     "original_source_text": "https://hypixelskyblock.minecraft.wiki/w/Great_Glacite_Lake",
     "original_group_hint": "What could “the body” mean? / Offerings, ice and the nearby Fairy Soul",
-    "description": "Treat the lake as a body of water. Lakebed searches, mining and spread experiments were reported. Surface Glacite and Hard Stone offerings also have extensive coverage.",
+    "description": "The Lake itself could be a body of water. Breaking surface Glacite changes access and appearance.",
     "evidence_label": "Reported",
     "testing_label": "Partially tested",
-    "gap": "The lake has not been shown to vanish. Mining anomalies have ordinary pitch/underfoot and visual explanations.",
+    "gap": "An underfoot mining or rendering anomaly does not establish that the water vanished.",
     "background_urls": [
       "https://hypixelskyblock.minecraft.wiki/w/Great_Glacite_Lake"
     ],
     "group_hint": "What could “the body” mean? / Offerings, ice and the nearby Fairy Soul",
-    "last_reviewed": "2026-11-18",
+    "last_reviewed": "2026-12-19",
     "previous_versions": [
       {
         "version": "0.6.0",
@@ -1329,15 +1329,15 @@
     "original_gap": "This is a reported environmental measurement, not an R6 timer. No assembly or special Journal response was established.",
     "original_source_text": "https://hypixelskyblock.minecraft.wiki/w/Great_Glacite_Lake",
     "original_group_hint": "Offerings, ice and the nearby Fairy Soul",
-    "description": "A player measured Great Glacite Lake's mineable Glacite reappearing roughly 5 minutes and 6 seconds after removal (October 11 report). One idea is to act when the temporary opening closes, treating the restored ice as an event boundary. This is a community measurement, not a documented fixed server timer.",
+    "description": "Mining and regrowth give a reversible environmental comparison. A roughly five-minute interval was reported.",
     "evidence_label": "Reported",
     "testing_label": "Partially tested",
-    "gap": "Neither the specific interval nor an R6-stage Journal response was independently reproduced. A reset of mineable ice does not demonstrate the disappearance or assembly demanded by the clue.",
+    "gap": "A single timing does not establish a universal clock. No fixed-position light and Journal checkpoint isolates a regrowth effect.",
     "background_urls": [
       "https://hypixelskyblock.minecraft.wiki/w/Great_Glacite_Lake"
     ],
     "group_hint": "Offerings, ice and the nearby Fairy Soul",
-    "last_reviewed": "2026-11-18",
+    "last_reviewed": "2026-12-19",
     "previous_versions": [
       {
         "version": "0.6.0",
@@ -1625,16 +1625,16 @@
     "original_gap": "That success shows original R4 item identity is not required for R5. It does not define an R6 persistence condition.",
     "original_source_text": "https://hypixel.net/threads/the-dead-mans-hunt.6160407/",
     "original_group_hint": "R1–R5: the confirmed sequence / Journal progress and reliable feedback",
-    "description": "One hypothesis was that the identical Calling item entities from R4 would need to survive into R5 or R6. A separate recorded R5 completion instead uses a new stack of three Calling units already in the water when a Griffin Feather arrives. This disproves a requirement to preserve the exact original R4 entities for R5 only.",
+    "description": "A fresh three-unit stack worked in R5. The original R4 drops are unnecessary. Lanturn reported an R5 clear across separate co-ops with Amotorem providing three Callings and Lanturn throwing the Feather. A separate R5 success included three Goblin Eggs.",
     "evidence_label": "Observed",
     "testing_label": "Confirmed result",
-    "gap": "The R5 demonstration says nothing about whether R6 checks inventory, held item, or the age of unrelated dropped entities. A stack of three is a different requirement from three separate R4 arrivals.",
+    "gap": "Rubyrak reported failure with two untouched survivors and one fresh unit, then success with three fresh drops. Which change mattered remains unresolved.",
     "background_urls": [
       "https://hypixelskyblock.minecraft.wiki/w/Dead_Man%27s_Hunt",
       "https://hypixel.net/threads/the-dead-mans-hunt.6160407/"
     ],
     "group_hint": "R1–R5: the confirmed sequence / Journal progress and reliable feedback",
-    "last_reviewed": "2026-11-18",
+    "last_reviewed": "2026-12-19",
     "previous_versions": [
       {
         "version": "0.6.0",
@@ -1896,16 +1896,16 @@
     "original_gap": "Reported negatives cover those fill/offer setups. No clue independently selects Chum.",
     "original_source_text": "",
     "original_group_hint": "",
-    "description": "Chum comes from sea creatures near a placed Empty Chum Bucket. Players may deposit up to ten Chum into a placed bucket and collect a Full Chum Bucket; full buckets can also be crafted from an empty bucket and ten Chum. October 10 and 28 reports include actually filling/collecting a bucket near the lake and offering it, rather than only dropping a pre-filled item.",
+    "description": "Filling a Chum Bucket, placing it and offering it are different actions.",
     "evidence_label": "Reported",
     "testing_label": "Tested negative under specified conditions",
-    "gap": "The placement/deposit/pickup sequence and the crafting recipe are separate mechanics. Negative reports cover particular placements and offering orders, not every variant. No R6 clue selects Chum specifically.",
+    "gap": "Earlier attempts do not isolate the source of every unit of Chum. A placement report without an outcome stays open.",
     "background_urls": [
       "https://hypixelskyblock.minecraft.wiki/w/Chum_Bucket",
       "https://hypixelskyblock.minecraft.wiki/w/Chum"
     ],
     "group_hint": "",
-    "last_reviewed": "2026-11-18",
+    "last_reviewed": "2026-12-19",
     "previous_versions": [
       {
         "version": "0.6.0",
@@ -2262,15 +2262,15 @@
     "original_gap": "The search space is huge. No family, input pair or output is chosen by R6.",
     "original_source_text": "https://hypixelskyblock.minecraft.wiki/w/Shards",
     "original_group_hint": "Shard fusion and the Dodo lead",
-    "description": "Treat shards as creature remains and fusion as assembly. Numerous shard and matching-mob equipment procedures were reported.",
+    "description": "Carrying a shard, fusing shards and retaining an unlocked attribute leave different evidence.",
     "evidence_label": "Speculative",
     "testing_label": "Partially tested",
-    "gap": "The search space is huge. No family, input pair or output is chosen by R6.",
+    "gap": "The Drowned test covers one specific input and immediate drop. Its audio connection cannot select a whole family.",
     "background_urls": [
       "https://hypixelskyblock.minecraft.wiki/w/Shards"
     ],
     "group_hint": "Shard fusion and the Dodo lead",
-    "last_reviewed": "2026-11-18",
+    "last_reviewed": "2026-12-19",
     "previous_versions": [
       {
         "version": "0.6.0",
@@ -2394,16 +2394,16 @@
     "original_gap": "The original native-merge video was unavailable to the later audit. Native Skeletor assembly and summoned-soul death are different tests.",
     "original_source_text": "",
     "original_group_hint": "Fossils, bones and Skeletor",
-    "description": "Three dying dungeon skeletons leave skulls that physically merge into a Skeletor. This is a literal body disappearance followed by assembly of remnants. An earlier research summary reports an R6-stage native merge with unchanged Journal, but the original recording was unavailable during later audits. Separate experiments used summoned skeletons.",
+    "description": "A hunter reported no advancement after a native Skeletor merge. The original recording was unavailable for review. Separate experiments used summoned skeletons.",
     "evidence_label": "Reported",
     "testing_label": "Tested negative under specified conditions",
-    "gap": "Skeletor's normal merge occurs in the Catacombs, not the lake. A reported R6 negative is not independently authenticated, and summoned skeleton expiry is not a native Skeletor merge.",
+    "gap": "The original footage was unavailable for review. A summoned skeleton expiring in the Lake is a different procedure.",
     "background_urls": [
       "https://hypixelskyblock.minecraft.wiki/w/Skeletor",
       "https://hypixelskyblock.minecraft.wiki/w/Skeleton_Soldier"
     ],
     "group_hint": "Fossils, bones and Skeletor",
-    "last_reviewed": "2026-11-18",
+    "last_reviewed": "2026-12-19",
     "previous_versions": [
       {
         "version": "0.6.0",
@@ -2977,16 +2977,16 @@
     "original_gap": "Promotional wording is not the authoritative clue. Alleged omissions and designer intent were not independently authenticated.",
     "original_source_text": "",
     "original_group_hint": "Weak leads and unverified hints",
-    "description": "A promotional short reportedly included encoded anti-hint language. Hunters compared promo wording with original Journal screenshots, asking whether absent words or letter arrangements were deliberate.",
+    "description": "Promotional wording can suggest a direction, but incomplete quotations obscure what a player originally saw.",
     "evidence_label": "Observed",
     "testing_label": "Inconclusive",
-    "gap": "The original promo and authoritative Journal frames are not linked here. Truncated promotional wording is not independently proven to encode a clue, and no predictive decoder was authenticated.",
+    "gap": "Separate the campaign question and the conditional reward. The Guilty verdict on 8 December meant the promised Innocent hint was missed. On 10 December Mrkeith confirmed the Hunt was solvable at that time. The answer does not date solvability to launch.",
     "background_urls": [
       "https://hypixelskyblock.minecraft.wiki/w/Dead_Man%27s_Hunt",
       "https://www.youtube.com/shorts/O1iKvCbcC5g"
     ],
     "group_hint": "Weak leads and unverified hints",
-    "last_reviewed": "2026-11-18",
+    "last_reviewed": "2026-12-19",
     "previous_versions": [
       {
         "version": "0.6.0",
@@ -3168,7 +3168,7 @@
   },
   {
     "id": "R099",
-    "title": "R1–R2 burp and R3–R5 page-turn audio",
+    "title": "R1 conversion sound and R2–R5 page turns",
     "category": "Hunt sequence",
     "source_row": 104,
     "source_url": "https://docs.google.com/spreadsheets/d/1vBImKo6nHdOYUrOOYPr6iL0utDjZ6KK3E2K1bWv4Lck/edit#gid=1865734368&range=A104:I104",
@@ -3178,15 +3178,15 @@
     "original_gap": "This is an audio comparison, not an R6 result or unique server sound ID. Distance/settings and Pickobulus can confound it.",
     "original_source_text": "https://hypixel.net/threads/the-dead-mans-hunt.6160407/",
     "original_group_hint": "Burps and page-turning sounds",
-    "description": "An archived audio comparison reported burp-sample matches for R1/R2 and page-turning sounds during later Riddle progress. This might distinguish feedback stages but does not establish a new item or R6 trigger.",
+    "description": "The R1 burp-like sound peaks near the drop warning at 6.30 s. Consumption text follows around 6.80 s with a close match to the Drowned conversion sample at 6.83 s. The surfacing line follows at about 7.85 s and pickup near 12 s. R2 has both a burp-like sound and a page turn. R3–R5 each have one strong page-turn match.",
     "evidence_label": "Observed",
     "testing_label": "Confirmed result",
-    "gap": "Sound matching is not a server-side event ID. The original clips were not reopened for this editorial review, and volume, distance or other item sounds may confound comparisons.",
+    "gap": "A second recording from the Jungle also matches the conversion family. A sample match cannot establish transformation, a speaker or a change in hunger.",
     "background_urls": [
       "https://hypixel.net/threads/the-dead-mans-hunt.6160407/"
     ],
     "group_hint": "Burps and page-turning sounds",
-    "last_reviewed": "2026-11-18"
+    "last_reviewed": "2026-12-19"
   },
   {
     "id": "R100",
@@ -3545,21 +3545,21 @@
     "category": "Later additions",
     "source_row": 117,
     "source_url": "https://docs.google.com/spreadsheets/d/1vBImKo6nHdOYUrOOYPr6iL0utDjZ6KK3E2K1bWv4Lck/edit#gid=1865734368&range=A117:I117",
-    "original_description": "An operational branch of N007: Echo repeats the end of someone else's speech. The proposed Hunt action is repeating a player's chat or using a two-person call-and-response at the lake. The historical item/music experiments do not establish this chat procedure.",
+    "original_description": "Echo repeats the ends of words in Ovid. An echo reading asks whether a phrase could survive after the speaker has gone.",
     "original_evidence_label": "Speculative",
-    "original_testing_label": "Not tested",
-    "original_gap": "No exact phrase, required players, chat parsing evidence or verified R6-specific response. Should not be tested at random without a stronger selector.",
+    "original_testing_label": "Inconclusive",
+    "original_gap": "No R6 clue supplies a particular phrase or identifies a listener.",
     "original_source_text": "https://www.yorku.ca/pswarney/Texts/ovid-met-3.htm",
     "original_group_hint": "Reading R6 / Voice and communication",
-    "description": "An operational branch of N007: Echo repeats the end of someone else's speech. The proposed Hunt action is repeating a player's chat or using a two-person call-and-response at the lake. The historical item/music experiments do not establish this chat procedure.",
+    "description": "Echo repeats the ends of words in Ovid. An echo reading asks whether a phrase could survive after the speaker has gone.",
     "evidence_label": "Speculative",
-    "testing_label": "Not tested",
-    "gap": "No exact phrase, required players, chat parsing evidence or verified R6-specific response. Should not be tested at random without a stronger selector.",
+    "testing_label": "Inconclusive",
+    "gap": "No R6 clue supplies a particular phrase or identifies a listener.",
     "background_urls": [
       "https://www.yorku.ca/pswarney/Texts/ovid-met-3.htm"
     ],
     "group_hint": "Reading R6 / Voice and communication",
-    "last_reviewed": "2026-11-18",
+    "last_reviewed": "2026-12-19",
     "previous_versions": [
       {
         "version": "0.6.0",
@@ -3687,16 +3687,16 @@
     "category": "Later additions",
     "source_row": 121,
     "source_url": "https://docs.google.com/spreadsheets/d/1vBImKo6nHdOYUrOOYPr6iL0utDjZ6KK3E2K1bWv4Lck/edit#gid=1865734368&range=A121:I121",
-    "description": "Amotorem reported a large dark-looking shape over Great Glacite Lake with Night Vision off, and hunters compared darker promotional footage. One theory interprets the visible shadow as a missing body; another proposes a precise actual light-level condition. Crystal Armor responds to in-game lighting, whereas Night Vision affects how bright a scene looks.",
+    "description": "Amotorem reported six levels from 0 to 5 with Crystal Armor and campfires. Refraction responds at the wearer.",
     "evidence_label": "Reported",
     "testing_label": "Partially tested",
-    "gap": "The original shadow image and a repeatable numeric light-state test are missing. Visual darkness, client rendering and genuine light levels should not be treated as interchangeable. An ordinary Crystal Armor trial did not isolate this condition.",
+    "gap": "The comparison needs a fixed player position, light readings and stat changes across removal or regrowth, then a separate Journal result.",
     "background_urls": [
       "https://hypixelskyblock.minecraft.wiki/w/Crystal_Armor",
       "https://minecraft.wiki/w/Light"
     ],
     "group_hint": "Environmental conditions / shadow, lighting and actual light level",
-    "last_reviewed": "2026-11-18",
+    "last_reviewed": "2026-12-19",
     "previously_published": false,
     "previous_versions": [
       {
@@ -3759,5 +3759,197 @@
     "source_row": 123,
     "source_url": "https://docs.google.com/spreadsheets/d/1vBImKo6nHdOYUrOOYPr6iL0utDjZ6KK3E2K1bWv4Lck/edit#gid=1865734368&range=A123:I123",
     "last_reviewed": "2026-11-18"
+  },
+  {
+    "id": "N015",
+    "title": "Manticore: insatiable hunger and composite Manti-core",
+    "category": "Later additions",
+    "description": "Manticore Bestiary lore describes insatiable hunger; the Manti-core tooltip describes cells from several creatures combined into one arrangement. Its drop and Manticore Claw recipe connect to Mythological Ritual materials (Ancient Claws and gold), as does R5's Griffin Feather. Nov 10 discussion already noted the hunger wording. T-01473 reports offering a Manticore glove in a mixed Arachne gear/pet setup; outcome unspecified.",
+    "evidence_label": "Speculative",
+    "testing_label": "Partially tested",
+    "gap": "The Manti-core's composition is lore, not a player-directed cell assembly. No independent clue identifies Manticore or the need for its disappearance. No explicit standalone Manti-core offering found in the reviewed archive; this does not establish novelty or justify an expensive purchase.",
+    "group_hint": "Hunger / core attributes / mythological creatures",
+    "background_urls": [
+      "https://wiki.hypixel.net/Manticore",
+      "https://hypixelskyblock.minecraft.wiki/w/Manticore",
+      "https://hypixelskyblock.minecraft.wiki/w/Manticore_Claw",
+      "https://discord.com/channels/996884296860172469/1557053759740448909/1569803031632150589"
+    ],
+    "source_row": 124,
+    "source_url": "https://docs.google.com/spreadsheets/d/1vBImKo6nHdOYUrOOYPr6iL0utDjZ6KK3E2K1bWv4Lck/edit#gid=1865734368&range=A124:I124",
+    "last_reviewed": "2026-12-19",
+    "original_description": "Manticore Bestiary lore describes insatiable hunger; the Manti-core tooltip describes cells from several creatures combined into one arrangement. Its drop and Manticore Claw recipe connect to Mythological Ritual materials (Ancient Claws and gold), as does R5's Griffin Feather. Nov 10 discussion already noted the hunger wording. T-01473 reports offering a Manticore glove in a mixed Arachne gear/pet setup; outcome unspecified.",
+    "original_evidence_label": "Speculative",
+    "original_testing_label": "Partially tested",
+    "original_gap": "The Manti-core's composition is lore, not a player-directed cell assembly. No independent clue identifies Manticore or the need for its disappearance. No explicit standalone Manti-core offering found in the reviewed archive; this does not establish novelty or justify an expensive purchase.",
+    "previously_published": false
+  },
+  {
+    "id": "N016",
+    "title": "Scorpius trial: Lake dialogue and missed hint",
+    "category": "Later additions",
+    "description": "Dec 1: Scorpius asks, 'You want to learn more about what remains? Does the lake not tell you enough?' He asks hunters to vote Innocent. On Dec 2 his lawyer explicitly promised help with the next Hunt step if Innocent won. The verdict was Guilty; the promised hint was not recovered. Dec 10 Q&A confirmed current solvability and Filmgoer referred back to the missed hint. The Lake question might point to existing information, but it might simply be a tease.",
+    "evidence_label": "Reported",
+    "testing_label": "Partially tested",
+    "gap": "The line was received with the Journal in Ender Chest; a player who had never started the Hunt reported not receiving it. Another player reported obtaining it after starting. Click frequency and progression controls were incomplete. Dark Auction, Poppy and Sirius follow-up produced no reported Hunt result. None identifies R6's answer.",
+    "group_hint": "Scorpius / trial dialogue / Lake feedback",
+    "background_urls": [
+      "https://discord.com/channels/996884296860172469/1557053759740448909/1577101878955737089",
+      "https://hypixelskyblock.minecraft.wiki/w/The_Trial_of_Scorpius",
+      "https://discord.com/channels/996884296860172469/1560338241696301076/1580656741857759274",
+      "https://discord.com/channels/489529070913060867/1579507212001345556/1580647188164378848"
+    ],
+    "source_row": 125,
+    "source_url": "https://docs.google.com/spreadsheets/d/1vBImKo6nHdOYUrOOYPr6iL0utDjZ6KK3E2K1bWv4Lck/edit#gid=1865734368&range=A125:I125",
+    "last_reviewed": "2026-12-19",
+    "original_description": "Dec 1: Scorpius asks, 'You want to learn more about what remains? Does the lake not tell you enough?' He asks hunters to vote Innocent. On Dec 2 his lawyer explicitly promised help with the next Hunt step if Innocent won. The verdict was Guilty; the promised hint was not recovered. Dec 10 Q&A confirmed current solvability and Filmgoer referred back to the missed hint. The Lake question might point to existing information, but it might simply be a tease.",
+    "original_evidence_label": "Reported",
+    "original_testing_label": "Partially tested",
+    "original_gap": "The line was received with the Journal in Ender Chest; a player who had never started the Hunt reported not receiving it. Another player reported obtaining it after starting. Click frequency and progression controls were incomplete. Dark Auction, Poppy and Sirius follow-up produced no reported Hunt result. None identifies R6's answer.",
+    "previously_published": false
+  },
+  {
+    "id": "N017",
+    "title": "Pocket-sized Igloo: Littlefoot Fluff, True Ice and Packed Ice",
+    "category": "Later additions",
+    "description": "The Pocket-sized Igloo combines Littlefoot Fluff, True Ice and Enchanted Packed Ice. The last ingredient connects to R2. The fluff suggests a possible parallel with Griffin Feather lore.",
+    "evidence_label": "Reported",
+    "testing_label": "Inconclusive",
+    "gap": "The recipe upgrades Baby Yeti. No clue selects this recipe over other uses of the same ice.",
+    "group_hint": "Retained qualities / Littlefoot and Yeti",
+    "background_urls": [
+      "https://hypixelskyblock.minecraft.wiki/w/Pocket-sized_Igloo",
+      "https://hypixelskyblock.minecraft.wiki/w/Littlefoot_Fluff",
+      "https://hypixelskyblock.minecraft.wiki/w/Yeti",
+      "https://hypixelskyblock.minecraft.wiki/w/Baby_Yeti_Pet"
+    ],
+    "source_row": 126,
+    "source_url": "https://docs.google.com/spreadsheets/d/1vBImKo6nHdOYUrOOYPr6iL0utDjZ6KK3E2K1bWv4Lck/edit#gid=1865734368&range=A126:I126",
+    "last_reviewed": "2026-12-19",
+    "original_description": "The Pocket-sized Igloo combines Littlefoot Fluff, True Ice and Enchanted Packed Ice. The last ingredient connects to R2. The fluff suggests a possible parallel with Griffin Feather lore.",
+    "original_evidence_label": "Reported",
+    "original_testing_label": "Inconclusive",
+    "original_gap": "The recipe upgrades Baby Yeti. No clue selects this recipe over other uses of the same ice.",
+    "previously_published": false
+  },
+  {
+    "id": "N018",
+    "title": "Hallowed Skull assembly and Ragnarock's retained buff",
+    "category": "Later additions",
+    "description": "Ragnarock combines 20 Hallowed Skulls with a stick. Its temporary Strength bonus gives an example of an effect that can continue after switching held items.",
+    "evidence_label": "Reported",
+    "testing_label": "Inconclusive",
+    "gap": "Switching weapons leaves the original weapon intact. R6 supplies no reason to choose these skulls.",
+    "group_hint": "Physical remains / surviving ability",
+    "background_urls": [
+      "https://hypixelskyblock.minecraft.wiki/w/Hallowed_Skull",
+      "https://hypixelskyblock.minecraft.wiki/w/Ragnarock"
+    ],
+    "source_row": 127,
+    "source_url": "https://docs.google.com/spreadsheets/d/1vBImKo6nHdOYUrOOYPr6iL0utDjZ6KK3E2K1bWv4Lck/edit#gid=1865734368&range=A127:I127",
+    "last_reviewed": "2026-12-19",
+    "original_description": "Ragnarock combines 20 Hallowed Skulls with a stick. Its temporary Strength bonus gives an example of an effect that can continue after switching held items.",
+    "original_evidence_label": "Reported",
+    "original_testing_label": "Inconclusive",
+    "original_gap": "Switching weapons leaves the original weapon intact. R6 supplies no reason to choose these skulls.",
+    "previously_published": false
+  },
+  {
+    "id": "N019",
+    "title": "Crown of Avarice: hunger milestones",
+    "category": "Later additions",
+    "description": "The Crown consumes coins and has documented hunger messages: 100k HUNGRY, 1m STARVING, 10m FAMISHED, 100m RAVENOUS, 1b SATIATED. A Dec 1 screenshot captured the STARVING message. Its recipe includes Griffin Feathers. Compare with the Lake remaining ravenous after R1.",
+    "evidence_label": "Observed",
+    "testing_label": "Not tested",
+    "gap": "The Crown is an ordinary example of hunger tied to a counter, not evidence that the Lake has one. No R6 threshold or Crown requirement is known. Do not sacrifice a Crown or assume 100m coins is an answer.",
+    "group_hint": "Hunger / state-dependent feedback",
+    "background_urls": [
+      "https://hypixelskyblock.minecraft.wiki/w/Crown_of_Avarice",
+      "https://hypixelskyblock.minecraft.wiki/w/Dead_Man%27s_Hunt"
+    ],
+    "source_row": 128,
+    "source_url": "https://docs.google.com/spreadsheets/d/1vBImKo6nHdOYUrOOYPr6iL0utDjZ6KK3E2K1bWv4Lck/edit#gid=1865734368&range=A128:I128",
+    "last_reviewed": "2026-12-19",
+    "original_description": "The Crown consumes coins and has documented hunger messages: 100k HUNGRY, 1m STARVING, 10m FAMISHED, 100m RAVENOUS, 1b SATIATED. A Dec 1 screenshot captured the STARVING message. Its recipe includes Griffin Feathers. Compare with the Lake remaining ravenous after R1.",
+    "original_evidence_label": "Observed",
+    "original_testing_label": "Not tested",
+    "original_gap": "The Crown is an ordinary example of hunger tied to a counter, not evidence that the Lake has one. No R6 threshold or Crown requirement is known. Do not sacrifice a Crown or assume 100m coins is an answer.",
+    "previously_published": false
+  },
+  {
+    "id": "N020",
+    "title": "TimeDeo Chisel timestamp and the Excavator update",
+    "category": "Later additions",
+    "description": "Launch-day hunters reported seeing a Chisel in TimeDeo's Forge. The displayed completion time initially looked like April 1, two years after Hungry For More was renamed Dead Man's Chest. A browser timezone comparison changed April 1 03:20 Budapest to March 31 18:20 San Francisco. The March 31 update also changed Chisel/Scrap retention in the Excavator.",
+    "evidence_label": "Reported",
+    "testing_label": "Inconclusive",
+    "gap": "The displayed date depends on timezone. Neither the actual forging start/finish semantics nor TimeDeo's intent is known. The contemporaneous mining update gives a normal explanation; the anniversary is not a reliable clue.",
+    "group_hint": "Chronology / possible developer hint",
+    "background_urls": [
+      "https://hypixel.net/threads/hypixel-skyblock-0-24-3-abiphone-contact-bonanza-littlefoots-den-and-more.6080630/",
+      "https://hypixel.net/threads/march-27th-glacite-tunnels-alpha-testing-round-2.5627808/",
+      "https://www.youtube.com/watch?v=GGuZw5Pu4cw&t=469s"
+    ],
+    "source_row": 129,
+    "source_url": "https://docs.google.com/spreadsheets/d/1vBImKo6nHdOYUrOOYPr6iL0utDjZ6KK3E2K1bWv4Lck/edit#gid=1865734368&range=A129:I129",
+    "last_reviewed": "2026-12-19",
+    "original_description": "Launch-day hunters reported seeing a Chisel in TimeDeo's Forge. The displayed completion time initially looked like April 1, two years after Hungry For More was renamed Dead Man's Chest. A browser timezone comparison changed April 1 03:20 Budapest to March 31 18:20 San Francisco. The March 31 update also changed Chisel/Scrap retention in the Excavator.",
+    "original_evidence_label": "Reported",
+    "original_testing_label": "Inconclusive",
+    "original_gap": "The displayed date depends on timezone. Neither the actual forging start/finish semantics nor TimeDeo's intent is known. The contemporaneous mining update gives a normal explanation; the anniversary is not a reliable clue.",
+    "previously_published": false
+  },
+  {
+    "id": "N021",
+    "title": "Treasure Island: chest, map and a skeleton's direction",
+    "category": "Later additions",
+    "description": "The novel's Dead Man's Chest song is a possible naming parallel. Billy Bones dies; the chest contains an oilskin packet with a book and a separate treasure map. Later a skeleton's orientation confirms a bearing already written on the map. This illustrates two surviving sources of information being combined, not a direction decoded from bones alone.",
+    "evidence_label": "Speculative",
+    "testing_label": "Not tested",
+    "gap": "No developer source identifies Treasure Island as the inspiration for DMH. Frozen Corpse orientations and the Journal have not yielded a fixed in-game reading. Do not pick a compass bearing or skeleton based solely on the story.",
+    "group_hint": "Literature / surviving evidence and directions",
+    "background_urls": [
+      "https://www.gutenberg.org/files/120/120-h/120-h.htm",
+      "https://hypixel.net/threads/march-27th-glacite-tunnels-alpha-testing-round-2.5627808/"
+    ],
+    "source_row": 130,
+    "source_url": "https://docs.google.com/spreadsheets/d/1vBImKo6nHdOYUrOOYPr6iL0utDjZ6KK3E2K1bWv4Lck/edit#gid=1865734368&range=A130:I130",
+    "last_reviewed": "2026-12-19",
+    "original_description": "The novel's Dead Man's Chest song is a possible naming parallel. Billy Bones dies; the chest contains an oilskin packet with a book and a separate treasure map. Later a skeleton's orientation confirms a bearing already written on the map. This illustrates two surviving sources of information being combined, not a direction decoded from bones alone.",
+    "original_evidence_label": "Speculative",
+    "original_testing_label": "Not tested",
+    "original_gap": "No developer source identifies Treasure Island as the inspiration for DMH. Frozen Corpse orientations and the Journal have not yielded a fixed in-game reading. Do not pick a compass bearing or skeleton based solely on the story.",
+    "previously_published": false
+  },
+  {
+    "id": "N022",
+    "title": "The Lake as what remains of the Dead Man",
+    "category": "Later additions",
+    "description": "Parked theory (not disproved). Hungry for More was renamed Dead Man’s Chest in April 2024; R1 says the Lake remains ravenous after consuming the Chestplate, but the Journal survives. Frozen Corpses are looted through backpacks, so the Chestplate’s original owner, corpse carrier and Journal author need not be the same person. Shattered Locket from Vanguard Corpses contains a photograph obscured by Glacite and is used in the Pendant of Divan; original ownership and the photo’s subject are unconfirmed. Three guesses: the Lake is the transformed Dead Man, contains a surviving spirit/hunger/consciousness, or preserves information about him. R1–R5 could represent revelation, awakening, falling, calling and a surviving trace; R6 could ask for reconstruction of identity or story. Roman funerals called the deceased’s name three times (conclamatio); Ovid’s Icarus passage has three calls and feathers on water, then a name surviving geographically. Qualia’s Lichas comparison (hailstones, sea, named rock) and Julan’s Perdix/name reading are possible parallels. Ikrus in the Rift leaves Burned Pants and an Enigma Soul after the fatal jump. On Oct 25 lduck reported all four corpses remained lootable after disabling Dead Man’s Chest before looting. No Journal result specified.",
+    "evidence_label": "Speculative",
+    "testing_label": "Partially tested",
+    "gap": "Parked: no direct evidence of the Lake’s identity or inherited hunger, no consistent R1–R5 mapping, no selected R6 action. The 2024 planned Lake offering system supplies a simpler explanation; R1/R2 and the order of Ovid’s stories do not fit neatly, and wing assembly precedes Icarus’s death. The four-corpse disappearance proposal failed; do not repeat it. Reopen with independently identifying lore or an actionable assembly rule. Surviving information/characteristics remain a separate direction, not confirmation of this theory.",
+    "group_hint": "Identity / Lake lore / surviving information",
+    "background_urls": [
+      "https://hypixel.net/threads/march-27th-glacite-tunnels-alpha-testing-round-2.5627808/",
+      "https://hypixel.net/threads/hypixel-skyblock-patch-notes-0-20-the-glacite-tunnels.5636233/",
+      "https://hypixel.net/threads/skyblock-2024-recap.5813188/",
+      "https://hypixelskyblock.minecraft.wiki/w/Shattered_Locket",
+      "https://hypixelskyblock.minecraft.wiki/w/Pendant_of_Divan",
+      "https://hypixelskyblock.minecraft.wiki/w/Dead_Man%27s_Hunt",
+      "https://www.open.edu/openlearn/mod/oucontent/view.php?id=64724&section=3",
+      "https://www.thelatinlibrary.com/ovid/ovid.met8.shtml",
+      "https://hypixelskyblock.minecraft.wiki/w/Ikrus",
+      "https://discord.com/channels/996884296860172469/1557053759740448909/1557695883221409893",
+      "https://discord.com/channels/996884296860172469/1557053759740448909/1564012322257641645"
+    ],
+    "source_row": 131,
+    "source_url": "https://docs.google.com/spreadsheets/d/1vBImKo6nHdOYUrOOYPr6iL0utDjZ6KK3E2K1bWv4Lck/edit#gid=1865734368&range=A131:I131",
+    "last_reviewed": "2026-12-19",
+    "original_description": "Parked theory (not disproved). Hungry for More was renamed Dead Man’s Chest in April 2024; R1 says the Lake remains ravenous after consuming the Chestplate, but the Journal survives. Frozen Corpses are looted through backpacks, so the Chestplate’s original owner, corpse carrier and Journal author need not be the same person. Shattered Locket from Vanguard Corpses contains a photograph obscured by Glacite and is used in the Pendant of Divan; original ownership and the photo’s subject are unconfirmed. Three guesses: the Lake is the transformed Dead Man, contains a surviving spirit/hunger/consciousness, or preserves information about him. R1–R5 could represent revelation, awakening, falling, calling and a surviving trace; R6 could ask for reconstruction of identity or story. Roman funerals called the deceased’s name three times (conclamatio); Ovid’s Icarus passage has three calls and feathers on water, then a name surviving geographically. Qualia’s Lichas comparison (hailstones, sea, named rock) and Julan’s Perdix/name reading are possible parallels. Ikrus in the Rift leaves Burned Pants and an Enigma Soul after the fatal jump. On Oct 25 lduck reported all four corpses remained lootable after disabling Dead Man’s Chest before looting. No Journal result specified.",
+    "original_evidence_label": "Speculative",
+    "original_testing_label": "Partially tested",
+    "original_gap": "Parked: no direct evidence of the Lake’s identity or inherited hunger, no consistent R1–R5 mapping, no selected R6 action. The 2024 planned Lake offering system supplies a simpler explanation; R1/R2 and the order of Ovid’s stories do not fit neatly, and wing assembly precedes Icarus’s death. The four-corpse disappearance proposal failed; do not repeat it. Reopen with independently identifying lore or an actionable assembly rule. Surviving information/characteristics remain a separate direction, not confirmation of this theory.",
+    "previously_published": false
   }
 ]

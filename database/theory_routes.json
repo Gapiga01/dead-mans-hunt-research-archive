@@ -633,5 +633,61 @@
     "route_id": "N014",
     "theory_id": "T010",
     "relation": "Distinct literary comparison; 18 November source update"
+  },
+  {
+    "theory_id": "T009",
+    "route_id": "N015"
+  },
+  {
+    "theory_id": "T025",
+    "route_id": "N015"
+  },
+  {
+    "theory_id": "T027",
+    "route_id": "N016"
+  },
+  {
+    "theory_id": "T003",
+    "route_id": "N016"
+  },
+  {
+    "theory_id": "T018",
+    "route_id": "N017"
+  },
+  {
+    "theory_id": "T009",
+    "route_id": "N017"
+  },
+  {
+    "theory_id": "T018",
+    "route_id": "N018"
+  },
+  {
+    "theory_id": "T019",
+    "route_id": "N018"
+  },
+  {
+    "theory_id": "T016",
+    "route_id": "N019"
+  },
+  {
+    "theory_id": "T027",
+    "route_id": "N020"
+  },
+  {
+    "theory_id": "T007",
+    "route_id": "N021"
+  },
+  {
+    "theory_id": "T003",
+    "route_id": "N021"
+  },
+  {
+    "theory_id": "T007",
+    "route_id": "N022"
+  },
+  {
+    "theory_id": "T016",
+    "route_id": "N022"
   }
 ]

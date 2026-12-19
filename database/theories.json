@@ -44,7 +44,7 @@
       "r6"
     ],
     "scope": "R6",
-    "summary": "R4 and R5 use different recorded conditions. R6 might care about a state change too, but no rule forces the next state to be absence.",
+    "summary": "R3 asks where the thrower is when the item hits. R4 asks which qualifying arrivals happened recently. R5 asks what was already there before the triggering arrival.",
     "origin": "R4 asks for repeat Calling drops within a time window. R5 asks for a Feather while three Calling units are present. R6 then contrasts a body with something that remains after it is gone.",
     "supports": [
       {
@@ -54,13 +54,17 @@
       {
         "observation_id": "O003",
         "why": "A fresh final Feather is reported to change an R5 outcome."
+      },
+      {
+        "observation_id": "O020",
+        "why": "The final thrower need not have supplied every component in R5."
       }
     ],
     "against": [
       "R5 also contains an arrival, and R1 already contains disappearance. The proposed progression is not a clean exclusive sequence.",
       "A wait-for-despawn procedure exists. Its missing outcome does not make despawn a new, selected solution."
     ],
-    "assessment": "I’m keeping the distinction between an object being present and a new arrival active as a research question. I’m parking any R6 recipe built from it until a source selects an object and an actual assembly action.",
+    "assessment": "I’m keeping the final action separate from who supplied the setup. The reported R5 clear lets the two players split those roles. R6 still lacks a selected event.",
     "change_my_mind": "A controlled comparison using the same chosen objects, changing just the independently motivated event, with R6 shown before and after.",
     "source_ids": [
       "S001",
@@ -68,7 +72,7 @@
       "S012",
       "S013"
     ],
-    "last_reviewed": "2026-11-18",
+    "last_reviewed": "2026-12-19",
     "testing_label": "Partially tested",
     "next_experiment": null,
     "parking": null,
@@ -78,14 +82,14 @@
   {
     "id": "T003",
     "title": "The Journal as surviving information",
-    "status": "Watchlist",
+    "status": "Active",
     "categories": [
       "patterns",
       "r6",
       "whole-hunt"
     ],
     "scope": "Hunt-wide",
-    "summary": "Maybe the offerings are gone but their recorded names and rules are the material we are meant to assemble. Initials, lengths and layout are clues to compare, not an established decoder.",
+    "summary": "From the first Journal to R6, only R3, R4 and R5 move from gray to green to an item. R2 begins green. R6 ends green. Each update solves one clue and opens the next.",
     "origin": "R1 really uses a first-letter extraction. Completed entries retain information about earlier steps. The first five answer initials and the seven-wide layout invite a second text-based reading.",
     "supports": [
       {
@@ -99,13 +103,17 @@
       {
         "observation_id": "O017",
         "why": "The report strengthens the possibility that completed information survives an item-identity change. It does not identify a decoding operation."
+      },
+      {
+        "observation_id": "O024",
+        "why": "The receipt screen supplies a starting point for comparing changes."
       }
     ],
     "against": [
       "No independently chosen input, extraction rule and endpoint have produced a unique action.",
       "Only two completed equal-length pairs are known. Reordering letters, ignoring F or adding a guessed answer can manufacture a desired result."
     ],
-    "assessment": "I think information assembly deserves a place in the hub. I don’t think DEFAG, the length pairs and the GUI are three independent proofs of one solution. T004 deals with playback; T006 deals with the added event condition.",
+    "assessment": "I would start with the conditions the Journal preserves after the offerings disappear. Which part of R6 would select one of them?",
     "change_my_mind": "One consistent rule, selected by authentic text or formatting, that yields a checkable instruction without rearranging its output.",
     "source_ids": [
       "S001",
@@ -113,7 +121,7 @@
       "S026",
       "S047"
     ],
-    "last_reviewed": "2026-11-18",
+    "last_reviewed": "2026-12-19",
     "testing_label": "Partially tested",
     "next_experiment": null,
     "parking": null,
@@ -165,7 +173,7 @@
   {
     "id": "T005",
     "title": "Better Together: stay after the ending",
-    "status": "Active",
+    "status": "Watchlist",
     "categories": [
       "events",
       "r6"
@@ -187,14 +195,14 @@
       "The phrase can be ordinary flavor text. No retained Spirit resource or post-event buff is established.",
       "The body is still unidentified. The clue does not specify a group size, equipment, music or a precise number of seconds."
     ],
-    "assessment": "I’d give this one clean opportunity when the event naturally occurs. I would keep the plain event-ending observation separate from music and expensive loadouts so that any change can be attributed to the right action.",
+    "assessment": "I would keep the regrouping result distinct from staying together through the event ending. Neither has a new clue tying it to R6.",
     "change_my_mind": "A Journal change at the natural ending, followed by a comparison between remaining together and assembling afterward.",
     "source_ids": [
       "S006",
       "S007",
       "S026"
     ],
-    "last_reviewed": "2026-11-18",
+    "last_reviewed": "2026-12-19",
     "testing_label": "Inconclusive",
     "next_experiment": {
       "cost": "No coins if a suitable event occurs naturally.",
@@ -420,7 +428,7 @@
   },
   {
     "id": "T011",
-    "title": "Why does the burping seem to stop?",
+    "title": "What does the page turn mark?",
     "status": "Needs verification",
     "categories": [
       "patterns",
@@ -428,24 +436,26 @@
       "whole-hunt"
     ],
     "scope": "Hunt-wide",
-    "summary": "The reported sound split is an observation worth preserving. Its meaning is not known, and the noises are not a validated hidden progress meter.",
-    "origin": "The public comparison says R1 has a burp and another sound, R2 a burp and page turn, then R3–R5 page turns without burps. Later successful offerings are also consumed.",
+    "summary": "One clear page turn per update from R2 through R5. A separate R1 sound closely matches Drowned conversion.",
+    "origin": "The R1 burp-like sound peaks near the drop warning at 6.30 s. Consumption text follows around 6.80 s with a close match to the Drowned conversion sample at 6.83 s. The surfacing line follows at about 7.85 s and pickup near 12 s. R2 has both a burp-like sound and a page turn. R3–R5 each have one strong page-turn match.",
     "supports": [
       {
-        "observation_id": "O008",
-        "why": "There is an attributed comparison of existing recordings rather than a new item-name resemblance."
+        "observation_id": "O023",
+        "why": "The four matches track Journal updates after receipt."
       }
     ],
     "against": [
-      "Distance, sound settings and unrelated effects can change what is heard.",
-      "A book-like waveform can be used for more than one game event. Neither musical pitch nor quest-specific sound IDs are authenticated by the report."
+      "A second recording from the Jungle also matches the conversion family. A sample match cannot establish transformation, a speaker or a change in hunger.",
+      "The R1 and R2 burp-like sounds overlap ordinary drop warnings."
     ],
-    "assessment": "I’d preserve this as an unresolved feedback question. I would compare the recordings we already have, but I wouldn’t ask players to restart profiles or repeatedly feed the lake on that basis.",
-    "change_my_mind": "A same-settings comparison or an independently attributable game event that explains the split.",
+    "assessment": "I use these sounds to locate events in the recordings. A living Journal or changing appetite needs independent evidence.",
+    "change_my_mind": "A control with the same warning outside the Hunt, or a repeatable puzzle-specific change.",
     "source_ids": [
-      "S009"
+      "S009",
+      "S074",
+      "S076"
     ],
-    "last_reviewed": "2026-11-18",
+    "last_reviewed": "2026-12-19",
     "testing_label": "Inconclusive",
     "next_experiment": null,
     "parking": null,

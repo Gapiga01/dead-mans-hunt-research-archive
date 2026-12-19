@@ -777,9 +777,9 @@
     "kind": "route",
     "subject_id": "R001",
     "title": "R1: Chestplate reveals the Journal",
-    "proposal": "The first Hunt step consumes the Dead Man's Chestplate in Great Glacite Lake and exposes the hidden Journal. R6 might echo this container-and-survivor relationship: when one 'body' vanishes, another object is revealed.",
+    "proposal": "The pickup line identifies the Journal as previously hidden inside the Chestplate. Surfacing and receipt are separate observations.",
     "support": "R1 establishes an actual Hunt interaction in which an outer item disappears and a concealed item survives. This is directly relevant to interpreting 'body' and 'remains', unlike a loose item-name match.",
-    "weakness": "The Journal emerges already complete, not assembled from parts. R1's positive result does not prove another R6 container, crafting requirement, or hidden object exists.",
+    "weakness": "The exact point that unlocks R2 has not been isolated.",
     "test_coverage": "The R1 sequence was recorded succeeding; later Chestplate/Journal offerings were reported without a new advancement. Those later offerings are narrower than any newly identified R6 container hypothesis.",
     "verify_next": "Identify a second explicitly concealed or composite object in current lore before suggesting a new offering; treat the earlier R1 demonstration as precedent rather than solution evidence.",
     "route_ids": [
@@ -796,7 +796,7 @@
     ],
     "source_url": "https://docs.google.com/spreadsheets/d/1vBImKo6nHdOYUrOOYPr6iL0utDjZ6KK3E2K1bWv4Lck/edit#gid=20261115&range=A29:L29",
     "source_row": 29,
-    "last_reviewed": "2026-11-18",
+    "last_reviewed": "2026-12-19",
     "coverage_kind": "Historical testing summary",
     "previous_versions": [
       {
@@ -889,10 +889,10 @@
     "kind": "route",
     "subject_id": "R004",
     "title": "R4 arrivals, R5 presence and proposed R6 absence",
-    "proposal": "R4 checks three separate arrivals within roughly ten seconds. R5 succeeds with three Calling units already present, then a Griffin Feather. Their recordings are separate. An R6 absence stage is a further hypothesis.",
+    "proposal": "R3 asks where the thrower is when the item hits. R4 asks which qualifying arrivals happened recently. R5 asks what was already there before the triggering arrival.",
     "support": "R4 and R5 demonstrably check different aspects of offerings: repeated arrivals versus pre-existing units plus a later arrival.",
-    "weakness": "R5 also contains an arrival, and R1 already contains disappearance. No progression rule into R6 is proven.",
-    "test_coverage": "Alpha R4 used two normal Callings and a recombobulated third; only the triggering one vanished. Alpha R5 used a fresh stack of three, then a Feather; the completed Journal is visible at 5.9s. No separate R5 reward is identified.",
+    "weakness": "Lanturn reported an R5 clear across separate co-ops with Amotorem providing three Callings and Lanturn throwing the Feather. A separate R5 success included three Goblin Eggs. Four Callings reportedly failed. That comparison lacks a continuous four-versus-three recording. It is still possible that only the count of Callings matters. Extra Goblin Eggs are a separate variable.",
+    "test_coverage": "Lanturn reported an R5 clear across separate co-ops with Amotorem providing three Callings and Lanturn throwing the Feather. A separate R5 success included three Goblin Eggs.",
     "verify_next": "Require a selected remnant and assembly before extrapolating to absence. R5 also has an arrival, while R1 already has disappearance; this is not a proven three-stage law.",
     "route_ids": [
       "R001",
@@ -910,7 +910,7 @@
     ],
     "source_url": "https://docs.google.com/spreadsheets/d/1vBImKo6nHdOYUrOOYPr6iL0utDjZ6KK3E2K1bWv4Lck/edit#gid=20261115&range=A32:L32",
     "source_row": 32,
-    "last_reviewed": "2026-11-18",
+    "last_reviewed": "2026-12-19",
     "coverage_kind": "Historical testing summary"
   },
   {
@@ -918,11 +918,11 @@
     "kind": "route",
     "subject_id": "R005",
     "title": "Replaying the R1–R5 procedures",
-    "proposal": "Replay R1–R5 with their original conditions. October 7 combination proposals predate the public R6 clue; later mixed repeat tests are not a documented complete reenactment.",
+    "proposal": "Replaying the earlier items and transferring their rules are two distinct proposals.",
     "support": "The Journal preserves earlier successful procedures, including position, distance, repeated arrivals and prior item presence.",
-    "weakness": "No clue asks for a restart. A stage-perfect replay and its Journal result were not established.",
-    "test_coverage": "October 7 proposals can predate R6. Later mixed offerings do not document a stage-perfect replay with all checkpoints.",
-    "verify_next": "Find an instruction selecting which old actions to repeat. A complete reenactment would need exact order and Journal before/after, not a bag of old items.",
+    "weakness": "R5 accepts a stack of three. Carrying forward the exact sequence from every earlier step already fails as a general rule.",
+    "test_coverage": "A community report describes three Callings within ten seconds, left in the water, followed by a Griffin Feather. The thrower reported moving 50 blocks away before contact. The account gives no stage or Journal outcome.",
+    "verify_next": "Look for existing footage with one visible arrival, a timed sequence and a readable Journal. Avoid another blind replay.",
     "route_ids": [
       "R001",
       "R004",
@@ -938,7 +938,7 @@
     ],
     "source_url": "https://docs.google.com/spreadsheets/d/1vBImKo6nHdOYUrOOYPr6iL0utDjZ6KK3E2K1bWv4Lck/edit#gid=20261115&range=A33:L33",
     "source_row": 33,
-    "last_reviewed": "2026-11-18",
+    "last_reviewed": "2026-12-19",
     "coverage_kind": "Historical testing summary"
   },
   {
@@ -1055,10 +1055,10 @@
     "kind": "route",
     "subject_id": "R010",
     "title": "Journal possession, replacement and unlocked progress",
-    "proposal": "Separate the physical Journal from unlocked progress. On November 13 JJSR reported buying a second Journal from Rusty: different UUID, same solved riddles. This is a firsthand report, not footage of losing and replacing the original.",
+    "proposal": "JJSR reported the same solved entries on a replacement Journal with a different UUID. Jyn_C reported R3 updating with the book stored in the Bank Vault.",
     "support": "R1 leaves an intact readable Journal; JJSR's November 13 second-copy report supports solved information surviving a change of item UUID.",
-    "weakness": "The report supports progress surviving a Journal UUID change. It does not establish private server implementation, full loss/recovery, an extraction rule or any R6 trigger.",
-    "test_coverage": "Oct 7 storage/progression reports and Oct 13 disposal/repurchase reports are separate. JJSR, Nov 13 03:54: second Rusty Journal had a different UUID but the same solved riddles. No attached before/after recording was found in the inspected 03:51–03:59 discussion.",
+    "weakness": "This firsthand report supports progression without carrying the original. It does not establish a general R6 rule.",
+    "test_coverage": "JJSR reported the same solved entries on a replacement Journal with a different UUID. Jyn_C reported R3 updating with the book stored in the Bank Vault.",
     "verify_next": "Check an existing paired-item/Journal-menu capture if one becomes available. Do not destroy the original or infer server architecture from the UUID report.",
     "route_ids": [
       "R001",
@@ -1074,7 +1074,7 @@
     ],
     "source_url": "https://docs.google.com/spreadsheets/d/1vBImKo6nHdOYUrOOYPr6iL0utDjZ6KK3E2K1bWv4Lck/edit#gid=20261115&range=A38:L38",
     "source_row": 38,
-    "last_reviewed": "2026-11-18",
+    "last_reviewed": "2026-12-19",
     "coverage_kind": "Historical testing summary"
   },
   {
@@ -1109,9 +1109,9 @@
     "kind": "route",
     "subject_id": "R012",
     "title": "Divan's identity and lost kingdom",
-    "proposal": "Dulin calls himself a descendant of Divan and the rightful king; this supplies a real historical/lore connection to the Glacite region, not an identification of the Dead Man. A Divan expedition member or associated dwarf remains a possible Journal owner. Divan-gear and corpse-perk procedures have been reported, but none identifies the writer.",
+    "proposal": "Dulin’s ancestry and Divan’s story offer a possible setting. Filmgoer’s reference to more light on Divan concerned story content.",
     "support": "Dulin's claim of descent and kingship provides actual regional lore rather than a similarity of item names.",
-    "weakness": "A player dying with corpse perks is not a Frozen Corpse loot event. No source names Divan as the Journal's owner.",
+    "weakness": "No corpse type, photograph or Journal entry establishes Divan as its author.",
     "test_coverage": "Divan gear, corpse-perk and related offerings were reported. They do not identify the Journal writer or reproduce looting a Frozen Corpse.",
     "verify_next": "Find a line explicitly linking Divan or an expedition member to the Chestplate/Journal; distinguish wearer death from corpse loot generation.",
     "route_ids": [
@@ -1130,7 +1130,7 @@
     ],
     "source_url": "https://docs.google.com/spreadsheets/d/1vBImKo6nHdOYUrOOYPr6iL0utDjZ6KK3E2K1bWv4Lck/edit#gid=20261115&range=A40:L40",
     "source_row": 40,
-    "last_reviewed": "2026-11-18",
+    "last_reviewed": "2026-12-19",
     "coverage_kind": "Historical testing summary"
   },
   {
@@ -1226,9 +1226,9 @@
     "kind": "route",
     "subject_id": "R016",
     "title": "Glacite's origin and the lost village",
-    "proposal": "Glacite's unusual origin and a lost underground settlement could describe a disappearance. Glacite, ice and Amalgamation offerings already have broad coverage.",
+    "proposal": "The lost settlement and Glacite’s origin have been compared as possible disappearances.",
     "support": "Glacite and the lost settlement are genuine local mysteries, potentially selecting a disappearance before the player arrives.",
-    "weakness": "No shared named event establishes that the two lore mysteries are connected, or that either explains R6.",
+    "weakness": "The April 7 Lake “Sneak Peek” is a fan proposal. Its Citadel, Arkenstone and Dulin chapters cannot establish official lore.",
     "test_coverage": "Glacite, ice and Amalgamation offerings have broad prior coverage. That does not establish the historical origin of the material or village.",
     "verify_next": "Look for an explicit shared event or causal statement in original lore; do not bridge the two mysteries solely because both are unexplained.",
     "route_ids": [
@@ -1247,7 +1247,7 @@
     ],
     "source_url": "https://docs.google.com/spreadsheets/d/1vBImKo6nHdOYUrOOYPr6iL0utDjZ6KK3E2K1bWv4Lck/edit#gid=20261115&range=A44:L44",
     "source_row": 44,
-    "last_reviewed": "2026-11-18",
+    "last_reviewed": "2026-12-19",
     "coverage_kind": "Historical testing summary"
   },
   {
@@ -1322,10 +1322,10 @@
     "kind": "route",
     "subject_id": "R019",
     "title": "Shattered Locket and Pendant of Divan",
-    "proposal": "A Pendant of Divan is forged from a Shattered Locket and other costly materials; the Locket itself drops from Vanguard Corpses. This links a corpse remnant with an actual long-form assembly process. A November 2 report offered a maxed Pendant without progress; that is a finished-item offering, not a complete test of every forging stage.",
+    "proposal": "The Shattered Locket has an obscured photograph. Forging a Pendant of Divan and salvaging the Locket are different operations.",
     "support": "A Vanguard Corpse can leave a Shattered Locket used in a real assembly chain.",
-    "weakness": "Offering a finished Pendant does not cover every creation state. No clue chooses this costly recipe.",
-    "test_coverage": "A November 2 report offered a maxed Pendant without progress. It is a finished-item trial, not authenticated coverage of every Forge claim stage.",
+    "weakness": "The documented salvage outcome is 1,000 Fossil Essence. There is no verified photograph reveal or Hunt response. Do not sacrifice a Locket on this basis.",
+    "test_coverage": "The documented salvage outcome is 1,000 Fossil Essence. There is no verified photograph reveal or Hunt response. Do not sacrifice a Locket on this basis.",
     "verify_next": "Require a source selecting the locket/pendant before spending on a forging variant; recover exact original result and active stage.",
     "route_ids": [
       "R012",
@@ -1341,7 +1341,7 @@
     ],
     "source_url": "https://docs.google.com/spreadsheets/d/1vBImKo6nHdOYUrOOYPr6iL0utDjZ6KK3E2K1bWv4Lck/edit#gid=20261115&range=A47:L47",
     "source_row": 47,
-    "last_reviewed": "2026-11-18",
+    "last_reviewed": "2026-12-19",
     "coverage_kind": "Historical testing summary"
   },
   {
@@ -1349,11 +1349,11 @@
     "kind": "route",
     "subject_id": "R020",
     "title": "Dead Man's Chest perk and the remaining 'plate'",
-    "proposal": "Dead Man's Chest is a HOTM perk, not a verified physical Chest item. An Oct 26 reading subtracts 'Dead Man’s Chest' from 'Dead Man’s Chestplate' to leave 'plate'. On Oct 27 epoa reported a maxed perk while offering the Chestplate and five kinds of plate.",
+    "proposal": "Dead Man’s Chest is a HOTM perk affecting Frozen Corpse spawns. Its former Hungry for More name predates the Hunt.",
     "support": "The existing perk name permits a consistent literal prefix subtraction leaving 'plate'; the HOTM tree also has a real reset/reallocation operation.",
-    "weakness": "The Oct 27 message specifies the setup but no explicit outcome or R6-before/after proof. The word operation does not choose one plate. Older lake HOTM-reset/reconstruction reports already exercise native tree assembly.",
-    "test_coverage": "Hitori, Oct 26: prefix-subtraction reading (N-03725). epoa, now turkeypoa, Oct 27 02:58: maxed perk plus Chestplate and five plates (N-03741); 03:01: Divan Armor/Glacite Golem, with/without Divan Drill; 03:30: Chestplate at both beginning and end of the five plate drops. No R6-before/after capture. T-00470/T-00475 separately report lake HOTM reconstruction.",
-    "verify_next": "Recover a stage-checked outcome before suggesting repetition. Chestplate-first/last variants already have a firsthand report; native HOTM reconstruction was also reported. No selected survivor/assembly chain emerges.",
+    "weakness": "lduck reported that four corpses remained lootable after disabling the perk. No Journal result was given. This undermines the proposed disappearance.",
+    "test_coverage": "lduck reported that four corpses remained lootable after disabling the perk. No Journal result was given. This undermines the proposed disappearance.",
+    "verify_next": "Reopen only if a perk change has a measurable effect on existing bodies.",
     "route_ids": [
       "R001",
       "R002",
@@ -1371,7 +1371,7 @@
     ],
     "source_url": "https://docs.google.com/spreadsheets/d/1vBImKo6nHdOYUrOOYPr6iL0utDjZ6KK3E2K1bWv4Lck/edit#gid=20261115&range=A48:L48",
     "source_row": 48,
-    "last_reviewed": "2026-11-18",
+    "last_reviewed": "2026-12-19",
     "coverage_kind": "Historical testing summary"
   },
   {
@@ -1465,9 +1465,9 @@
     "kind": "route",
     "subject_id": "R024",
     "title": "Body of water and lake geometry",
-    "proposal": "Treat the lake as a body of water. Lakebed searches, mining and spread experiments were reported. Surface Glacite and Hard Stone offerings also have extensive coverage.",
+    "proposal": "The Lake itself could be a body of water. Breaking surface Glacite changes access and appearance.",
     "support": "Body of water is ordinary English, and the lake is a known object in every solved step.",
-    "weakness": "The lake has not been shown to vanish. Mining anomalies have ordinary pitch/underfoot and visual explanations.",
+    "weakness": "An underfoot mining or rendering anomaly does not establish that the water vanished.",
     "test_coverage": "Lakebed searches, mining/spread attempts and surface-material offerings are reported. A mining or rendering anomaly is not proof the lake disappears.",
     "verify_next": "Identify a real absence or boundary change and a surviving object. Separate broken surface Glacite from removal of the water itself.",
     "route_ids": [
@@ -1485,7 +1485,7 @@
     ],
     "source_url": "https://docs.google.com/spreadsheets/d/1vBImKo6nHdOYUrOOYPr6iL0utDjZ6KK3E2K1bWv4Lck/edit#gid=20261115&range=A52:L52",
     "source_row": 52,
-    "last_reviewed": "2026-11-18",
+    "last_reviewed": "2026-12-19",
     "coverage_kind": "Historical testing summary"
   },
   {
@@ -1959,10 +1959,10 @@
     "kind": "route",
     "subject_id": "R041",
     "title": "Lake Glacite respawning after mining",
-    "proposal": "A player measured Great Glacite Lake's mineable Glacite reappearing roughly 5 minutes and 6 seconds after removal (October 11 report). One idea is to act when the temporary opening closes, treating the restored ice as an event boundary. This is a community measurement, not a documented fixed server timer.",
+    "proposal": "Mining and regrowth give a reversible environmental comparison. A roughly five-minute interval was reported.",
     "support": "The mineable surface has an observable removal-and-return cycle, giving a real event boundary.",
-    "weakness": "Neither the specific interval nor an R6-stage Journal response was independently reproduced. A reset of mineable ice does not demonstrate the disappearance or assembly demanded by the clue.",
-    "test_coverage": "An October 11 player measured roughly 5m6s. It is a reported measurement, not an authenticated universal server timer or R6 result.",
+    "weakness": "A single timing does not establish a universal clock. No fixed-position light and Journal checkpoint isolates a regrowth effect.",
+    "test_coverage": "Mining and regrowth give a reversible environmental comparison. A roughly five-minute interval was reported.",
     "verify_next": "Recover the original measurement and identify what would be assembled when the opening closes. A timer alone is not a completion procedure.",
     "route_ids": [
       "R024",
@@ -1978,7 +1978,7 @@
     ],
     "source_url": "https://docs.google.com/spreadsheets/d/1vBImKo6nHdOYUrOOYPr6iL0utDjZ6KK3E2K1bWv4Lck/edit#gid=20261115&range=A69:L69",
     "source_row": 69,
-    "last_reviewed": "2026-11-18",
+    "last_reviewed": "2026-12-19",
     "coverage_kind": "Historical testing summary"
   },
   {
@@ -2227,11 +2227,11 @@
     "kind": "route",
     "subject_id": "R050",
     "title": "Original R4 entities versus fresh R5 Callings",
-    "proposal": "One hypothesis was that the identical Calling item entities from R4 would need to survive into R5 or R6. A separate recorded R5 completion instead uses a new stack of three Calling units already in the water when a Griffin Feather arrives. This disproves a requirement to preserve the exact original R4 entities for R5 only.",
+    "proposal": "A fresh three-unit stack worked in R5. The original R4 drops are unnecessary. Lanturn reported an R5 clear across separate co-ops with Amotorem providing three Callings and Lanturn throwing the Feather. A separate R5 success included three Goblin Eggs.",
     "support": "The recorded R5 success with a fresh three-unit stack separates unit presence from original R4 entity identity.",
-    "weakness": "The R5 demonstration says nothing about whether R6 checks inventory, held item, or the age of unrelated dropped entities. A stack of three is a different requirement from three separate R4 arrivals.",
-    "test_coverage": "Gapiga's Alpha R4/R5 evidence and Arua's Oct 19 Feather-first failure followed by Feather-last success concern different controls. Same-single-Calling reuse at R4 remains a separate unverified report.",
-    "verify_next": "Do not require preservation of the original R4 entities. Recover item-identity footage only when assessing the specific R4 reuse claim.",
+    "weakness": "Rubyrak reported failure with two untouched survivors and one fresh unit, then success with three fresh drops. Which change mattered remains unresolved.",
+    "test_coverage": "Rubyrak reported failure with two untouched survivors and one fresh unit, then success with three fresh drops. Which change mattered remains unresolved.",
+    "verify_next": "Separate original survivors from fresh drops and record who throws the final Feather.",
     "route_ids": [
       "R004",
       "R008",
@@ -2239,7 +2239,7 @@
       "R099"
     ],
     "status": "Reference only",
-    "assessment": "I treat fresh Callings as sufficient for R5, without extending that result to unknown R6 checks.",
+    "assessment": "Fresh Callings are sufficient in R5. A helper can supply them in the reported clear.",
     "category": "Arachne and Griffin",
     "background_urls": [
       "https://hypixelskyblock.minecraft.wiki/w/Dead_Man%27s_Hunt",
@@ -2247,7 +2247,7 @@
     ],
     "source_url": "https://docs.google.com/spreadsheets/d/1vBImKo6nHdOYUrOOYPr6iL0utDjZ6KK3E2K1bWv4Lck/edit#gid=20261115&range=A78:L78",
     "source_row": 78,
-    "last_reviewed": "2026-11-18",
+    "last_reviewed": "2026-12-19",
     "coverage_kind": "Historical testing summary"
   },
   {
@@ -2453,9 +2453,9 @@
     "kind": "route",
     "subject_id": "R058",
     "title": "Chum Bucket: depositing, filling and offering",
-    "proposal": "Chum comes from sea creatures near a placed Empty Chum Bucket. Players may deposit up to ten Chum into a placed bucket and collect a Full Chum Bucket; full buckets can also be crafted from an empty bucket and ten Chum. October 10 and 28 reports include actually filling/collecting a bucket near the lake and offering it, rather than only dropping a pre-filled item.",
+    "proposal": "Filling a Chum Bucket, placing it and offering it are different actions.",
     "support": "A placed bucket accepts deposited material into one collected object; this is actual assembly through gameplay.",
-    "weakness": "The placement/deposit/pickup sequence and the crafting recipe are separate mechanics. Negative reports cover particular placements and offering orders, not every variant. No R6 clue selects Chum specifically.",
+    "weakness": "Earlier attempts do not isolate the source of every unit of Chum. A placement report without an outcome stays open.",
     "test_coverage": "October 10/28 reports include filling and collecting at/near the lake. Other trials offered Chum, empty/full buckets or used a crafting recipe; those are separate actions.",
     "verify_next": "Recover deposit count, placement, pickup/claim, stage and outcome. Do not call actual filling absent because an earlier summary only named Full Chum Bucket.",
     "route_ids": [
@@ -2473,7 +2473,7 @@
     ],
     "source_url": "https://docs.google.com/spreadsheets/d/1vBImKo6nHdOYUrOOYPr6iL0utDjZ6KK3E2K1bWv4Lck/edit#gid=20261115&range=A86:L86",
     "source_row": 86,
-    "last_reviewed": "2026-11-18",
+    "last_reviewed": "2026-12-19",
     "coverage_kind": "Historical testing summary"
   },
   {
@@ -2897,10 +2897,10 @@
     "kind": "route",
     "subject_id": "R070",
     "title": "Shard families and Hunting overflow",
-    "proposal": "The solution might depend on a property of shards or Hunting progress rather than a single named item: combine remains from a creature family, transform a shard or trigger a progress state.",
+    "proposal": "Carrying a shard, fusing shards and retaining an unlocked attribute leave different evidence.",
     "support": "SkyBlock has native shard-family categories, upgrades and fusions. This makes 'assemble' a real possible action, unlike free-form item lore.",
-    "weakness": "The family and transformation are unspecified. Hundreds of possible variants make random testing uninformative; reaching overflow does not by itself imply an offering.",
-    "test_coverage": "Multiple shards, mob states and equipment combinations have been reported. That breadth is not one controlled universal negative.",
+    "weakness": "The Drowned test covers one specific input and immediate drop. Its audio connection cannot select a whole family.",
+    "test_coverage": "The Drowned test covers one specific input and immediate drop. Its audio connection cannot select a whole family.",
     "verify_next": "Extract a specific clue that predicts one family, input and output before adding another test.",
     "route_ids": [
       "R070",
@@ -2917,7 +2917,7 @@
     ],
     "source_url": "https://docs.google.com/spreadsheets/d/1vBImKo6nHdOYUrOOYPr6iL0utDjZ6KK3E2K1bWv4Lck/edit#gid=20261115&range=A98:L98",
     "source_row": 98,
-    "last_reviewed": "2026-11-18",
+    "last_reviewed": "2026-12-19",
     "coverage_kind": "Historical testing summary",
     "previous_versions": [
       {
@@ -3059,10 +3059,10 @@
     "kind": "route",
     "subject_id": "R074",
     "title": "Skeletor and skeleton deaths",
-    "proposal": "When three skeleton mobs die in the Catacombs, their skulls merge into a Skeletor. R6 might use the same mechanic: bodies disappear, remains assemble into another creature.",
+    "proposal": "An older account reported no Journal progress from the native Skeletor merge in the Catacombs.",
     "support": "This is unusually close to the literal wording of R6. Skeletor spawning is a real three-remains-to-one-entity event, unlike a thematic rune pattern.",
-    "weakness": "It happens in Catacombs, not at Great Glacite Lake. A real spawn doesn't demonstrate a Hunt reaction; unverified historical footage can't be treated as current proof.",
-    "test_coverage": "An earlier research summary reports a three-skull merge during R6 with unchanged Journal. That footage was not accessible in the later audit. Separately, summoned skeletons were drowned/expired.",
+    "weakness": "The original footage was unavailable for review. A summoned skeleton expiring in the Lake is a different procedure.",
+    "test_coverage": "An older account reported no Journal progress from the native Skeletor merge in the Catacombs.",
     "verify_next": "Locate the original native merge recording and confirm whether R6 was active and the Journal unchanged. Do not conflate summoned skeleton expiry with native skull merge.",
     "route_ids": [
       "R074",
@@ -3077,7 +3077,7 @@
     ],
     "source_url": "https://docs.google.com/spreadsheets/d/1vBImKo6nHdOYUrOOYPr6iL0utDjZ6KK3E2K1bWv4Lck/edit#gid=20261115&range=A102:L102",
     "source_row": 102,
-    "last_reviewed": "2026-11-18",
+    "last_reviewed": "2026-12-19",
     "coverage_kind": "Historical testing summary",
     "previous_versions": [
       {
@@ -3782,9 +3782,9 @@
     "kind": "route",
     "subject_id": "R093",
     "title": "Promotional anti-hint text",
-    "proposal": "A promotional short reportedly contained hidden 'no hint' wording. Some hunters compared its text with Journal screenshots, suspecting omitted words or altered phrasing might encode a clue.",
+    "proposal": "Promotional wording can suggest a direction, but incomplete quotations obscure what a player originally saw.",
     "support": "Textual extraction has an actual precedent in R1's THROWINLAKE acrostic; comparing two independently dated originals could expose deliberate changes.",
-    "weakness": "A promotional asset may be noncanonical or shortened for presentation. The archive has not independently linked and authenticated the exact original frame and transcript.",
+    "weakness": "Separate the campaign question and the conditional reward. The Guilty verdict on 8 December meant the promised Innocent hint was missed. On 10 December Mrkeith confirmed the Hunt was solvable at that time. The answer does not date solvability to launch.",
     "test_coverage": "Archived discussion described decoding promotional anti-hint text, but not a verified extraction rule that predicts R6.",
     "verify_next": "Recover the official original promo clip/frame and authoritative Journal screenshot before analyzing tiny wording differences.",
     "route_ids": [
@@ -3800,7 +3800,7 @@
     ],
     "source_url": "https://docs.google.com/spreadsheets/d/1vBImKo6nHdOYUrOOYPr6iL0utDjZ6KK3E2K1bWv4Lck/edit#gid=20261115&range=A121:L121",
     "source_row": 121,
-    "last_reviewed": "2026-11-18",
+    "last_reviewed": "2026-12-19",
     "coverage_kind": "Historical testing summary",
     "previous_versions": [
       {
@@ -4021,26 +4021,26 @@
     "id": "R099",
     "kind": "route",
     "subject_id": "R099",
-    "title": "R1–R2 burp and R3–R5 page-turn audio",
-    "proposal": "The puzzle success sounds may change across R1–R5. An inherited audio comparison found a burp-like match for R1/R2 and page-turning sounds for later progress, suggesting a possible staged feedback pattern.",
-    "support": "The original audit compared recordings instead of relying only on memory, potentially distinguishing generic client sounds from special Hunt feedback.",
-    "weakness": "Audio matching does not prove a unique server-side sound ID or encode an R6 solution. Other sound sources, distance and client volume settings can interfere.",
-    "test_coverage": "An earlier recording comparison reported these sample matches. The source recordings were not independently rechecked for this summary.",
-    "verify_next": "Retain the qualified comparison and locate the original recordings if using audio as an evidence-led R6 test.",
+    "title": "R1 conversion sound and R2–R5 page turns",
+    "proposal": "The R1 burp-like sound peaks near the drop warning at 6.30 s. Consumption text follows around 6.80 s with a close match to the Drowned conversion sample at 6.83 s. The surfacing line follows at about 7.85 s and pickup near 12 s. R2 has both a burp-like sound and a page turn. R3–R5 each have one strong page-turn match.",
+    "support": "A comparison against game samples separates the book noise from the earlier drop warning.",
+    "weakness": "A second recording from the Jungle also matches the conversion family. A sample match cannot establish transformation, a speaker or a change in hunger.",
+    "test_coverage": "The R1 burp-like sound peaks near the drop warning at 6.30 s. Consumption text follows around 6.80 s with a close match to the Drowned conversion sample at 6.83 s. The surfacing line follows at about 7.85 s and pickup near 12 s. R2 has both a burp-like sound and a page turn. R3–R5 each have one strong page-turn match.",
+    "verify_next": "Compare an ordinary drop with the same warning and audio settings.",
     "route_ids": [
       "R099",
       "R001",
       "R004"
     ],
     "status": "Reference only",
-    "assessment": "Observed audio comparison, not solution",
+    "assessment": "Use page turns to find the update in footage. Only the Journal establishes the unlocked step.",
     "category": "Puzzle feedback / audio",
     "background_urls": [
       "https://hypixel.net/threads/the-dead-mans-hunt.6160407/"
     ],
     "source_url": "https://docs.google.com/spreadsheets/d/1vBImKo6nHdOYUrOOYPr6iL0utDjZ6KK3E2K1bWv4Lck/edit#gid=20261115&range=A127:L127",
     "source_row": 127,
-    "last_reviewed": "2026-11-18",
+    "last_reviewed": "2026-12-19",
     "coverage_kind": "Historical testing summary",
     "previous_versions": [
       {
@@ -4528,10 +4528,10 @@
     "kind": "route",
     "subject_id": "N008",
     "title": "Echo: repeated chat or call-and-response",
-    "proposal": "Because Ovid's Echo repeats the ends of others' words, one proposed R6 action is to repeat another player's chat message, use a call-and-response or reconstruct text from repeated endings.",
+    "proposal": "Echo repeats the ends of words in Ovid. An echo reading asks whether a phrase could survive after the speaker has gone.",
     "support": "Echo's constrained speech is an actual feature of the myth, and a repeated-phrase rule would be a concrete variation of a 'surviving voice' reading.",
-    "weakness": "No in-game hint gives a required phrase or number of speakers. The Hunt has not shown that it parses player chat for R6, and repeating arbitrary lines has no evidentiary basis.",
-    "test_coverage": "The original literary branch was discussed in November. Item and Melody tests do not count as tests of a precise chat procedure.",
+    "weakness": "No R6 clue supplies a particular phrase or identifies a listener.",
+    "test_coverage": "A spoken phrase, a repeated sound and an item ability are different actions. No specific exchange follows from the clue.",
     "verify_next": "Only design a controlled chat experiment after an independent phrase or chat-response trigger is found; avoid broad spam or false negative claims.",
     "route_ids": [
       "N008",
@@ -4546,7 +4546,7 @@
     ],
     "source_url": "https://docs.google.com/spreadsheets/d/1vBImKo6nHdOYUrOOYPr6iL0utDjZ6KK3E2K1bWv4Lck/edit#gid=20261115&range=A140:L140",
     "source_row": 140,
-    "last_reviewed": "2026-11-18",
+    "last_reviewed": "2026-12-19",
     "coverage_kind": "Historical testing summary",
     "previous_versions": [
       {
@@ -4693,11 +4693,11 @@
     "kind": "route",
     "subject_id": "N012",
     "title": "Lake shadow versus actual light level",
-    "proposal": "A reported large shadow across Great Glacite Lake inspired two separate ideas: the visible dark outline depicts a missing body or place, or a specific block-light level/change is an R6 condition.",
+    "proposal": "Amotorem reported six levels from 0 to 5 with Crystal Armor and campfires. Refraction responds at the wearer.",
     "support": "Amotorem's observation and darker promotional images motivated comparison. Crystal Armor's Refraction has a normal response to actual light levels, offering a potential independent indicator.",
-    "weakness": "Client rendering, shaders and Night Vision change what appears dark without necessarily altering block light. The original images and a reproducible numeric condition have not been authenticated as Hunt evidence.",
-    "test_coverage": "An October 28 Crystal Armor trial and later shadow discussions were reported, but neither isolated the actual light-level variable while checking a R6-specific Journal result.",
-    "verify_next": "Recover source screenshots and camera position first. Compare the same location with consistent graphics settings and separate any measurable game-light condition from an ordinary visual effect.",
+    "weakness": "The comparison needs a fixed player position, light readings and stat changes across removal or regrowth, then a separate Journal result.",
+    "test_coverage": "Amotorem reported six levels from 0 to 5 with Crystal Armor and campfires. Refraction responds at the wearer.",
+    "verify_next": "Use the wearer’s Defense and Intelligence, with the terrain fixed as a temporary light source expires. That check measures the environment only.",
     "route_ids": [
       "N012",
       "R024",
@@ -4713,7 +4713,7 @@
     ],
     "source_url": "https://docs.google.com/spreadsheets/d/1vBImKo6nHdOYUrOOYPr6iL0utDjZ6KK3E2K1bWv4Lck/edit#gid=20261115&range=A144:L144",
     "source_row": 144,
-    "last_reviewed": "2026-11-18",
+    "last_reviewed": "2026-12-19",
     "coverage_kind": "Historical testing summary",
     "previous_versions": [
       {
@@ -4849,5 +4849,388 @@
     "source_row": 148,
     "last_reviewed": "2026-11-24",
     "coverage_kind": "Editorial interpretation with earlier-riddle precedents"
+  },
+  {
+    "id": "I030",
+    "kind": "interpretation",
+    "subject_id": "R6I030",
+    "title": "Physical body no longer sufficient for the Lake",
+    "proposal": "The body's insufficiency may concern satisfying the Lake's hunger, rather than obtaining information or assembling a larger body. What survives could be a different kind of nourishment, such as power, identity or contents.",
+    "support": "R1 explicitly says the Lake remains ravenous after consuming the Chestplate. The hidden Journal survives. Scorpius later questions whether the Lake tells hunters enough.",
+    "weakness": "Hunger is stated in R1, not R6. No demonstrated hunger meter, changing appetite, or ability to consume abstract power. The NPC dialogue may be a teaser rather than a clue.",
+    "test_coverage": "R1 consumption and Journal retrieval are documented. Prior Aranya/Chyme and hunger-related routes already have coverage. No new R6 test.",
+    "verify_next": "Find a Hunt-linked mechanism distinguishing the consumed carrier from the required property. Require a specific survivor, assembly and trigger before any new offering.",
+    "route_ids": [
+      "R001",
+      "R006",
+      "R080",
+      "N015"
+    ],
+    "status": "Watchlist",
+    "assessment": "Useful because it supplies a possible purpose for 'not enough'; it does not establish that the Lake is literally fed power or that its appetite has changed.",
+    "category": "Hunger / purpose",
+    "background_urls": [],
+    "source_url": "https://docs.google.com/spreadsheets/d/1vBImKo6nHdOYUrOOYPr6iL0utDjZ6KK3E2K1bWv4Lck/edit#gid=20261115&range=A149:L149",
+    "source_row": 149,
+    "last_reviewed": "2026-12-19",
+    "coverage_kind": "Public research review"
+  },
+  {
+    "id": "I031",
+    "kind": "interpretation",
+    "subject_id": "R6I031",
+    "title": "Shard as physical carrier of a core attribute",
+    "proposal": "A creature may be the body and its extracted attribute the remnant. Alternatively the physical Shard may itself be the body/carrier; syphoning removes it while its unlocked power persists. Assembly could involve a combination or accumulation of attributes instead of ordinary fusion.",
+    "support": "David Hunterborough describes a Shard as a creature's biological footprint and core attribute, and explains using Shards to harness power. Syphoning increases an attribute's power.",
+    "weakness": "The dialogue describes ordinary Hunting. It does not say the core is R6's body, identify a required attribute or give an assembly rule. A persistent unlock may not be a transferable offering.",
+    "test_coverage": "Previous shard fusion and Hunting routes R064–R070 and N006. No verified Hunt-specific result for a selected unlocked-attribute combination.",
+    "verify_next": "Derive a fixed attribute selection from a Hunt clue before comparing fusion, syphoning and simultaneous unlocked effects. Do not spend or consume shards simply to try a new variant.",
+    "route_ids": [
+      "R070",
+      "N006",
+      "R064",
+      "R065",
+      "R066",
+      "N015"
+    ],
+    "status": "Watchlist",
+    "assessment": "Keep creature, Shard and unlocked attribute distinct. Fusion and syphoning are different operations; neither is selected by R6 alone.",
+    "category": "Hunting / attributes",
+    "background_urls": [],
+    "source_url": "https://docs.google.com/spreadsheets/d/1vBImKo6nHdOYUrOOYPr6iL0utDjZ6KK3E2K1bWv4Lck/edit#gid=20261115&range=A150:L150",
+    "source_row": 150,
+    "last_reviewed": "2026-12-19",
+    "coverage_kind": "Public research review"
+  },
+  {
+    "id": "I032",
+    "kind": "interpretation",
+    "subject_id": "R6I032",
+    "title": "Assembly establishes a prerequisite, not necessarily an item",
+    "proposal": "The surviving components could establish a recognizable state that permits a separately identified offering to trigger R6. The disappearance might be an event or an absence already true when that offering arrives.",
+    "support": "R4 counts qualifying arrivals; R5 checks three Calling units already present before a Griffin Feather arrives. Prior clues sometimes describe a condition more directly than the final item.",
+    "weakness": "R6 may instead require an assembled object or information. Earlier stages do not establish a general progression rule. Stacking earlier conditions has already been attempted.",
+    "test_coverage": "A community report describes three Callings within ten seconds, left in the water, followed by a Griffin Feather. The thrower reported moving 50 blocks away before contact. The account gives no stage or Journal outcome.",
+    "verify_next": "Identify a body, a survivor set, an independently chosen trigger and a controlled state comparison. Only propose a new test if it discriminates between readings.",
+    "route_ids": [
+      "R004",
+      "R005",
+      "R009",
+      "R038",
+      "R050",
+      "R094"
+    ],
+    "status": "Watchlist",
+    "assessment": "Do not automatically equate assembly with crafting, or require the original body to be destroyed during an attempt.",
+    "category": "Condition assembly",
+    "background_urls": [],
+    "source_url": "https://docs.google.com/spreadsheets/d/1vBImKo6nHdOYUrOOYPr6iL0utDjZ6KK3E2K1bWv4Lck/edit#gid=20261115&range=A151:L151",
+    "source_row": 151,
+    "last_reviewed": "2026-12-19",
+    "coverage_kind": "Public research review"
+  },
+  {
+    "id": "I033",
+    "kind": "interpretation",
+    "subject_id": "R6I033",
+    "title": "Assembly preserves the disappeared source's identity",
+    "proposal": "The body may already be a remnant (e.g. Frozen Corpse). Its possessions or attributes may survive a second removal. An assembled result may retain a recognizable relationship to its source rather than becoming generic currency.",
+    "support": "R1 recovers the Journal hidden in the Chestplate. Frozen Corpses are described as what remains of earlier adventurers; Attribute Shards represent a creature's defining power.",
+    "weakness": "Ordinary corpse loot, salvage, fossils and shard fusion already have considerable coverage. No clue selects a named corpse, identity-bearing property, or particular output.",
+    "test_coverage": "Corpse loot, salvage, essence purchase, native shard fusion and other reconstruction paths were previously reported. Those reports cover specific procedures only.",
+    "verify_next": "Prefer a source-selected assembly preserving an identity or relation. Separate specific provenance from fungible materials, and do not assume hidden tracking of generic essence.",
+    "route_ids": [
+      "R001",
+      "R011",
+      "R014",
+      "R019",
+      "R070",
+      "R080",
+      "R103"
+    ],
+    "status": "Watchlist",
+    "assessment": "A filtering principle, not a confirmed requirement. Disappearance may reveal, create, transform or leave independent components.",
+    "category": "Identity / layered remains",
+    "background_urls": [],
+    "source_url": "https://docs.google.com/spreadsheets/d/1vBImKo6nHdOYUrOOYPr6iL0utDjZ6KK3E2K1bWv4Lck/edit#gid=20261115&range=A152:L152",
+    "source_row": 152,
+    "last_reviewed": "2026-12-19",
+    "coverage_kind": "Public research review"
+  },
+  {
+    "id": "N015",
+    "kind": "route",
+    "subject_id": "N015",
+    "title": "Manticore: insatiable hunger and composite Manti-core",
+    "proposal": "Manticore Bestiary lore describes insatiable hunger; the Manti-core tooltip describes cells from several creatures combined into one arrangement. Its drop and Manticore Claw recipe connect to Mythological Ritual materials (Ancient Claws and gold), as does R5's Griffin Feather. Nov 10 discussion already noted the hunger wording. T-01473 reports offering a Manticore glove in a mixed Arachne gear/pet setup; outcome unspecified.",
+    "support": "Hunger, a composite core, and a Mythological Ritual connection provide several specific parallels to R1, R5 and R6.",
+    "weakness": "No clue selects Manticore, identifies why its body must disappear, or requires a Manticore Claw. Ordinary acquisition is event-linked; market purchase would be costly.",
+    "test_coverage": "T-01473 (11 Oct): Manticore glove among offerings while wearing full Arachne gear and level 100 Tarantula pet. Outcome not specified. Nov 9 tooltip collection and Nov 10 hunger discussion are prior observations, not new experiments.",
+    "verify_next": "Seek a source-selected assembly or recorded exact Manti-core procedure and result. Do not buy or sacrifice expensive items for this weak connection.",
+    "route_ids": [
+      "R047",
+      "R048",
+      "R070"
+    ],
+    "status": "Watchlist",
+    "assessment": "Ordinary game lore verified; Hunt link low confidence and earlier glove experiment is not a standalone Manti-core test.",
+    "category": "Hunger / Mythological Ritual",
+    "background_urls": [
+      "https://wiki.hypixel.net/Manticore",
+      "https://hypixelskyblock.minecraft.wiki/w/Manticore",
+      "https://hypixelskyblock.minecraft.wiki/w/Manticore_Claw",
+      "https://discord.com/channels/996884296860172469/1557053759740448909/1569803031632150589"
+    ],
+    "source_url": "https://docs.google.com/spreadsheets/d/1vBImKo6nHdOYUrOOYPr6iL0utDjZ6KK3E2K1bWv4Lck/edit#gid=20261115&range=A153:L153",
+    "source_row": 153,
+    "last_reviewed": "2026-12-19",
+    "coverage_kind": "Public research review"
+  },
+  {
+    "id": "N016",
+    "kind": "route",
+    "subject_id": "N016",
+    "title": "Scorpius trial: Lake dialogue and missed hint",
+    "proposal": "Dec 1: Scorpius asks, 'You want to learn more about what remains? Does the lake not tell you enough?' He asks hunters to vote Innocent. On Dec 2 his lawyer explicitly promised help with the next Hunt step if Innocent won. The verdict was Guilty; the promised hint was not recovered. Dec 10 Q&A confirmed current solvability and Filmgoer referred back to the missed hint. The Lake question might point to existing information, but it might simply be a tease.",
+    "support": "The dialogue directly mentions the Lake and what remains, unlike earlier title-based theories. The later lawyer promise confirms a Hunt-related reason to vote Innocent.",
+    "weakness": "The question does not name a body, surviving set or assembly. Its wording may advertise an additional hint instead of encoding one.",
+    "test_coverage": "Dec 1: line received with Journal in Ender Chest; no-Hunt player reported no line after repeated clicks; another player reported it after starting. Poppy, Dark Auction and Sirius follow-up produced no reported result. Dec 8 Guilty verdict; Dec 10 Q&A says current Hunt solvable.",
+    "verify_next": "Record exact progression when the line was first obtained if existing footage permits. Do not call Journal possession a requirement or imply the Innocent hint was received.",
+    "route_ids": [
+      "R001",
+      "R010"
+    ],
+    "status": "Needs verification",
+    "assessment": "The trial is real Hunt context, not a solved step. No proof of a stage-specific trigger or a literal-light instruction.",
+    "category": "Scorpius trial",
+    "background_urls": [
+      "https://discord.com/channels/996884296860172469/1557053759740448909/1577101878955737089",
+      "https://hypixelskyblock.minecraft.wiki/w/The_Trial_of_Scorpius",
+      "https://discord.com/channels/996884296860172469/1560338241696301076/1580656741857759274",
+      "https://discord.com/channels/489529070913060867/1579507212001345556/1580647188164378848"
+    ],
+    "source_url": "https://docs.google.com/spreadsheets/d/1vBImKo6nHdOYUrOOYPr6iL0utDjZ6KK3E2K1bWv4Lck/edit#gid=20261115&range=A154:L154",
+    "source_row": 154,
+    "last_reviewed": "2026-12-19",
+    "coverage_kind": "Public research review"
+  },
+  {
+    "id": "N017",
+    "kind": "route",
+    "subject_id": "N017",
+    "title": "Pocket-sized Igloo: Littlefoot Fluff, True Ice and Packed Ice",
+    "proposal": "The Pocket-sized Igloo combines Littlefoot Fluff, True Ice and Enchanted Packed Ice. The last ingredient connects to R2. The fluff suggests a possible parallel with Griffin Feather lore.",
+    "support": "Actual recipe combines R2 material and drops linked to related creatures; R5 Feather lore explicitly mentions retained fluffiness.",
+    "weakness": "The recipe upgrades Baby Yeti. No clue selects this recipe over other uses of the same ice.",
+    "test_coverage": "Recipe comparison only. The shared ingredient gives no Hunt-specific instruction.",
+    "verify_next": "Park this route; only reopen if new evidence identifies a different exact requirement. No paid pet upgrade or repeated crafting.",
+    "route_ids": [
+      "R002",
+      "R046",
+      "R047"
+    ],
+    "status": "Parked",
+    "assessment": "A shared ingredient is a starting point for a theory. It does not identify a trigger.",
+    "category": "Retained properties / ice / creature family",
+    "background_urls": [
+      "https://hypixelskyblock.minecraft.wiki/w/Pocket-sized_Igloo",
+      "https://hypixelskyblock.minecraft.wiki/w/Littlefoot_Fluff",
+      "https://hypixelskyblock.minecraft.wiki/w/Yeti",
+      "https://hypixelskyblock.minecraft.wiki/w/Baby_Yeti_Pet"
+    ],
+    "source_url": "https://docs.google.com/spreadsheets/d/1vBImKo6nHdOYUrOOYPr6iL0utDjZ6KK3E2K1bWv4Lck/edit#gid=20261115&range=A155:L155",
+    "source_row": 155,
+    "last_reviewed": "2026-12-19",
+    "coverage_kind": "Public research review"
+  },
+  {
+    "id": "N018",
+    "kind": "route",
+    "subject_id": "N018",
+    "title": "Hallowed Skull assembly and Ragnarock's retained buff",
+    "proposal": "Ragnarock combines 20 Hallowed Skulls with a stick. Its temporary Strength bonus gives an example of an effect that can continue after switching held items.",
+    "support": "The tooltip gives an actual assembly instruction and the weapon has a persistent temporary ability after held-item switch.",
+    "weakness": "Switching weapons leaves the original weapon intact. R6 supplies no reason to choose these skulls.",
+    "test_coverage": "The duration of an ordinary buff cannot establish a Hunt condition.",
+    "verify_next": "Look for a Hunt clue that identifies the surviving ability or the weapon.",
+    "route_ids": [
+      "R094"
+    ],
+    "status": "Parked",
+    "assessment": "A real crafting recipe and ability are not proof of a hidden condition.",
+    "category": "Crafting / surviving effects",
+    "background_urls": [
+      "https://hypixelskyblock.minecraft.wiki/w/Hallowed_Skull",
+      "https://hypixelskyblock.minecraft.wiki/w/Ragnarock"
+    ],
+    "source_url": "https://docs.google.com/spreadsheets/d/1vBImKo6nHdOYUrOOYPr6iL0utDjZ6KK3E2K1bWv4Lck/edit#gid=20261115&range=A156:L156",
+    "source_row": 156,
+    "last_reviewed": "2026-12-19",
+    "coverage_kind": "Public research review"
+  },
+  {
+    "id": "N019",
+    "kind": "route",
+    "subject_id": "N019",
+    "title": "Crown of Avarice: hunger milestones",
+    "proposal": "The Crown consumes coins and has documented hunger messages: 100k HUNGRY, 1m STARVING, 10m FAMISHED, 100m RAVENOUS, 1b SATIATED. A Dec 1 screenshot captured the STARVING message. Its recipe includes Griffin Feathers. Compare with the Lake remaining ravenous after R1.",
+    "support": "A known item really expresses hunger in several stages and shares 'ravenous' with R1. Its recipe also uses Griffin Feathers.",
+    "weakness": "The Lake has not shown a corresponding counter or any documented hunger milestone after R1. Shared wording is insufficient.",
+    "test_coverage": "Dec 1 screenshot confirms ordinary Crown STARVING feedback. No new Hunt experiment or specific Crown offering established.",
+    "verify_next": "Use as a comparison when reviewing actual Lake messages. Do not infer the Crown's values or recipe apply to R6.",
+    "route_ids": [
+      "R001"
+    ],
+    "status": "Reference only",
+    "assessment": "Normal Crown mechanic is established. The comparison is speculative.",
+    "category": "Hunger / counters",
+    "background_urls": [
+      "https://hypixelskyblock.minecraft.wiki/w/Crown_of_Avarice",
+      "https://hypixelskyblock.minecraft.wiki/w/Dead_Man%27s_Hunt"
+    ],
+    "source_url": "https://docs.google.com/spreadsheets/d/1vBImKo6nHdOYUrOOYPr6iL0utDjZ6KK3E2K1bWv4Lck/edit#gid=20261115&range=A157:L157",
+    "source_row": 157,
+    "last_reviewed": "2026-12-19",
+    "coverage_kind": "Public research review"
+  },
+  {
+    "id": "N020",
+    "kind": "route",
+    "subject_id": "N020",
+    "title": "TimeDeo Chisel timestamp and the Excavator update",
+    "proposal": "Launch-day hunters reported seeing a Chisel in TimeDeo's Forge. The displayed completion time initially looked like April 1, two years after Hungry For More was renamed Dead Man's Chest. A browser timezone comparison changed April 1 03:20 Budapest to March 31 18:20 San Francisco. The March 31 update also changed Chisel/Scrap retention in the Excavator.",
+    "support": "Early Chisel observation was already discussed on launch day, and April 1 is the date of the 2024 perk rename in the Alpha notes.",
+    "weakness": "The same display changes to March 31 in another timezone. Actual completion semantics and developer intent remain unverified. A new Excavator feature was released March 31, 2026.",
+    "test_coverage": "Nov 29 screenshots: Budapest April 1 03:20, San Francisco March 31 18:20. VPN alone did not alter browser timezone. No in-game result or direct statement linking the Chisel to R6.",
+    "verify_next": "Do not use the anniversary as evidence unless an authenticated source gives its intended date and reason.",
+    "route_ids": [
+      "R020",
+      "R021",
+      "R103"
+    ],
+    "status": "Parked",
+    "assessment": "The timezone control weakens the date theory. No paid fossil experiment selected.",
+    "category": "Chronology / developer profile",
+    "background_urls": [
+      "https://hypixel.net/threads/hypixel-skyblock-0-24-3-abiphone-contact-bonanza-littlefoots-den-and-more.6080630/",
+      "https://hypixel.net/threads/march-27th-glacite-tunnels-alpha-testing-round-2.5627808/",
+      "https://www.youtube.com/watch?v=GGuZw5Pu4cw&t=469s"
+    ],
+    "source_url": "https://docs.google.com/spreadsheets/d/1vBImKo6nHdOYUrOOYPr6iL0utDjZ6KK3E2K1bWv4Lck/edit#gid=20261115&range=A158:L158",
+    "source_row": 158,
+    "last_reviewed": "2026-12-19",
+    "coverage_kind": "Public research review"
+  },
+  {
+    "id": "N021",
+    "kind": "route",
+    "subject_id": "N021",
+    "title": "Treasure Island: chest, map and a skeleton's direction",
+    "proposal": "The novel's Dead Man's Chest song is a possible naming parallel. Billy Bones dies; the chest contains an oilskin packet with a book and a separate treasure map. Later a skeleton's orientation confirms a bearing already written on the map. This illustrates two surviving sources of information being combined, not a direction decoded from bones alone.",
+    "support": "The book and map survive the person; the skeleton later corroborates the map's bearing. This is a more specific comparison than generic pirate imagery.",
+    "weakness": "No demonstrated influence on the Hunt. The HOTM perk name itself has no published explanation.",
+    "test_coverage": "Prior compass, Journal, corpse and fossil routes already cover related themes. No Treasure Island-specific R6 action follows from the novel.",
+    "verify_next": "Reopen if an in-game clue supplies two actual traces or a fixed bearing. Do not invent directions from corpse poses.",
+    "route_ids": [
+      "R001",
+      "R020",
+      "R021"
+    ],
+    "status": "Watchlist",
+    "assessment": "Literary comparison only. The original book does not establish a SkyBlock solution.",
+    "category": "Literature / directions",
+    "background_urls": [
+      "https://www.gutenberg.org/files/120/120-h/120-h.htm",
+      "https://hypixel.net/threads/march-27th-glacite-tunnels-alpha-testing-round-2.5627808/"
+    ],
+    "source_url": "https://docs.google.com/spreadsheets/d/1vBImKo6nHdOYUrOOYPr6iL0utDjZ6KK3E2K1bWv4Lck/edit#gid=20261115&range=A159:L159",
+    "source_row": 159,
+    "last_reviewed": "2026-12-19",
+    "coverage_kind": "Public research review"
+  },
+  {
+    "id": "I034",
+    "kind": "interpretation",
+    "subject_id": "R6I034",
+    "title": "Shed light on what remains",
+    "proposal": "The light language in the trial and Q&A may mean giving information, rather than actual block light. Alternatively R6 could have a measurable environmental condition. Keep these two readings separate.",
+    "support": "R6 says 'find out'; Scorpius asks whether the Lake tells enough; his lawyer promised to shed light on the next step. Filmgoer later reportedly said the GGL would shed more light on Divan's story. Crystal Armor theories predate the trial.",
+    "weakness": "Shed light is an ordinary idiom. The promised Innocent hint was not received. The future GGL expansion and its lore need not describe R6. No evidence picks literal light or proves Divan is the body.",
+    "test_coverage": "Nov 3 Crystal Armor and temporary-light proposals predate the Scorpius lawyer line. Amotorem tested reported light levels 0–5 with changing campfire/offerings. Dec 11 low-light trials reported. The actual change in server light at a fixed point and the Journal result were not isolated.",
+    "verify_next": "Check for a specific piece of Lake feedback or a repeatable, measurable light transition. Night Vision off alone is not a change to game light. Do not treat repeated wording as a decoded instruction.",
+    "route_ids": [
+      "N012",
+      "N016",
+      "R001",
+      "R012"
+    ],
+    "status": "Watchlist",
+    "assessment": "Interesting overlap, but the informational and literal readings have different evidence. Neither is confirmed.",
+    "category": "Light / knowledge",
+    "background_urls": [],
+    "source_url": "https://docs.google.com/spreadsheets/d/1vBImKo6nHdOYUrOOYPr6iL0utDjZ6KK3E2K1bWv4Lck/edit#gid=20261115&range=A160:L160",
+    "source_row": 160,
+    "last_reviewed": "2026-12-19",
+    "coverage_kind": "Public research review"
+  },
+  {
+    "id": "N022",
+    "kind": "route",
+    "subject_id": "N022",
+    "title": "The Lake as what remains of the Dead Man",
+    "proposal": "Could the Lake retain a trait or memory of the person who carried the Chestplate?",
+    "support": "R1 explicitly pairs a consumed possession with a continuing appetite. The earlier perk rename gives this reading a historical parallel.",
+    "weakness": "The Lake can accept offerings without having inherited a person’s hunger. Ownership, authorship and identity remain separate questions.",
+    "test_coverage": "On 25 October lduck reported disabling Dead Man’s Chest before looting. All four corpses remained lootable. The report gives no Journal outcome.",
+    "verify_next": "Look for a surviving mark that identifies a person and also selects an action a hunter can perform.",
+    "route_ids": [
+      "R011",
+      "R020",
+      "R019"
+    ],
+    "status": "Parked",
+    "assessment": "The perk test contradicts the proposed disappearance. The narrative still lacks an in-game action.",
+    "category": "Identity and Lake lore",
+    "background_urls": [
+      "https://hypixel.net/threads/march-27th-glacite-tunnels-alpha-testing-round-2.5627808/",
+      "https://hypixel.net/threads/hypixel-skyblock-patch-notes-0-20-the-glacite-tunnels.5636233/",
+      "https://hypixel.net/threads/skyblock-2024-recap.5813188/",
+      "https://hypixelskyblock.minecraft.wiki/w/Shattered_Locket",
+      "https://hypixelskyblock.minecraft.wiki/w/Pendant_of_Divan",
+      "https://hypixelskyblock.minecraft.wiki/w/Dead_Man%27s_Hunt",
+      "https://www.open.edu/openlearn/mod/oucontent/view.php?id=64724&section=3",
+      "https://www.thelatinlibrary.com/ovid/ovid.met8.shtml",
+      "https://hypixelskyblock.minecraft.wiki/w/Ikrus",
+      "https://discord.com/channels/996884296860172469/1557053759740448909/1557695883221409893",
+      "https://discord.com/channels/996884296860172469/1557053759740448909/1564012322257641645"
+    ],
+    "source_url": "https://docs.google.com/spreadsheets/d/1vBImKo6nHdOYUrOOYPr6iL0utDjZ6KK3E2K1bWv4Lck/edit#gid=1865734368&range=A131:I131",
+    "source_row": 131,
+    "last_reviewed": "2026-12-19",
+    "coverage_kind": "Editorial review from the linked public summary"
+  },
+  {
+    "id": "I035",
+    "kind": "interpretation",
+    "subject_id": "R6I035",
+    "title": "The Lake is, contains or remembers what remains of the Dead Man",
+    "proposal": "A body can be gone before the first riddle. Someone’s belongings, words or habits could still identify them.",
+    "support": "Backpack loot gives us a carrier. The hidden Journal gives us instructions. We have no author signature.",
+    "weakness": "The Lake can accept offerings without having inherited a person’s hunger. Ownership, authorship and identity remain separate questions.",
+    "test_coverage": "On 25 October lduck reported disabling Dead Man’s Chest before looting. All four corpses remained lootable. The report gives no Journal outcome.",
+    "verify_next": "Look for a surviving mark that identifies a person and also selects an action a hunter can perform.",
+    "route_ids": [
+      "R011",
+      "R020",
+      "R019"
+    ],
+    "status": "Parked",
+    "assessment": "The perk test contradicts the proposed disappearance. The narrative still lacks an in-game action.",
+    "category": "Identity and Lake lore",
+    "background_urls": [],
+    "source_url": "https://docs.google.com/spreadsheets/d/1vBImKo6nHdOYUrOOYPr6iL0utDjZ6KK3E2K1bWv4Lck/edit#gid=20261113&range=A36:K36",
+    "source_row": 36,
+    "last_reviewed": "2026-12-19",
+    "coverage_kind": "Editorial review from the linked public summary"
   }
 ]

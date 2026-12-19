@@ -41,15 +41,15 @@
   {
     "id": "P004",
     "title": "Burp versus page-turn audio",
-    "established": "An inherited recording comparison reports burp-like R1/R2 sounds and page-turn-like sounds later. Exact sound IDs and causes are not independently established here.",
+    "established": "The R1 burp-like sound peaks near the drop warning at 6.30 s. Consumption text follows around 6.80 s with a close match to the Drowned conversion sample at 6.83 s. The surfacing line follows at about 7.85 s and pickup near 12 s. R2 has both a burp-like sound and a page turn. R3–R5 each have one strong page-turn match.",
     "why": "Different feedback might separate stages or different kinds of successful interaction.",
-    "weakness": "Sound resemblance can be affected by other players, ordinary item use, client settings and overlapping audio.",
-    "strengthen": "First establish repeatable, stage-linked sound differences from original evidence with competing sound sources accounted for. An encoding claim then needs a source-supported mapping that predicts an R6 action.",
+    "weakness": "A second recording from the Jungle also matches the conversion family. A sample match cannot establish transformation, a speaker or a change in hunger.",
+    "strengthen": "Compare ordinary private-drop warnings under matching settings. The Hunt would also need to tell us how a particular sound selects an action.",
     "falsify": "Differences follow client settings or unrelated actions rather than Hunt progress; the proposed sound-to-instruction mapping fails.",
     "route_ids": [
       "R099"
     ],
-    "last_reviewed": "2026-11-18"
+    "last_reviewed": "2026-12-19"
   },
   {
     "id": "P005",
@@ -67,16 +67,16 @@
   {
     "id": "P006",
     "title": "R4 arrivals → R5 existing items",
-    "established": "R4 checks repeated arrivals. R5 accepts three Calling units already present when a Feather arrives; fresh Callings work.",
+    "established": "R3 asks where the thrower is when the item hits. R4 asks which qualifying arrivals happened recently. R5 asks what was already there before the triggering arrival. Lanturn reported an R5 clear across separate co-ops with Amotorem providing three Callings and Lanturn throwing the Feather. A separate R5 success included three Goblin Eggs.",
     "why": "R6 might use surviving information or a meaningful state rather than just a new item's identity.",
-    "weakness": "R5 also contains a new arrival, and R1 already contains disappearance. Arrival → presence → absence is not an established law.",
+    "weakness": "There is no general progression rule. R5 retains a final arrival and changes the role of the Callings.",
     "strengthen": "A source-selected body, survivor and assembly operation that predicts one detectable action. A successful controlled result or an explicit developer explanation would support the proposed continuation.",
     "falsify": "The theory requires the original R4 entities to survive into R5, or it adds timing/remnant conditions only after each failure.",
     "route_ids": [
       "R004",
       "R050"
     ],
-    "last_reviewed": "2026-11-18"
+    "last_reviewed": "2026-12-19"
   },
   {
     "id": "P007",
