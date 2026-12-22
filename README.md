@@ -2,6 +2,8 @@
 
 A community notebook for Hypixel SkyBlock's Dead Man's Hunt. The December 19 preview covers 126 routes, 35 readings, 161 detailed records and 21 selected procedure reports. Confirmed mechanics, player reports and speculation keep separate labels.
 
+**v0.8.1 — Hunt mechanics.** Open /start-here/ for the five stage guides, optional spoilers, practical checks and source links. The parking lot explains how to leave a useful record and includes a Discord template. Updated 22 December 2026.
+
 **v0.8.0 — What the Lake checks.** See /field-notes/ for seven community discoveries, the Journal diagram, 14 main theories and 34 research notes. Explore R6 compares physical, informational and mixed readings. Start Here includes the Journal evidence and word-edge check. About contains the release changelog.
 
 The archive follows the evidence behind discoveries. Keep personal trial checklists and pending experiments out of the public data and search index. Link to Tested Ideas for individual attempts. Where possible, cite the finding, its result and any later correction together. One clear reported in several messages still represents one observation.
