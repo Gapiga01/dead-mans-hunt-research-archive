@@ -88,7 +88,7 @@ test('search startup preserves early typing without erasing query-string searche
 });
 
 test('all 126 routes have a unique detailed entry with the same name; all 35 readings remain',()=>{
- assert.equal(db.config.version,'0.8.0');assert.equal(db.routes.length,126);assert.equal(db.breakdowns.length,161);assert.equal(db.interpretations.length,35);
+ assert.equal(db.config.version,'0.8.1');assert.equal(db.routes.length,126);assert.equal(db.breakdowns.length,161);assert.equal(db.interpretations.length,35);
  for(const r of db.routes){const matches=db.breakdowns.filter(b=>b.subject_id===r.id);assert.equal(matches.length,1,r.id);assert.equal(matches[0].title,r.title);}
  for(const i of db.interpretations)assert.equal(db.breakdowns.find(b=>b.subject_id===i.id).title,i.title);
  for(const id of ['N013','N014'])assert(db.theory_routes.some(j=>j.route_id===id&&j.theory_id==='T010'));
