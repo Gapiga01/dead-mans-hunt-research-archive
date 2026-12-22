@@ -79,3 +79,108 @@ ul.recognition-links { list-style: none; padding: 0; }
 .riddle-comparison table { min-width: 540px; font-size: .875rem; }
 .riddle-comparison td, .riddle-comparison th { padding: 8px 10px; }
 .riddle-comparison th { font-size: .8125rem; }
+
+/* Hunt mechanics */
+.lake-guide{max-width:980px}
+.lake-guide .guide-head{position:relative;background:var(--panel);border:1px solid var(--line);padding:24px 30% 24px 26px;isolation:isolate}
+.guide-head h1{font-size:clamp(30px,4vw,46px);margin:7px 0 12px;line-height:1.04}
+.guide-head p:last-of-type{margin:0;max-width:58ch;color:#c7d7da;line-height:1.5}
+.lake-scene{position:absolute;width:27%;bottom:16%;right:2%;z-index:-1}
+.guide-bar,.guide-compare>summary{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.guide-bar{margin:24px 0 12px}
+.guide-bar h2{font-size:18px;margin:0}
+.guide-toggle{border:1px solid #536e64;background:none;color:var(--accent);font-size:13px;font-weight:600;min-height:40px;padding:7px 13px;border-radius:4px}
+.guide-toggle:hover{background:#243a35}
+.lake-guide .riddle-step{margin:0 0 9px;border-radius:5px;scroll-margin-top:16px}
+.lake-guide .riddle-step>summary{padding:14px 18px;gap:18px}
+.lake-guide .riddle-step>summary:hover,.lake-guide .riddle-step[open]>summary{background:#20343c}
+.lake-guide .step-number{color:var(--ice);background:#162328;border-color:#41616c;min-width:43px;text-align:center;padding:11px 6px;font-weight:700}
+.lake-guide .riddle-step[open] .step-number{background:var(--accent);color:var(--ink);border-color:var(--accent)}
+.lake-guide .riddle-step[open]{border-color:#65836b}
+.lake-guide .riddle-step>summary small{font-size:13px;line-height:1.3;margin-top:3px}
+.guide-body{padding:18px 24px 6px}
+.stage-clue{color:#c6d7dc;font-size:16px;font-style:italic;line-height:1.5;margin:0 0 16px;padding:0 0 0 14px;border-left:2px solid #537885;max-width:74ch}
+.stage-action{background:#1b322e;border-left:3px solid var(--accent);padding:13px 18px}
+.stage-action h3{margin:0 0 4px;color:var(--accent);font-size:13px;text-transform:uppercase;letter-spacing:1px}
+.stage-action p{margin:0;line-height:1.5;max-width:77ch;font-weight:600}
+.drop-sequence{margin-top:10px;font-size:13px;display:flex;align-items:center;gap:14px;color:#c8dfd3}
+.drop-sequence strong{font:700 14px monospace;white-space:nowrap;color:var(--accent);background:#10241f;padding:4px 8px}
+.stage-facts{margin:10px 0}
+.stage-facts>div{display:grid;grid-template-columns:90px 1fr;gap:12px;padding:10px 0}
+.stage-facts>div+div{border-top:1px solid #2a3a43}
+.stage-facts dt{color:var(--ice);font-weight:bold;font-size:13px;padding-top:2px}
+.stage-facts dd{margin:0;max-width:76ch;font-size:14px;line-height:1.5}
+.stage-links{display:flex;flex-wrap:wrap;gap:6px 19px;font-size:14px;margin:12px 0 16px}
+.guide-more{border-top:1px solid var(--line)}
+.guide-more>summary,.guide-compare>summary{cursor:pointer;color:var(--ice);font-weight:600;font-size:14px;padding:12px 0}
+.guide-more .note-body{padding:0 0 14px;max-width:76ch}
+.guide-foot{margin:18px 0 24px;font-size:14px;color:#b9cbcf;max-width:84ch}
+.guide-foot strong{color:var(--accent)}
+.guide-compare{border-block:1px solid var(--line);margin:20px 0}
+.guide-compare>summary{justify-content:flex-start;list-style:none;padding:15px 3px}
+.guide-compare>summary::before{content:'+';color:var(--accent)}
+.guide-compare[open]>summary::before{content:'−'}
+.guide-compare>summary span{font-size:12px;font-weight:400;color:var(--muted);margin-left:auto}
+@media(max-width:620px){
+ .lake-guide .guide-head{padding:18px}
+ .lake-scene{width:24%;top:12px;right:9px}
+ .guide-head .eyebrow{max-width:75%;font-size:10px}
+ .guide-head h1{font-size:26px;margin:12px 0}
+ .guide-head p:last-of-type{font-size:14px}
+ .guide-bar{margin-top:16px}.guide-bar h2{font-size:16px}
+ .guide-toggle{font-size:12px;padding:6px 9px}
+ .lake-guide .riddle-step>summary{padding:12px;gap:11px}
+ .lake-guide .step-number{min-width:36px;padding:9px 5px}
+ .lake-guide .guide-caption{line-height:1.3}
+ .guide-body{padding:14px 12px 4px}
+ .stage-action{padding:12px}.stage-action p,.stage-clue{font-size:14px}
+ .stage-facts>div{grid-template-columns:1fr;gap:2px}
+ .guide-compare>summary{gap:6px;font-size:13px}.guide-compare>summary span{font-size:11px}
+}
+@media(max-width:380px){.lake-scene{display:none}.guide-head .eyebrow{max-width:none}}
+.park-guide{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,6fr);margin:22px 0 30px;border:1px solid #40565b;border-radius:12px;overflow:hidden;background:var(--panel);isolation:isolate}
+.park-guide>div{padding:clamp(18px,2.4vw,32px);min-width:0}
+.park-how{background:linear-gradient(135deg,#20363c,#142229);border-right:1px solid #40565b}
+.park-guide .eyebrow,.park-caption{font-size:12px;font-weight:700;letter-spacing:.11em;text-transform:uppercase;color:var(--ice);margin:0 0 14px}
+.park-guide h2,.park-guide h3{margin:0;line-height:1.16;letter-spacing:-.025em;text-wrap:balance}
+.park-guide h2{font-size:clamp(26px,2.4vw,34px)}
+.park-guide h3{font-size:23px}
+.park-how>p:not(.eyebrow){margin-top:14px;color:#d0dddf;font-size:16px;line-height:1.55}
+.park-caption,.park-references{display:flex;align-items:center;justify-content:space-between;gap:8px 18px;flex-wrap:wrap}
+.park-caption .badge{letter-spacing:normal;text-transform:none}
+.park-case dl{font-size:15px;line-height:1.48;margin:16px 0}
+.park-case dt{color:var(--accent);font-weight:bold;margin:12px 0 2px}
+.park-case dd{margin:0;color:#e0e9eb}
+.park-references{border-top:1px solid var(--line);padding-top:14px;font-size:14px;justify-content:flex-start;font-weight:600}
+.park-template{border-top:1px solid #40565b;padding-top:14px;margin-top:22px}
+.park-template summary{cursor:pointer;color:var(--accent);font-weight:700}
+.park-template pre{background:#101b21;border-radius:6px;padding:12px;user-select:all;white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.65;font-size:13px}
+.park-template [hidden]{display:none}
+#copy-status{font-size:13px;display:block;color:var(--ice);margin-top:5px}
+@media(max-width:850px){.park-guide{grid-template-columns:minmax(0,1fr)}.park-how{border-right:none;border-bottom:1px solid #40565b}}
+/* Keep the primary paths visible. The research index opens in place. */
+.sidebar{overflow-y:auto}
+.sidebar .primary-nav{margin-top:30px}
+.sidebar .primary-nav a,.sidebar .secondary-nav nav a{font-size:14px;min-height:40px;line-height:1.35;align-items:center}
+.sidebar .sidebar-search{display:flex;align-items:center;gap:10px;font-size:14px;padding:9px 12px;border-radius:6px;margin:20px 0 0}
+.sidebar .sidebar-search:hover,.sidebar .sidebar-search.active{background:#1e333b}
+.sidebar .secondary-nav{margin:12px 0 0;padding:0;border:0}
+.sidebar .secondary-nav summary{font-size:14px;padding:9px 12px;color:var(--ice)}
+.sidebar .secondary-nav[open] summary{color:var(--accent)}
+.sidebar .secondary-nav nav{margin:0 0 8px;padding:0 0 0 10px;border-left:1px solid var(--line)}
+.sidebar .secondary-nav nav a{font-size:13px;min-height:34px}
+.lake-guide .stage-tip{margin:12px 0 16px;max-width:76ch;color:#c6d6dd;font-size:14px;line-height:1.55}
+.lake-guide .stage-action{border-radius:0 6px 6px 0}
+@media(max-width:720px){
+ .sidebar{overflow:visible;display:grid;grid-template-columns:1fr auto auto;gap:9px 6px;align-items:center;padding:14px 16px}
+ .sidebar .brand{grid-column:1;grid-row:1;font-size:11px;gap:7px;letter-spacing:.5px}
+ .sidebar .primary-nav{grid-row:2;grid-column:1/-1;margin:0}
+ .sidebar .primary-nav a{min-height:34px;font-size:13px;padding:8px 10px}
+ .sidebar .sidebar-search,.sidebar .secondary-nav{margin:0;font-size:12px;min-width:0}
+ .sidebar .sidebar-search{grid-row:1;grid-column:2;padding:8px 5px;gap:5px}
+ .sidebar .secondary-nav{grid-row:1;grid-column:3}
+ .sidebar .secondary-nav summary{font-size:12px;padding:8px 4px}
+ .sidebar .secondary-nav nav{border:1px solid #40565b;background:#16272e;border-radius:8px;max-height:70vh;overflow-y:auto;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px;padding:10px}
+ .sidebar .secondary-nav nav a{white-space:normal;display:flex;min-height:40px}
+}
+@media(max-width:390px){.sidebar .brand-mark,.sidebar .sidebar-search svg{display:none}.sidebar .primary-nav a{font-size:12px}}

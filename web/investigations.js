@@ -15,7 +15,7 @@ export function currentInvestigations(db){
   <div class="log-section-heading"><h2 id="current-heading">Current research focus</h2><a href="${routeUrl('investigations')}">Investigation Log</a></div>
   <article class="current-investigation">
    <h3><a href="${routeUrl('field')}#controls">Which conditions can we combine?</a></h3>
-   <p>Compare position, timing and prior presence at the instant of an offering. A helper can supply R5’s setup. R4 still has an unresolved interference report.</p>
+   <p>Compare position, timing and prior presence at the instant of an offering. A helper can supply R5’s setup. Jewels before R4 worked. An unrelated drop between calls remains an open question.</p>
    <ul class="recognition-links">
     ${questions.map((q, index) => `<li><a href="${routeUrl('questions')}#${h(q.id)}">${h(['Condition transfer', 'Extra items', 'Journal feedback'][index] || q.title)}</a></li>`).join('')}
    </ul>

@@ -62,17 +62,17 @@ export function wordEdgeRows(db) {
 
 export function riddleComparison(db) {
   const conditions = [
-    ['Offer the Chestplate', 'Great Glacite Lake.', 'The eleven word initials spell THROWINLAKE.'],
-    ['Offer Enchanted Packed Ice', 'Exact center of the lake.', '“Heart” points to the center. The full route to the item choice is incompletely documented.'],
+    ['Offer the Chestplate', 'Great Glacite Lake. Collect the book to read it.', 'The eleven word initials spell THROWINLAKE.'],
+    ['Offer Enchanted Packed Ice', 'Exact center of the lake. R2 worked before pickup on Alpha.', '“Heart” points to the center. “Pressed” suggested packing ice.'],
     ['Offer a Feather Talisman', 'Be 50+ blocks away when it hits the water.', '“From afar” suggests distance. The solved Journal supplies the threshold.'],
     ['Drop Arachne’s Calling', 'Three separate drops within ten seconds.', '“Call” suggests the item and a third try. The solved Journal supplies the time limit.'],
-    ['Offer a Griffin Feather', 'Three Calling units already in the lake. A fresh stack of three worked.', 'The clue points back to earlier offerings. Jonas explained his Feather choice after success. The intended cue remains unclear.']
+    ['Offer a Griffin Feather', 'Three Calling units already in the lake. Drop just one Feather to avoid losing spares.', 'The clue points back to earlier offerings. Jonas explained his Feather choice after success. The intended cue remains unclear.']
   ];
   const rows = db.riddles.map((r,index) => {
     const [action, condition, recognition] = conditions[index];
     return `<tr><th scope="row"><a href="#${h(r.id)}">${h(r.id)}</a></th><td>${h(action)}</td><td>${h(condition)}</td><td>${h(recognition)}</td></tr>`;
   });
-  return `<section class="riddle-comparison" id="riddle-comparison">
+  return `<section class="riddle-comparison">
     <h2>R1–R6 at a glance</h2>
     <div class="table-wrap" role="region" aria-label="Riddle comparison" tabindex="0">
       <table aria-label="Known riddle actions and discovery clues">
@@ -91,11 +91,14 @@ export function journalEvidence(db) {
       <summary>See the recording evidence and its limits</summary>
       <div class="recognition-body">
         <h3>Before and after the R1 clear</h3>
-        <p>In the sampled original clip, the Chestplate at 6.00 s has no singled-out red initials. A separate object appears over the lake at 8–16 s and the later interface identifies the Journal. The solved R1 tooltip at 20.00 s highlights the acrostic in red. At 22.00 s the unsolved R2 tooltip shows gray italic text, a lime icon and a red unknown solution field.</p>
+        <p>In the earlier recording, the Chestplate at 6.00 s has no singled-out red initials. A separate object appears over the lake at 8–16 s and the later interface identifies the Journal. The solved R1 tooltip at 20.00 s highlights the acrostic in red. At 22.00 s the unsolved R2 tooltip shows gray italic text, a lime icon and a red unknown solution field.</p>
         <p>The clip appears to show “killing owning owns” where the reference reads “kills.” The client also shows unusual textures. Use the guide and known lore transcription for the extraction. The reason for the recording discrepancy remains unknown.</p>
+        <p>In the later Alpha run the update came while the Journal was floating. On first inspection, R2 was already solved and R3 was open. The next update came with the book in the Personal Vault. ${link('field','Compare first pickups',null,'journal')}</p>
         <h3>From R4 arrivals to R5 presence</h3>
+        <p>In the earlier Alpha R4 clip, four spare Callings became six after pickup. Two survived, even though they looked like a single stack. Ordinary stacking can explain the appearance. Those drops were recovered before the separate R5 clip.</p>
+        <p>In a later ${link('field','Alpha carryover report',null,'carryover')}, Gapiga threw 2 + 1 + 1 on R4. Three Callings remained untouched for R5. The Griffin Feather then triggered the clear.</p>
         <p>R4 counts three Calling arrivals within ten seconds. R5 requires three Calling units already in the lake when the Griffin Feather arrives. Fresh Callings work in the recorded Alpha procedure. Each solved field has its own conditions, including R2’s location and R3’s distance at arrival.</p>
-        <p>In the Alpha R5 clip, neither drop is visible in the filmed pool by about 3.10 s. The earlier clip review found no replacement in view through about 5.15 s. The completed R5 tooltip is readable at 5.90 s. The view lacks a full pickup or inventory check, and the short Main clip also lacks a complete inventory check. No extra reward is established.</p>
+        <p>In the earlier Alpha R5 clip, neither drop is visible in the filmed pool by about 3.10 s. The earlier clip review found no replacement in view through about 5.15 s. The completed R5 tooltip is readable at 5.90 s. The view lacks a full pickup or inventory check, and the short Main clip also lacks a complete inventory check. No extra reward is established.</p>
         <h3>Guide wording and discovery history</h3>
         <p>The early forum guide uses “what” where the R3 tooltip transcription uses “which.” Its R2 punctuation also differs. Choose the exact text source before testing a rule. AR-03 preserves Jonas / JustCody’s explanation involving past offerings, feathers and item initials. That explanation followed the successful attempt.</p>
         <p class="recognition-links">${source(db, 'S052', 'Open Journal GUI evidence in Sheets')} ${source(db, 'S053', 'Open Active Research in Sheets')} ${source(db, 'S004', 'Early forum guide')}</p>
@@ -151,7 +154,7 @@ export function openLinkedEvidence() {
     }
     return;
   }
-  if (!['recognition-branches', 'journal-recordings', 'word-edge-check', 'R1', 'R2', 'R3', 'R4', 'R5'].includes(id)) return;
+  if (!['riddle-comparison', 'recognition-branches', 'journal-recordings', 'word-edge-check', 'R1', 'R2', 'R3', 'R4', 'R5'].includes(id)) return;
   const details = document.getElementById(id);
   if (details?.tagName === 'DETAILS') {
     details.open = true;

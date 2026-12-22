@@ -10,9 +10,30 @@ import {bindInvestigations} from './investigations.js';
 const rootUrl=new URL('./',import.meta.url);setBasePath(rootUrl.pathname);
 const main=document.querySelector('main');let db;
 document.querySelector('.skip').addEventListener('click',event=>{event.preventDefault();main.focus();main.scrollIntoView();});
+const more=document.querySelector('.secondary-nav');
+document.addEventListener('keydown',event=>{
+ if(event.key==='Escape'&&more?.open){
+  more.open=false;
+  more.querySelector('summary').focus();
+ }
+});
+document.addEventListener('click',event=>{
+ if(more?.open&&!more.contains(event.target)&&matchMedia('(max-width:720px)').matches)more.open=false;
+});
 const cardFor=t=>renderCard(db,t);
 function refreshDirectory(f,parking){const filters={...f,...(parking?{status:f.status||'Parked'}:{})};const rows=db.theories.filter(t=>matchesTheory(t,filters,db));const parkedMatches=parking&&filters.status==='Parked'?db.breakdowns.filter(b=>b.status==='Parked'&&JSON.stringify(b).toLowerCase().includes(String(f.q||'').toLowerCase())).length:0;document.querySelector('#result-count').textContent=`${rows.length} of ${parking?db.theories.filter(t=>t.status===filters.status).length:db.theories.length} developed investigations`;document.querySelector('#theory-results').innerHTML=rows.length?rewriteLinks(rows.map(t=>cardFor(t)).join('')):parkedMatches?'<p class="source-note">No developed investigation matches these filters. Matching parked research records are listed below.</p>':noSearchResults({filtered:Boolean(f.category||f.status||f.scope||f.reason)});document.querySelector('#announcement').textContent=`${rows.length} developed investigations${parking?`, ${parkedMatches} parked records`:''} shown`;if(parking)document.getElementById('parked-records').innerHTML=parkedRecords(db,filters);}
 function bind(path,f){
+ const copy=document.getElementById('copy-park');
+ if(copy&&navigator.clipboard?.writeText){
+  copy.hidden=false;
+  copy.addEventListener('click',async()=>{
+   const status=document.getElementById('copy-status');
+   try{
+    await navigator.clipboard.writeText(document.getElementById('park-text').textContent);
+    status.textContent='Template copied';
+   }catch{status.textContent='Select the text above to copy it manually.';}
+  });
+ }
  document.querySelectorAll('[data-scroll]').forEach(b=>b.addEventListener('click',()=>document.getElementById(b.dataset.scroll)?.scrollIntoView({behavior:'smooth'})));
  const search=document.querySelector('#universal-search');if(search){let signature;const update=()=>{const state=Object.fromEntries(new FormData(search));const params=new URLSearchParams(Object.entries(state).filter(([,v])=>v));if(signature===params.toString())return;signature=params.toString();history.replaceState(null,'',routeUrl('search',null,state));document.querySelector('#universal-results').innerHTML=searchResults(db.search_index,state);document.querySelector('#announcement').textContent=document.querySelector('#search-count').textContent;};search.addEventListener('submit',e=>{e.preventDefault();update();});search.addEventListener('input',update);search.addEventListener('change',update);}
  const ff=document.querySelector('#filters');if(ff){ff.addEventListener('submit',e=>e.preventDefault());let filterSignature;const update=()=>{const state=Object.fromEntries(new FormData(ff));if(path==='parking')state.status=f.status||'Parked';const p=new URLSearchParams(Object.entries(state).filter(([,v])=>v));if(filterSignature===p.toString())return;filterSignature=p.toString();history.replaceState(null,'',routeUrl(path,null,Object.fromEntries(p)));refreshDirectory(state,path==='parking');};ff.addEventListener('input',update);ff.addEventListener('change',update);document.querySelector('#clear-filters').addEventListener('click',()=>{location.assign(routeUrl(path,null,path==='parking'?{status:f.status||'Parked'}:{}));});refreshDirectory(f,path==='parking');}
@@ -26,6 +47,19 @@ function render(){
  // input is never detached underneath someone who has already started typing.
  if(path==='search'&&document.querySelector('#universal-search')){const form=document.querySelector('#universal-search');form.elements.q.value=f.q||'';form.elements.type.value=f.type||'';document.querySelector('#universal-results').innerHTML=searchResults(db.search_index,f);}else main.innerHTML=rewriteLinks(fillReadingViews(renderPage(db,path,f,id),db,path,f));
  const logical=path==='interpretation'?'interpretations':path==='theory'?'theories':path==='experiment'?'tests':path;document.querySelectorAll('[data-nav]').forEach(a=>{const active=[logical,primarySection(path)].includes(a.dataset.nav);a.classList.toggle('active',active);if(active)a.setAttribute('aria-current',a.dataset.nav===logical?'page':'location');else a.removeAttribute('aria-current');});
+ if(path==='guide'){
+  const toggle=main.querySelector('.guide-toggle');
+  const steps=[...main.querySelectorAll('.riddle-step')];
+  const sync=()=>{toggle.textContent=steps.every(step=>step.open)?'Collapse all':'Show all solutions';};
+  toggle.hidden=false;
+  for(const step of steps)step.addEventListener('toggle',sync);
+  toggle.addEventListener('click',()=>{
+   const open=!steps.every(step=>step.open);
+   for(const step of steps)step.open=open;
+   sync();
+  });
+  sync();
+ }
  bind(path,f);bindReadingViews(db,path,f);bindInvestigations(db,path);openLinkedPattern();openLinkedEvidence();
 }
 function legacy(){if(location.hash.startsWith('#/')){location.replace(hashUrl(location.hash));return true;}return false;}
