@@ -758,5 +758,75 @@
     "limitation": "Context for S061 and S078. All three messages describe one observation.",
     "kind": "Player report",
     "visibility": "public"
+  },
+  {
+    "id": "S084",
+    "title": "Glacite Jewels across all five stages",
+    "author": "Amotorem",
+    "date": "2026-12-19",
+    "url": "https://discord.com/channels/996884296860172469/1560338241696301076/1583941632368312381",
+    "limitation": "The report gives the throw order. It does not time every water contact or show that the Jewels remained throughout.",
+    "kind": "Player report",
+    "visibility": "public"
+  },
+  {
+    "id": "S085",
+    "title": "R5 · one clear with a helper and three Goblin Eggs",
+    "author": "Lanturn",
+    "date": "2026-12-17",
+    "url": "https://discord.com/channels/996884296860172469/1557053759740448909/1583127158941810820",
+    "limitation": "The helper and the Eggs were part of the same clear. This does not test Callings supplied by two different players.",
+    "kind": "Player report",
+    "visibility": "public"
+  },
+  {
+    "id": "S086",
+    "title": "R3 · accessory comparison with extra Fragments",
+    "author": "Amotorem",
+    "date": "2026-12-17",
+    "url": "https://discord.com/channels/996884296860172469/1557053759740448909/1582925530225704991",
+    "limitation": "The Talisman worked and the Artifact failed. The exact distance on each attempt was not measured here.",
+    "kind": "Player report",
+    "visibility": "public"
+  },
+  {
+    "id": "S087",
+    "title": "R5 · four Feathers after four or three Callings",
+    "author": "Hector",
+    "date": "2026-12-20",
+    "url": "https://discord.com/channels/996884296860172469/1557053759740448909/1584342499726463018",
+    "limitation": "One paired trial with Scino. Four Feathers were thrown together in each attempt.",
+    "kind": "Player report",
+    "visibility": "public"
+  },
+  {
+    "id": "S088",
+    "title": "R5 · reset between the two attempts",
+    "author": "Scino and Hector",
+    "date": "2026-12-21",
+    "url": "https://discord.com/channels/996884296860172469/1557053759740448909/1584345841282580493",
+    "limitation": "Follow-up to the comparison in S087. The earlier Feathers were picked up before the second attempt.",
+    "kind": "Player report",
+    "visibility": "public"
+  },
+  {
+    "id": "S089",
+    "title": "R5 · order of the successful throw",
+    "author": "Scino and Hector",
+    "date": "2026-12-21",
+    "url": "https://discord.com/channels/996884296860172469/1557053759740448909/1584345943464087573",
+    "limitation": "Follow-up to S087. The Feather stack followed the three Callings.",
+    "kind": "Player report",
+    "visibility": "public"
+  },
+  {
+    "id": "S090",
+    "title": "Alpha · Journal pickup, Vault storage and untouched Callings from R4 to R5",
+    "author": "Gapiga",
+    "date": "2026-12-22",
+    "url": "https://discord.com/channels/996884296860172469/1557053759740448909/1584714183855968330",
+    "limitation": "One Alpha run. The public post describes the results. Timing and menu details come from the archive’s review of the recordings, which are not hosted here.",
+    "kind": "Player report",
+    "visibility": "public"
   }
 ]

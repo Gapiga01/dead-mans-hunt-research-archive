@@ -41,7 +41,7 @@
   {
     "id": "P004",
     "title": "Burp versus page-turn audio",
-    "established": "The R1 burp-like sound peaks near the drop warning at 6.30 s. Consumption text follows around 6.80 s with a close match to the Drowned conversion sample at 6.83 s. The surfacing line follows at about 7.85 s and pickup near 12 s. R2 has both a burp-like sound and a page turn. R3–R5 each have one strong page-turn match.",
+    "established": "The R1 burp-like sound peaks near the drop warning at 6.30 s. Consumption text follows around 6.80 s with a close match to the Drowned conversion sample at 6.83 s. The surfacing line follows at about 7.85 s and pickup near 12 s. R2 has both a burp-like sound and a page turn. R3–R5 each have one strong page-turn match. The later Alpha comparison found different page-turn samples at R3, R4 and R5. The R5 crackle matched a firework. A later tone coincided with a Cold warning. That run had no usable R2 audio.",
     "why": "Different feedback might separate stages or different kinds of successful interaction.",
     "weakness": "A second recording from the Jungle also matches the conversion family. A sample match cannot establish transformation, a speaker or a change in hunger.",
     "strengthen": "Compare ordinary private-drop warnings under matching settings. The Hunt would also need to tell us how a particular sound selects an action.",
@@ -49,7 +49,7 @@
     "route_ids": [
       "R099"
     ],
-    "last_reviewed": "2026-12-19"
+    "last_reviewed": "2026-12-22"
   },
   {
     "id": "P005",
@@ -67,16 +67,16 @@
   {
     "id": "P006",
     "title": "R4 arrivals → R5 existing items",
-    "established": "R3 asks where the thrower is when the item hits. R4 asks which qualifying arrivals happened recently. R5 asks what was already there before the triggering arrival. Lanturn reported an R5 clear across separate co-ops with Amotorem providing three Callings and Lanturn throwing the Feather. A separate R5 success included three Goblin Eggs.",
+    "established": "R4 accepted 2 + 1 + 1 as three throws. On Alpha, the three units left by those throws counted for R5 without pickup. A fresh stack also works. A helper can supply the setup.",
     "why": "R6 might use surviving information or a meaningful state rather than just a new item's identity.",
     "weakness": "There is no general progression rule. R5 retains a final arrival and changes the role of the Callings.",
     "strengthen": "A source-selected body, survivor and assembly operation that predicts one detectable action. A successful controlled result or an explicit developer explanation would support the proposed continuation.",
-    "falsify": "The theory requires the original R4 entities to survive into R5, or it adds timing/remnant conditions only after each failure.",
+    "falsify": "Fresh Callings already rule out a requirement to preserve the original R4 drops. No R6 removal condition follows from this comparison alone.",
     "route_ids": [
       "R004",
       "R050"
     ],
-    "last_reviewed": "2026-12-19"
+    "last_reviewed": "2026-12-22"
   },
   {
     "id": "P007",

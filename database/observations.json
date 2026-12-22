@@ -192,7 +192,7 @@
       "S036",
       "S038"
     ],
-    "text": "In the R5 Alpha clip, neither drop representation is visible in the filmed pool by 3.10 s. At 5.90 s the solved tooltip still records the Griffin Feather and three Callings already present.",
+    "text": "In the earlier R5 Alpha clip, neither drop representation is visible in the filmed pool by 3.10 s. At 5.90 s the solved tooltip still records the Griffin Feather and three Callings already present.",
     "limitation": "Sampled frames do not establish exact entity count, merge history, a pickup or a Main-server return. The clip has no complete inventory checkpoint."
   },
   {
@@ -203,31 +203,36 @@
     "source_ids": [
       "S083",
       "S061",
-      "S078"
+      "S078",
+      "S085"
     ]
   },
   {
     "id": "O021",
     "label": "Reported",
-    "text": "Amotorem reported R3 success with Feather Talisman and three extra Arachne Fragments. Feather Artifact failed in the reported comparison. R5 worked with three extra Goblin Eggs.",
+    "text": "Amotorem reported a Feather Talisman clear and a Feather Artifact miss with three extra Arachne Fragments on R3. On R5 the Goblin Eggs were in Lanturn’s cross-co-op clear.",
     "limitation": "These reports cover those extras. They do not establish that every unrelated drop is ignored.",
-    "source_ids": []
+    "source_ids": [
+      "S085",
+      "S086"
+    ]
   },
   {
     "id": "O022",
     "label": "Reported",
-    "text": "R4 failed in one trial with additional items. In a separate attempt Lanturn stayed passive as a helper threw all three Callings and did not advance.",
+    "text": "An R4 attempt with extra items failed. Amotorem later reported an R4 clear with 23 Glacite Jewels thrown first. Lanturn separately reported no progress when only a helper threw the Callings.",
     "limitation": "The two reports do not isolate what happened between throws. A failed 2+1 split and a secondhand claim of success also disagree. Neither identifies a universal R4 ownership rule.",
     "source_ids": [
       "S058",
-      "S079"
+      "S079",
+      "S084"
     ]
   },
   {
     "id": "O023",
     "label": "Observed",
-    "text": "One strong page-turn match in each successful clip from R2 through R5. The R1 recording has no comparable match.",
-    "limitation": "The same sound files serve multiple game events. The recordings do not identify an awake or hungry speaker.",
+    "text": "The original recordings have a clear page turn at R2 through R5. The later Alpha recordings corroborate R3 through R5. The later R2 recording was silent.",
+    "limitation": "The page samples vary across recordings. A firework crackle followed the later R5 update. The subsequent tone coincided with a Cold warning. None of these sounds establishes progression alone.",
     "source_ids": [
       "S074",
       "S076"
@@ -236,10 +241,11 @@
   {
     "id": "O024",
     "label": "Observed",
-    "text": "R2 was already readable on receipt. R3, R4 and R5 are the only slots that moved from locked to readable to solved between receipt and the first R6 screen.",
-    "limitation": "A linear quest book would naturally do this. The grouping alone predicts no submission.",
+    "text": "With early pickup, R3, R4 and R5 each appear locked, then readable, then solved. With pickup after R2, the first screen already shows R3 open. Only R4 and R5 can show that full sequence from then on.",
+    "limitation": "The set of visible changes depends on when the hunter first opens the book. The underlying progression can be the same.",
     "source_ids": [
-      "S074"
+      "S074",
+      "S090"
     ]
   },
   {
@@ -264,9 +270,31 @@
   {
     "id": "O027",
     "label": "Reported",
-    "text": "Jyn_C reported failure with four Callings and a Feather. Rubyrak reported two untouched R4 survivors plus one new Calling failed, followed by success with three fresh drops.",
-    "limitation": "Four named units and three named units plus unrelated extras test different questions. Neither account isolates the internal counting rule.",
+    "text": "Jyn_C reported a miss with four Callings. Hector and Scino followed four stacked Callings with four stacked Feathers and missed. After a reset, three Callings followed by four Feathers worked. All four Feathers were reportedly consumed.",
+    "limitation": "One paired test. The four Callings in the missed attempt were present when the Feather arrived. Compare this with the three left over from four on R4.",
     "source_ids": [
+      "S058",
+      "S087",
+      "S088",
+      "S089"
+    ]
+  },
+  {
+    "id": "O028",
+    "label": "Observed",
+    "text": "On Alpha, 2 + 1 + 1 Callings cleared R4. The last single vanished. With no pickup or new Calling, a Griffin Feather cleared R5 four seconds later. Both remaining groups and the Feather vanished. The Journal showed R6.",
+    "limitation": "The three units are inferred from the throws and the clear. Two visible groups do not give a unit count on their own. This is one run.",
+    "source_ids": [
+      "S090"
+    ]
+  },
+  {
+    "id": "O029",
+    "label": "Observed",
+    "text": "On Alpha, the R2 update came before the first pickup. The first inspection showed R2 solved and R3 open. The Journal was then placed in the Personal Vault before the R3 update.",
+    "limitation": "The book existed in both cases. This tests where it was, not whether R6 works without it.",
+    "source_ids": [
+      "S090",
       "S058"
     ]
   }

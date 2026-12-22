@@ -777,10 +777,10 @@
     "kind": "route",
     "subject_id": "R001",
     "title": "R1: Chestplate reveals the Journal",
-    "proposal": "The pickup line identifies the Journal as previously hidden inside the Chestplate. Surfacing and receipt are separate observations.",
+    "proposal": "An early pickup revealed R2. In a later Alpha run, the Ice worked while the book was floating. The hunter first opened the Journal with R2 solved and R3 readable.",
     "support": "R1 establishes an actual Hunt interaction in which an outer item disappears and a concealed item survives. This is directly relevant to interpreting 'body' and 'remains', unlike a loose item-name match.",
-    "weakness": "The exact point that unlocks R2 has not been isolated.",
-    "test_coverage": "The R1 sequence was recorded succeeding; later Chestplate/Journal offerings were reported without a new advancement. Those later offerings are narrower than any newly identified R6 container hypothesis.",
+    "weakness": "Pickup was unnecessary for R2 on Alpha. Whether R2 becomes available at consumption or surfacing is still unresolved.",
+    "test_coverage": "R2 advanced before first pickup on Alpha. Separate repeat Chestplate and Journal offerings have no documented R7 unlock.",
     "verify_next": "Identify a second explicitly concealed or composite object in current lore before suggesting a new offering; treat the earlier R1 demonstration as precedent rather than solution evidence.",
     "route_ids": [
       "R001",
@@ -792,11 +792,12 @@
     "category": "Confirmed Hunt mechanic / interpretation",
     "background_urls": [
       "https://hypixelskyblock.minecraft.wiki/w/Dead_Man%27s_Hunt",
-      "https://hypixel.net/threads/the-dead-mans-hunt.6160407/"
+      "https://hypixel.net/threads/the-dead-mans-hunt.6160407/",
+      "https://discord.com/channels/996884296860172469/1557053759740448909/1584714183855968330"
     ],
     "source_url": "https://docs.google.com/spreadsheets/d/1vBImKo6nHdOYUrOOYPr6iL0utDjZ6KK3E2K1bWv4Lck/edit#gid=20261115&range=A29:L29",
     "source_row": 29,
-    "last_reviewed": "2026-12-19",
+    "last_reviewed": "2026-12-22",
     "coverage_kind": "Historical testing summary",
     "previous_versions": [
       {
@@ -891,8 +892,8 @@
     "title": "R4 arrivals, R5 presence and proposed R6 absence",
     "proposal": "R3 asks where the thrower is when the item hits. R4 asks which qualifying arrivals happened recently. R5 asks what was already there before the triggering arrival.",
     "support": "R4 and R5 demonstrably check different aspects of offerings: repeated arrivals versus pre-existing units plus a later arrival.",
-    "weakness": "Lanturn reported an R5 clear across separate co-ops with Amotorem providing three Callings and Lanturn throwing the Feather. A separate R5 success included three Goblin Eggs. Four Callings reportedly failed. That comparison lacks a continuous four-versus-three recording. It is still possible that only the count of Callings matters. Extra Goblin Eggs are a separate variable.",
-    "test_coverage": "Lanturn reported an R5 clear across separate co-ops with Amotorem providing three Callings and Lanturn throwing the Feather. A separate R5 success included three Goblin Eggs.",
+    "weakness": "In one R5 clear across separate co-ops, Amotorem supplied three Callings and Lanturn supplied three Goblin Eggs and the Griffin Feather. Lanturn advanced. Hector and Scino reported a miss with four Callings and a clear with three after a reset. Both trials used a single stack of four Griffin Feathers. A fourth Calling changes the setup in a way that a spare Goblin Egg may not.",
+    "test_coverage": "Three throws of 2 + 1 + 1 cleared R4. Three units in two visible groups then counted for R5. Only a Griffin Feather was added. A fresh stack also worked.",
     "verify_next": "Require a selected remnant and assembly before extrapolating to absence. R5 also has an arrival, while R1 already has disappearance; this is not a proven three-stage law.",
     "route_ids": [
       "R001",
@@ -910,7 +911,7 @@
     ],
     "source_url": "https://docs.google.com/spreadsheets/d/1vBImKo6nHdOYUrOOYPr6iL0utDjZ6KK3E2K1bWv4Lck/edit#gid=20261115&range=A32:L32",
     "source_row": 32,
-    "last_reviewed": "2026-12-19",
+    "last_reviewed": "2026-12-22",
     "coverage_kind": "Historical testing summary"
   },
   {
@@ -1055,10 +1056,10 @@
     "kind": "route",
     "subject_id": "R010",
     "title": "Journal possession, replacement and unlocked progress",
-    "proposal": "JJSR reported the same solved entries on a replacement Journal with a different UUID. Jyn_C reported R3 updating with the book stored in the Bank Vault.",
-    "support": "R1 leaves an intact readable Journal; JJSR's November 13 second-copy report supports solved information surviving a change of item UUID.",
-    "weakness": "This firsthand report supports progression without carrying the original. It does not establish a general R6 rule.",
-    "test_coverage": "JJSR reported the same solved entries on a replacement Journal with a different UUID. Jyn_C reported R3 updating with the book stored in the Bank Vault.",
+    "proposal": "JJSR’s firsthand report describes a replacement Journal with a different UUID and the same solved entries. On Alpha, R2 advanced before the first pickup and R3 advanced with the Journal in the Personal Vault. Jyn_C also reported a Vault clear.",
+    "support": "The update came before the first pickup. First inspection showed R2 solved and R3 readable. The stored book also progressed at R3.",
+    "weakness": "This evidence does not establish a general R6 rule. The book still existed during both Alpha checks.",
+    "test_coverage": "Two Alpha checks cover the floating Journal and the stored Journal. Verification of the replacement copy’s different UUID remains separate.",
     "verify_next": "Check an existing paired-item/Journal-menu capture if one becomes available. Do not destroy the original or infer server architecture from the UUID report.",
     "route_ids": [
       "R001",
@@ -1066,15 +1067,16 @@
       "R009",
       "R104"
     ],
-    "status": "Needs verification",
-    "assessment": "I give the second-copy observation more weight than the older no-outcome purchase report; I still have no selected R6 assembly action.",
+    "status": "Reference only",
+    "assessment": "Reading a replacement, leaving a book floating and storing it in the Vault answer three separate questions.",
     "category": "Hunt sequence",
     "background_urls": [
-      "https://discord.com/channels/996884296860172469/1557053759740448909/1570632872392527915"
+      "https://discord.com/channels/996884296860172469/1557053759740448909/1570632872392527915",
+      "https://discord.com/channels/996884296860172469/1557053759740448909/1584714183855968330"
     ],
     "source_url": "https://docs.google.com/spreadsheets/d/1vBImKo6nHdOYUrOOYPr6iL0utDjZ6KK3E2K1bWv4Lck/edit#gid=20261115&range=A38:L38",
     "source_row": 38,
-    "last_reviewed": "2026-12-19",
+    "last_reviewed": "2026-12-22",
     "coverage_kind": "Historical testing summary"
   },
   {
@@ -2015,7 +2017,7 @@
     "subject_id": "R043",
     "title": "Arachne's altar versus the Hunt's Calling rules",
     "proposal": "R4/R5's Callings might encode a ritual or summon, rather than merely being item offerings.",
-    "support": "Arachne's ordinary altar ritual requires four Callings, while R4 and R5 each use three in special conditions.",
+    "support": "Four Callings can enter during R4 in three throws. In the 2 + 1 + 1 Alpha run, the last single vanished at R4 and the other three vanished with the R5 Feather.",
     "weakness": "The lake's confirmed requirements differ from the altar; a combined four-call ritual is not shown.",
     "test_coverage": "Recorded R4 and R5 completions confirm their separate item behavior; boss-related trials exist.",
     "verify_next": "Only reopen with an actual R6-specific summoning clue.",
@@ -2036,7 +2038,7 @@
     ],
     "source_url": "https://docs.google.com/spreadsheets/d/1vBImKo6nHdOYUrOOYPr6iL0utDjZ6KK3E2K1bWv4Lck/edit#gid=20261115&range=A71:L71",
     "source_row": 71,
-    "last_reviewed": "2026-11-18",
+    "last_reviewed": "2026-12-22",
     "coverage_kind": "Historical testing summary",
     "previous_versions": [
       {
@@ -2227,11 +2229,11 @@
     "kind": "route",
     "subject_id": "R050",
     "title": "Original R4 entities versus fresh R5 Callings",
-    "proposal": "A fresh three-unit stack worked in R5. The original R4 drops are unnecessary. Lanturn reported an R5 clear across separate co-ops with Amotorem providing three Callings and Lanturn throwing the Feather. A separate R5 success included three Goblin Eggs.",
+    "proposal": "A fresh stack of three worked for R5. A later Alpha run also cleared with three untouched survivors after 2 + 1 + 1 on R4. Only the Feather was added. A helper can also supply the three Callings.",
     "support": "The recorded R5 success with a fresh three-unit stack separates unit presence from original R4 entity identity.",
-    "weakness": "Rubyrak reported failure with two untouched survivors and one fresh unit, then success with three fresh drops. Which change mattered remains unresolved.",
-    "test_coverage": "Rubyrak reported failure with two untouched survivors and one fresh unit, then success with three fresh drops. Which change mattered remains unresolved.",
-    "verify_next": "Separate original survivors from fresh drops and record who throws the final Feather.",
+    "weakness": "Two R4 leftovers plus one new Calling is a separate case. Rubyrak reported a miss followed by a fresh clear, but the account leaves pickup timing unclear.",
+    "test_coverage": "Two successful setups used a fresh stack or three untouched units. In the 2 + 1 + 1 run, four went into R4 but only three remained for R5.",
+    "verify_next": "For the mixed case, record three single R4 throws, leave two in place, add one new Calling, then throw the Feather and show the Journal.",
     "route_ids": [
       "R004",
       "R008",
@@ -2239,15 +2241,16 @@
       "R099"
     ],
     "status": "Reference only",
-    "assessment": "Fresh Callings are sufficient in R5. A helper can supply them in the reported clear.",
+    "assessment": "Untouched R4 leftovers worked on Alpha. Fresh Callings work too. There is no demonstrated carryover requirement for R6.",
     "category": "Arachne and Griffin",
     "background_urls": [
       "https://hypixelskyblock.minecraft.wiki/w/Dead_Man%27s_Hunt",
-      "https://hypixel.net/threads/the-dead-mans-hunt.6160407/"
+      "https://hypixel.net/threads/the-dead-mans-hunt.6160407/",
+      "https://discord.com/channels/996884296860172469/1557053759740448909/1584714183855968330"
     ],
     "source_url": "https://docs.google.com/spreadsheets/d/1vBImKo6nHdOYUrOOYPr6iL0utDjZ6KK3E2K1bWv4Lck/edit#gid=20261115&range=A78:L78",
     "source_row": 78,
-    "last_reviewed": "2026-12-19",
+    "last_reviewed": "2026-12-22",
     "coverage_kind": "Historical testing summary"
   },
   {
@@ -4025,7 +4028,7 @@
     "proposal": "The R1 burp-like sound peaks near the drop warning at 6.30 s. Consumption text follows around 6.80 s with a close match to the Drowned conversion sample at 6.83 s. The surfacing line follows at about 7.85 s and pickup near 12 s. R2 has both a burp-like sound and a page turn. R3–R5 each have one strong page-turn match.",
     "support": "A comparison against game samples separates the book noise from the earlier drop warning.",
     "weakness": "A second recording from the Jungle also matches the conversion family. A sample match cannot establish transformation, a speaker or a change in hunger.",
-    "test_coverage": "The R1 burp-like sound peaks near the drop warning at 6.30 s. Consumption text follows around 6.80 s with a close match to the Drowned conversion sample at 6.83 s. The surfacing line follows at about 7.85 s and pickup near 12 s. R2 has both a burp-like sound and a page turn. R3–R5 each have one strong page-turn match.",
+    "test_coverage": "The earlier R1 clip matches Drowned conversion at 6.83 s. Earlier clips have a page turn at R2 through R5. The later Alpha comparison found different page-turn samples at R3, R4 and R5. The R5 crackle matched a firework. A later tone coincided with a Cold warning. That run had no usable R2 audio.",
     "verify_next": "Compare an ordinary drop with the same warning and audio settings.",
     "route_ids": [
       "R099",
@@ -4040,7 +4043,7 @@
     ],
     "source_url": "https://docs.google.com/spreadsheets/d/1vBImKo6nHdOYUrOOYPr6iL0utDjZ6KK3E2K1bWv4Lck/edit#gid=20261115&range=A127:L127",
     "source_row": 127,
-    "last_reviewed": "2026-12-19",
+    "last_reviewed": "2026-12-22",
     "coverage_kind": "Historical testing summary",
     "previous_versions": [
       {

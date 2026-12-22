@@ -195,7 +195,7 @@
     "topic": "Journal evidence",
     "state": "Open",
     "why": "A returned object and a retained Journal instruction would support different follow-up questions.",
-    "known": "Main footage also shows an ordinary update and a short underwater view. Neither recording gives a complete pickup and inventory comparison.",
+    "known": "An Alpha run showed both leftover groups and the Feather disappearing, with R6 open afterward. No return was visible. The short Main recording lacks a complete inventory and sack comparison.",
     "answer_needed": "An uninterrupted first-clear recording with inventory and sack counts before and after the update.",
     "how": "Look for an existing original recording. Compare before the Feather arrives through disappearance, any pickup, and the R6 Journal opening.",
     "would_change": "A documented return would select a physical object to investigate. Its absence in a complete capture would narrow that procedure.",
@@ -211,10 +211,11 @@
     "source_ids": [
       "S052",
       "S036",
-      "S038"
+      "S038",
+      "S090"
     ],
     "priority": "Start here",
-    "last_reviewed": "2026-12-19"
+    "last_reviewed": "2026-12-22"
   },
   {
     "id": "Q009",
@@ -249,7 +250,7 @@
     "topic": "Condition transfer",
     "state": "Open",
     "why": "This changes which earlier tests count as evidence for R6.",
-    "known": "R3 asks where the thrower is when the item hits. R4 asks which qualifying arrivals happened recently. R5 asks what was already there before the triggering arrival.",
+    "known": "R4 accepted 2 + 1 + 1 as three throws. On Alpha, the three units left by those throws counted for R5 without pickup. A fresh stack also works. A helper can supply the setup.",
     "answer_needed": "Identify a condition before choosing an item.",
     "how": "Compare timed Calling arrivals with three units delivered in one stack. Then look for the specific R6 words selecting either.",
     "would_change": "A proposed rule that requires three separate throws for R5 already fails.",
@@ -262,18 +263,20 @@
     ],
     "source_ids": [
       "S058",
-      "S061"
+      "S061",
+      "S090",
+      "S085"
     ],
     "priority": "Start here"
   },
   {
     "id": "Q011",
-    "title": "Did unrelated items interrupt R4?",
+    "title": "Does an unrelated drop between calls interrupt R4?",
     "topic": "Multiplayer",
     "state": "Open",
     "why": "This changes which earlier tests count as evidence for R6.",
-    "known": "Lanturn reported an R5 clear across separate co-ops with Amotorem providing three Callings and Lanturn throwing the Feather. A separate R5 success included three Goblin Eggs.",
-    "answer_needed": "R4 footage showing who threw each item and when extras arrived.",
+    "known": "Amotorem’s group cleared R4 after throwing 23 Glacite Jewels before the three Callings. An earlier miss with extras had unclear timing. The same group reported an R5 clear with Jewels between the setup and the Feather.",
+    "answer_needed": "A continuous R4 recording showing an extra drop between two timed Calling throws.",
     "how": "Compare extras sitting in water before the first call with an unrelated arrival between calls. Keep the thrower and timing fixed.",
     "would_change": "This separates a possible interrupted sequence from a general restriction on extra drops.",
     "interpretation_ids": [
@@ -291,13 +294,13 @@
   },
   {
     "id": "Q012",
-    "title": "Which change actually advances the Journal?",
+    "title": "Does the order of visible slot changes matter?",
     "topic": "Feedback",
     "state": "Open",
-    "why": "This changes which earlier tests count as evidence for R6.",
-    "known": "From the first Journal to R6, only R3, R4 and R5 move from gray to green to an item. R2 begins green. R6 ends green. Each update solves one clue and opens the next.",
-    "answer_needed": "A comparison isolating a change in the Journal from ordinary sounds or disappearing items.",
-    "how": "Compare the original and reopened tooltip around the proposed event. Record what was on screen before pickup.",
+    "why": "The set of visible changes depends on when the hunter first opens the book. The underlying progression can be the same.",
+    "known": "With early pickup, R3, R4 and R5 each appear locked, then readable, then solved. With pickup after R2, the first screen already shows R3 open. Only R4 and R5 can show that full sequence from then on.",
+    "answer_needed": "An independent clue that selects the same slots regardless of pickup time.",
+    "how": "Compare the Journal after the same solved stage in both runs. Record the first inspection separately.",
     "would_change": "An unlocked R7 identifies real progress. A sound alone does not.",
     "interpretation_ids": [
       "R6I032"
@@ -308,7 +311,8 @@
     ],
     "source_ids": [
       "S074",
-      "S076"
+      "S076",
+      "S090"
     ],
     "priority": "Start here"
   }

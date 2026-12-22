@@ -5,24 +5,42 @@
     "clue": "That horribly rigid, overfrozen\nwater in nearby lake almost kills\neverything.",
     "completed_text": "Throw the Dead Man's Chestplate into the Great Glacite Lake.",
     "solution": "Dead Man's Chestplate → Dead Man's Journal",
-    "action": "Throw the Dead Man's Chestplate into Great Glacite Lake. The successful interaction consumes the Chestplate and reveals the Journal.",
-    "mechanic": "A particular offered object is consumed and a Journal is revealed, starting the recorded riddle progression.",
-    "interpretation": "The first letter of each word spells T H R O W I N L A K E. This is a word-initial instruction; the displayed line breaks are not the extraction rule.",
-    "r6_limit": "The Hunt already contains an object disappearing while a written record survives. That is a precedent, not proof that R6 asks for a text extraction or identifies the Dead Man.",
+    "action": "Throw a Dead Man’s Chestplate into the Great Glacite Lake. Pick up the Journal that surfaces to read it.",
+    "mechanic": "The Chestplate disappears and the book surfaces. Picking it up lets you read the Journal. R2 can already work while it floats.",
+    "interpretation": "Read the first letter of each word on the Chestplate to get THROW IN LAKE. The completed Journal highlights those letters.",
+    "r6_limit": "The Chestplate disappears. The Journal preserves the instruction. This alone gives no rule for extracting another message.",
     "limitations": [
-      "The first readable Journal already shows R1 solved and R2 active. A pickup report ties the final line to retrieving the surfaced book. The exact R2 unlock instant remains open.",
-      "The pre-clear screenshot lacks special initials. The completed Journal highlights them.",
-      "The original screenshot supplies an eleven-word word-initial instruction. The line breaks are preserved for reading, not used to select letters.",
-      "Revealing a Journal does not establish who owned or wrote it, or that the lake created it.",
-      "The source guide credits images to its author or the Official Hunters Discord collectively; the individual maker of this screenshot is not identified."
+      "The Alpha run separates progress from pickup. It does not distinguish the Chestplate disappearing from the book surfacing as the moment R2 becomes available.",
+      "The Journal was still floating. The run tells us nothing about destroying it. Keep your copy safe.",
+      "The Chestplate can come from a Frozen Corpse or the Auction House. The original recording had unusual text and textures, so the guide uses the standard eleven-word clue.",
+      "The book’s name alone does not establish who wrote it."
     ],
     "source_ids": [
       "S032",
       "S004",
       "S070",
-      "S074"
+      "S074",
+      "S047",
+      "S076",
+      "S090"
     ],
-    "last_reviewed": "2026-12-19"
+    "last_reviewed": "2026-12-22",
+    "prompt": "What floats up?",
+    "checks": [
+      [
+        "Alpha",
+        "R2 advanced before the first pickup. When the hunter opened the book, R2 was solved and R3 was readable."
+      ],
+      [
+        "Book",
+        "The original pickup message identified the Chestplate as the book’s hiding place. JJSR later saw the same progress on a replacement from Rusty."
+      ],
+      [
+        "Sound",
+        "The original R1 clip matches a Drowned conversion sound. There is no clear page turn. The later R2 pickup test had no audio."
+      ]
+    ],
+    "more": "journal"
   },
   {
     "id": "R2",
@@ -30,22 +48,42 @@
     "clue": "To find which comes next, look to the\nheart of still waters. Only what is\nwinter, pressed beyond winter, may\nwake it.",
     "completed_text": "Throw an Enchanted Packed Ice into the exact center of the Great Glacite Lake.",
     "solution": "Enchanted Packed Ice at the lake's exact center",
-    "action": "While on R2, throw Enchanted Packed Ice into the exact center of Great Glacite Lake, as the completed Journal entry specifies.",
-    "mechanic": "The offering's identity and its location both matter. A different location is not the documented successful procedure.",
-    "interpretation": "'Heart' suggests the center, while 'winter, pressed beyond winter' suggests compacted or packed ice. These are plausible clue readings; the wording does not mathematically select every part of the item's name.",
-    "r6_limit": "A failed item offering at an unsuitable location cannot settle every possible condition. R2 does not establish that R6 must use the same center or any particular detection radius.",
+    "action": "Drop one Enchanted Packed Ice at the exact center of the Great Glacite Lake, near (4, 132, 390).",
+    "mechanic": "Aim the Ice at the center. The thrower can stand away from it. The Journal can still be floating at another opening.",
+    "interpretation": "“Heart” suggests the center. “Pressed beyond winter” led hunters from ice to packed ice and its enchanted form.",
+    "r6_limit": "A correct item can fail in the wrong place. R6 supplies no matching center requirement.",
     "limitations": [
-      "The reported practical target is near (4, 132, 390). The Journal gives no numeric tolerance. The page-turn sound is already present here.",
-      "The exact-center condition is authentic completed Journal wording; no numeric center coordinates or detection radius are specified by this screenshot.",
-      "The guide prose paraphrases the clue with different punctuation. Use the screenshot's sentence break after 'waters'."
+      "An earlier Ice drop before the Chestplate produced no visible update in the Alpha run. The later Ice drop at the center worked.",
+      "The Journal specifies the exact center. The coordinates come from a reported clear, and the target radius is unknown.",
+      "Amotorem reported a clear with 23 Glacite Jewels already in the water. They are optional.",
+      "The clue never identifies what wakes. Sound alone cannot resolve that question."
     ],
     "source_ids": [
       "S033",
       "S004",
       "S058",
-      "S074"
+      "S074",
+      "S084",
+      "S076",
+      "S090"
     ],
-    "last_reviewed": "2026-12-19"
+    "last_reviewed": "2026-12-22",
+    "prompt": "Where should it land?",
+    "checks": [
+      [
+        "Alpha",
+        "The update appeared while the book was still in the water. On first inspection, R2 was solved and R3 was open."
+      ],
+      [
+        "Quantity",
+        "artificialair reported success with a stack. The number consumed is unclear, so split off one."
+      ],
+      [
+        "Sound",
+        "The first clear page turn in the earlier recordings is at R2. The burp-like sounds in R1 and R2 overlap drop warnings."
+      ]
+    ],
+    "more": "origins"
   },
   {
     "id": "R3",
@@ -53,40 +91,57 @@
     "clue": "To find which comes next, drift, not\nland. Let it fall from afar.",
     "completed_text": "Throw a Feather Talisman into the Great Glacite Lake and be 50+ blocks away when it hits the water.",
     "solution": "Feather Talisman, with the thrower 50+ blocks away at water contact",
-    "action": "Release the Feather Talisman toward Great Glacite Lake and get 50+ blocks away before it hits the water. The completed Journal specifies the player's distance at water contact, rather than just at release.",
-    "mechanic": "An offering can depend on a player condition at the moment it reaches the water, after it was released.",
-    "interpretation": "A feather can suggest drifting, and 'from afar' suggests distance. That makes the object/action relationship understandable without establishing that every word uniquely selects the exact accessory variant.",
-    "r6_limit": "For R6, the player's state at an interaction might be relevant. R3 supplies no evidence for a particular R6 distance, equipment requirement or server-check implementation.",
+    "action": "Drop a base Feather Talisman toward the water. Be at least 50 blocks away when it hits. Hunters have used /warp mines to get away in time.",
+    "mechanic": "The game can check the player after the item has left their hand.",
+    "interpretation": "A feather drifts, and “from afar” suggests distance. The completed entry gives the number and the moment to measure it.",
+    "r6_limit": "An attempt can depend on what the player does after release. There is no established distance requirement for R6.",
     "limitations": [
-      "Jyn_C reported progression while the Journal was stored in the Bank Vault. Amotorem reported success with three extra Arachne Fragments present. A Feather Artifact failed in the reported comparison.",
-      "The original Journal screenshot says 'To find which comes next'. The guide's prose and a quoted early forum comment say 'what'; keep the screenshot wording in the original-clue field.",
-      "50+ is explicitly printed in the completed Journal entry. Do not replace it with an invented Euclidean/horizontal measurement algorithm, exact boundary behavior or a detection sphere.",
-      "The guide mentions dropping from above and using /warp mines as a practical example. The Journal states the contact-time distance condition; it does not mandate a particular warp command."
+      "The Vault run shows that the tested Journal could be stored for R3. It does not establish what R6 requires or rule out every possible extra copy.",
+      "The Journal gives no exact distance formula and requires no specific warp command. Accessory comparisons lack matched distance measurements.",
+      "The screenshot reads “which” where some guides say “what”."
     ],
     "source_ids": [
       "S034",
       "S004",
-      "S058"
+      "S058",
+      "S084",
+      "S086",
+      "S074",
+      "S090"
     ],
-    "last_reviewed": "2026-12-19"
+    "last_reviewed": "2026-12-22",
+    "prompt": "When does distance count?",
+    "checks": [
+      [
+        "Timing",
+        "The distance check happens at water contact. Your distance at release can be different."
+      ],
+      [
+        "Item tier",
+        "Amotorem reported a Feather Artifact miss and a Talisman clear with three Arachne Fragments present. Hunters also reported Feather Ring misses."
+      ],
+      [
+        "Vault",
+        "On Alpha, the page turn and update occurred away from the Lake after the Journal went into the Personal Vault. Jyn_C reported a similar result."
+      ]
+    ],
+    "more": "origins"
   },
   {
     "id": "R4",
     "title": "Not the first call, nor the second",
     "clue": "That which comes next does not heed\nthe first call, nor the second.",
     "completed_text": "Throw an Arachne's Calling into the Great Glacite Lake 3 times within 10s.",
-    "solution": "Three individual Arachne's Calling drops within 10 seconds",
-    "action": "On R4, release Arachne's Callings one at a time into Great Glacite Lake, three times within 10 seconds. Keep three individual drops distinct from a single release of a three-unit stack.",
-    "mechanic": "Repeated offerings within a time window can matter. The completed entry explicitly specifies three throws within 10s; the observed successful procedure uses separate drops.",
-    "interpretation": "'Call' points toward Arachne's Calling, and passing the first and second suggests a third attempt. The ten-second limit is documented by the solved entry rather than explicitly stated in the unsolved clue.",
-    "r6_limit": "One stack containing several units and several separate arrivals need not test the same operation. This does not tell us which object or assembly action R6 selects.",
+    "solution": "Three separate throws of Arachne’s Calling within 10 seconds",
+    "action": "Throw Arachne’s Calling into the Lake three times within 10 seconds. Three singles work. A single stack of three can miss.",
+    "mechanic": "Count throws separately from units. A pair followed by two singles counted as three throws on Alpha, even though four units entered.",
+    "interpretation": "The first two calls go unanswered. That suggests trying a third. The ten-second limit appears in the completed entry.",
+    "r6_limit": "Count the releases separately from the items left in the water. The final pile cannot reconstruct the order.",
     "limitations": [
-      "Nitroze’s Main recording shows a pickup and underwater rethrow before the update. A reported 2+1 split failed. Karma Akabane recalls a success with that split secondhand. Neither account gives a full timed sequence. A passive observer and a hunter making the third throw are different cases.",
-      "Starphi and a separate Alpha report describe two ordinary Callings left after the recombobulated third one disappeared. The two surviving items show why disappearance alone is a poor way to count arrivals.",
-      "The normal+normal+recombobulated procedure demonstrates successful asymmetric consumption. Recombobulation is not a required solve condition.",
-      "Majod99 reports that one stack of three failed on the main server and separate drops worked. The report is not a filmed server trace or a proof of implementation.",
-      "The same Calling can reportedly be picked up and rethrown, but the original continuous footage has not been independently verified. Do not present reuse as the beginner procedure.",
-      "Neither the Journal nor the recordings disclose private server code, merge timing, a radius or a requirement for three simultaneous unmerged item entities."
+      "Amotorem’s group cleared after dropping 23 Glacite Jewels first. An earlier miss with extras leaves open what happens if a drop lands between calls.",
+      "One hunter reported reusing a single Calling for all three throws. The continuous footage has not been independently verified. Nitroze’s underwater rethrow confirms only part of that sequence.",
+      "One group split the throws two plus one and reported a miss. A secondhand account describes a clear. A passive observer also reported no progress. Solo throws avoid that uncertainty.",
+      "The marked third Calling was recombobulated to distinguish it. Ordinary Callings also work. Overlapping items and normal stacking make visual counts unreliable."
     ],
     "source_ids": [
       "S035",
@@ -96,9 +151,28 @@
       "S059",
       "S058",
       "S079",
-      "S082"
+      "S082",
+      "S084",
+      "S074",
+      "S090"
     ],
-    "last_reviewed": "2026-12-19"
+    "last_reviewed": "2026-12-22",
+    "prompt": "How many throws count?",
+    "checks": [
+      [
+        "Alpha",
+        "In a 2 + 1 + 1 run, the last single vanished at the update. The first two groups stayed in place for R5."
+      ],
+      [
+        "Pickup",
+        "In an earlier clear, two Callings were recovered. Nitroze also recorded an underwater pickup and rethrow before the update."
+      ],
+      [
+        "Feedback",
+        "The Journal updated with a page turn even though Callings remained in the Lake."
+      ]
+    ],
+    "more": "helpers"
   },
   {
     "id": "R5",
@@ -106,19 +180,18 @@
     "clue": "To find what comes next, look to past\nofferings that still linger.",
     "completed_text": "Throw a Griffin Feather into the Great Glacite Lake while there are already 3 Arachne's Calling in it.",
     "solution": "Griffin Feather arriving while three Calling units are already in the lake",
-    "action": "Put three Arachne’s Calling units in Great Glacite Lake before dropping the Griffin Feather. A single stack of three worked on Alpha.",
-    "mechanic": "A new offering can depend on a pre-existing quantity of another item. R5 accepts a three-unit Calling stack in the documented Alpha success, unlike substituting a single stack release for R4's repeated-drop procedure.",
-    "interpretation": "'Past offerings that still linger' points back to existing offerings and suggests persistence. The available evidence does not show that the clue uniquely identifies Griffin Feather or that mythology was the discovery method.",
-    "r6_limit": "A test should record what was already present when its final action occurred. R5 does not establish that R6 repeats the same state check, or that R4 survivors automatically satisfy the next stage.",
+    "action": "Wait until three Arachne’s Callings are in the water, then drop one Griffin Feather. You can put all three Callings in as one stack.",
+    "mechanic": "The Feather triggers the check. Three Calling units can be supplied together, and another hunter can provide them.",
+    "interpretation": "“Past offerings that still linger” suggests looking back to R4. Hunters connected leftover Callings to the clue before the clear. How the clue selects Griffin Feather remains open.",
+    "r6_limit": "Record who supplied each item, what was already present and what arrived last. R6 may use a different condition.",
     "limitations": [
-      "Lanturn reported an R5 clear across separate co-ops with Amotorem providing three Callings and Lanturn throwing the Feather. A separate R5 success included three Goblin Eggs. Four Callings reportedly failed. That comparison lacks a continuous four-versus-three recording. It is still possible that only the count of Callings matters. Extra Goblin Eggs are a separate variable.",
-      "Arua reports Feather-first failure and success after another Feather. This supports order sensitivity in that procedure but changes more than arrival order if the first Feather remained.",
-      "The R4 and R5 Alpha recordings are separate clips. They do not demonstrate whether two untouched R4 ground drops plus a new Calling would satisfy R5.",
-      "The positive R5 clip is clustered near one lake opening. No lake-wide-versus-local-distance comparison or numeric radius is established.",
-      "The Journal specifies three Callings. A single stack works. It gives no merge, radius or server implementation details.",
-      "A fresh release is not evidence that a newly purchased or previously unused inventory item is required. Do not invent item-history restrictions.",
-      "The recovered October 7 solver explanation comes after success. The associations with past offerings, feathers and item initials are a retrospective account. The intended clue that selects a Griffin Feather is still unestablished.",
-      "Jonas described guessing G after D, E and F while skipping A. That retrospective shortcut cannot establish a predictive alphabet rule. The retained scent reading is a separate hypothesis."
+      "In a separate clear, Amotorem reported three Callings, then 23 Glacite Jewels, then the Feather. An unrelated drop between the setup and the Feather can work. A fourth Calling changes the setup itself.",
+      "Arua tried a Feather first, then three Callings. Another Feather worked. The fate of the first Feather is unknown.",
+      "A fresh stack of three also works. The Alpha report did not mix two untouched leftovers with one new Calling. That combination still needs a clear recording.",
+      "The four-Feather result covers one stack. It says nothing about separate Feather drops. The useful distance between drops is also unknown.",
+      "Jonas described guessing G after D, E and F while skipping A. That retrospective shortcut cannot establish a predictive alphabet rule.",
+      "Jyn_C also reported a miss with four Callings. The stack test leaves open whether a separate fourth Calling farther away counts.",
+      "The later Alpha run shows no visible return after R5. A complete inventory and sack comparison on Main is still missing."
     ],
     "source_ids": [
       "S038",
@@ -131,8 +204,31 @@
       "S058",
       "S078",
       "S080",
-      "S083"
+      "S083",
+      "S084",
+      "S085",
+      "S087",
+      "S088",
+      "S089",
+      "S074",
+      "S090"
     ],
-    "last_reviewed": "2026-12-19"
+    "last_reviewed": "2026-12-22",
+    "prompt": "What has to be there first?",
+    "checks": [
+      [
+        "Carryover",
+        "After 2 + 1 + 1 on R4, the two untouched groups held three units. One Feather cleared R5. Both groups and the Feather disappeared, and R6 opened."
+      ],
+      [
+        "Stack test",
+        "Hector and Scino reported a miss with four Callings and a clear with three after a reset. Each time they threw four Feathers as one stack. The clear took all four."
+      ],
+      [
+        "Multiplayer",
+        "Amotorem supplied the Callings. Lanturn, in another co-op, added three Goblin Eggs and threw the Feather. Lanturn advanced."
+      ]
+    ],
+    "more": "carryover"
   }
 ]

@@ -823,7 +823,7 @@
     "evidence": [
       {
         "label": "Reported",
-        "text": "Lanturn reported an R5 clear across separate co-ops with Amotorem providing three Callings and Lanturn throwing the Feather. A separate R5 success included three Goblin Eggs."
+        "text": "In one R5 clear across separate co-ops, Amotorem supplied three Callings and Lanturn supplied three Goblin Eggs and the Griffin Feather. Lanturn advanced."
       }
     ],
     "against": [
@@ -866,18 +866,20 @@
     "evidence": [
       {
         "label": "Observed",
-        "text": "From the first Journal to R6, only R3, R4 and R5 move from gray to green to an item. R2 begins green. R6 ends green. Each update solves one clue and opens the next."
+        "text": "In the early-pickup sequence, R2 was already open. R3, R4 and R5 each changed from locked to readable to solved before R6."
       }
     ],
     "against": [
-      "Any linear quest interface could produce this pattern."
+      "Any linear quest interface could produce this pattern.",
+      "22 December follow-up. A later first pickup showed R3 already open. The earlier grouping depends on when observation begins."
     ],
     "assessment": "I see a possible grouping for the last three solved instructions. A linear quest menu could also explain it.",
     "next_evidence": "Look for a cue that selects these slots independently of their colour changes.",
     "source_ids": [
       "S074",
       "S059",
-      "S060"
+      "S060",
+      "S090"
     ],
     "route_ids": [
       "R001",

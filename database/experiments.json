@@ -46,7 +46,8 @@
       "R004"
     ],
     "source_ids": [
-      "S012"
+      "S012",
+      "S090"
     ],
     "stage": "R4",
     "procedure": "Release two normal Callings, followed by the recombobulated Calling.",
@@ -56,7 +57,7 @@
     "evidence_label": "Reported",
     "date": "2026-10-20",
     "author": "Starphi",
-    "limitations": "Consumption report does not establish whether untouched survivors can serve a later stage."
+    "limitations": "This earlier test ended at R4. In a later Alpha run, three untouched units counted for R5 after a 2 + 1 + 1 sequence."
   },
   {
     "id": "E004",
@@ -405,11 +406,13 @@
     "procedure": "Tried the Calling sequence with extra items present.",
     "conditions": "Extra item identity and arrival timing unclear.",
     "result": "No advancement reported.",
-    "limitations": "Do not infer that every extra breaks the check. The passive-player run was separate.",
+    "limitations": "A later group cleared with 23 Glacite Jewels thrown before all three Callings. The earlier miss leaves the timing of the extras open. See the follow-up in the linked source.",
     "route_ids": [
       "R004"
     ],
-    "source_ids": [],
+    "source_ids": [
+      "S084"
+    ],
     "evidence_label": "Reported",
     "testing_label": "Inconclusive",
     "author": "Amotorem",

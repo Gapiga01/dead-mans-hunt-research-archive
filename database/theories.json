@@ -89,7 +89,7 @@
       "whole-hunt"
     ],
     "scope": "Hunt-wide",
-    "summary": "From the first Journal to R6, only R3, R4 and R5 move from gray to green to an item. R2 begins green. R6 ends green. Each update solves one clue and opens the next.",
+    "summary": "With early pickup, R3, R4 and R5 each appear locked, then readable, then solved. With pickup after R2, the first screen already shows R3 open. Only R4 and R5 can show that full sequence from then on.",
     "origin": "R1 really uses a first-letter extraction. Completed entries retain information about earlier steps. The first five answer initials and the seven-wide layout invite a second text-based reading.",
     "supports": [
       {
@@ -106,10 +106,11 @@
       },
       {
         "observation_id": "O024",
-        "why": "The receipt screen supplies a starting point for comparing changes."
+        "why": "Comparing entries by solved stage gives a consistent reference point across runs."
       }
     ],
     "against": [
+      "The set of visible changes depends on when the hunter first opens the book. The underlying progression can be the same.",
       "No independently chosen input, extraction rule and endpoint have produced a unique action.",
       "Only two completed equal-length pairs are known. Reordering letters, ignoring F or adding a guessed answer can manufacture a desired result."
     ],
@@ -119,9 +120,10 @@
       "S001",
       "S003",
       "S026",
-      "S047"
+      "S047",
+      "S090"
     ],
-    "last_reviewed": "2026-12-19",
+    "last_reviewed": "2026-12-22",
     "testing_label": "Partially tested",
     "next_experiment": null,
     "parking": null,
@@ -347,7 +349,7 @@
       "r6"
     ],
     "scope": "R6",
-    "summary": "R4 and R5 use spider and Griffin materials. A broader page should connect their related routes without pretending Crystal conversion, boss aftermath and braiding are the same experiment.",
+    "summary": "Arachne drops Soul String. Braiding it with Griffin Feathers connects the last two solved riddles. What would single out that recipe over the other ways to combine their materials?",
     "origin": "Shaggy conversion and Braided Griffin Feather look like natural assembly steps after earlier offerings. Cocooning, fresh loot and item presence are distinct mechanisms within the same family.",
     "supports": [
       {
@@ -372,14 +374,14 @@
       "S027",
       "S030"
     ],
-    "last_reviewed": "2026-11-18",
+    "last_reviewed": "2026-12-22",
     "testing_label": "Partially tested",
     "next_experiment": null,
     "parking": {
       "reason": "Prior coverage; missing selector",
-      "investigated": "Calling behavior, fresh Arachne loot and a Shaggy trade; other subroutes remain individually qualified.",
-      "unresolved": "Which operation, if any, is selected by the R6 wording.",
-      "reopen": "A new primary clue or a documented difference from an existing exact procedure."
+      "investigated": "Hunters reported crafting a Braided Griffin Feather at the Lake and offering it. A separate report covers a trade with Shaggy.",
+      "unresolved": "What would point specifically to braiding or to a particular moment during the craft?",
+      "reopen": "A Hunt clue or a repeatable reaction that singles out a condition the earlier reports missed."
     },
     "featured": false,
     "publication_state": "developed"
